@@ -1,0 +1,62 @@
+{
+ "component_location_source": "grype artifact.locations[].path",
+ "determined_at": "2026-11-19T14:03:33Z",
+ "index": {
+  "objects": {
+   "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz": [
+    {
+     "index_sha256": "33c92b41d3c72a0fb4b7a722a7757467670bff3dfbcca604ed75d2568731541a",
+     "observed_at": "2026-11-19T13:34:24+0000"
+    }
+   ],
+   "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz": [
+    {
+     "index_sha256": "884c1d994f974eb85580a43d7e78f4f49f8cc6f1a6d7b1f3eb576294c4d5905a",
+     "observed_at": "2026-11-19T13:34:24+0000"
+    }
+   ],
+   "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz": [
+    {
+     "index_sha256": "359de375e90a6654de4bfe69aaa3f33f3ef63666311549007e97bd1473a3b73a",
+     "observed_at": "2026-11-19T13:34:24+0000"
+    }
+   ]
+  },
+  "source": {
+   "path": "index-observations.ndjson",
+   "rows": 267,
+   "sha256": "746eb96f191e553e9fb99b02f0896da3cdfdcd9dd0584ef2297e5e9ae2f452c7"
+  }
+ },
+ "instrument": {
+  "binary_sha256": "sha256:d0a03b6447ecf6afef08b6be88f392e737b402437c0e72ec3a287cf8ba3dfe8d",
+  "cleanstart_provider": true,
+  "db_built": "2026-11-19T13:29:58Z",
+  "db_schema": "v6.1.9",
+  "name": "grype",
+  "version": "cleanstart-ab2663d41b76"
+ },
+ "records": [
+  "CLEANSTART-2026-KF32567",
+  "CLEANSTART-2026-LM00136",
+  "CLEANSTART-2026-SZ80622",
+  "CLEANSTART-2026-ZW80094"
+ ],
+ "schema": "cleanstart-run-provenance/1",
+ "triage": {
+  "counts": {
+   "FIXED_BY_OUR_PATCH": 3,
+   "STILL_AFFECTED_NO_FIX": 1
+  },
+  "evaluation_overdue": [],
+  "upstream_ranges": {
+   "blobs_unparsed": 0,
+   "cves_asked": 1,
+   "cves_with_rows": 1,
+   "db_built": "2026-11-19T13:29:58Z",
+   "provider": "nvd",
+   "sha256": "sha256:23270aebda153bcc38d6564bc6308c79d0b9454b53c4f415f7fb0fcbacc28c42",
+   "source": "vulnerability.db"
+  }
+ }
+}

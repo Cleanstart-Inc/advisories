@@ -128,9 +128,10 @@
     "timestamp": "2026-11-10T19:38:25Z",
     "type": "fixed"
    }
-  ]
+  ],
+  "severity_status": "not_assigned"
  },
- "modified": "2026-11-10T19:38:25Z",
+ "modified": "2026-11-21T18:45:30Z",
  "published": "2026-11-10T19:38:25Z",
  "references": [
   {

@@ -142,10 +142,11 @@
     "timestamp": "2026-11-10T16:11:24Z",
     "type": "detection"
    }
-  ]
+  ],
+  "severity_status": "not_assigned"
  },
  "published": "2026-11-10T16:11:24Z",
- "modified": "2026-11-10T19:38:25Z",
+ "modified": "2026-11-21T18:45:30Z",
  "references": [
   {
    "type": "ADVISORY",

@@ -167,10 +167,11 @@
     "timestamp": "2026-11-11T07:19:43Z",
     "type": "fixed"
    }
-  ]
+  ],
+  "severity_status": "not_assigned"
  },
  "published": "2026-11-05T18:23:56Z",
- "modified": "2026-11-11T07:19:43Z",
+ "modified": "2026-11-21T18:45:30Z",
  "references": [
   {
    "type": "ADVISORY",
