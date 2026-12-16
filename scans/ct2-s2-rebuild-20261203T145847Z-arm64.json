@@ -1,0 +1,39 @@
+{
+ "built_from": {
+  "image-ref.txt": "e54eb30bdf9a2df8a014c69168ff42ef40a9c94a28712a3f8c0280810f17ed48",
+  "run-metadata.json": "9b12bf1ddd32a6312088ea79e6ca10316340cbae3af89dad0dd7e9c083b58051",
+  "sbom.syft.json": "dd4e0d1b9bc4f577de6f7b45f4aca8cadcb25fb79ca64413bdb41dc6509b75e0",
+  "scanner_outputs/grype.json": "e439deec6fa1303bf62a7230c9f17065b57be08a1b703b5bec97a0fc3c0120fd"
+ },
+ "db": {
+  "built": "2026-12-03T12:52:04Z",
+  "location": "gs://clnstrt-emulation-materials/grype-db/vulnerability-db_v6.1.9_2026-11-21T18:46:14Z_1796302324.tar.zst",
+  "schema": "v6.1.9",
+  "sha256": "sha256:6514a6e4ff5b7dee18898656a359404d16f6fc5a28f751069dd58184de0b3ff3"
+ },
+ "findings": [
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-LM00136",
+   "installed_version": "1.3.2-r4",
+   "package": "zlib"
+  }
+ ],
+ "record": "scan-record/v1",
+ "release": "r20261203125037-380094c4",
+ "run_id": "ct2-s2-rebuild-20261203T145847Z-arm64",
+ "sbom_sha256": "sha256:b24550873e96352d6e0db6aef798418af518461e6507dcecd7b9d3f9f2e4b9ec",
+ "scan_status": "ok",
+ "scan_status_detail": "grype.json status='ok'",
+ "scanner": {
+  "binary_sha256": "sha256:77111ef0f4df70a7e912d9d06f69e89aa3d2f7b823574301fa4e7f1981bb7f75",
+  "name": "grype",
+  "version": "cleanstart-bf1c0a962f22"
+ },
+ "stream": {
+  "platform": "linux/arm64",
+  "repo": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild",
+  "variant": "prod-arm64"
+ },
+ "subject_digest": "sha256:acb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8"
+}
