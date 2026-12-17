@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-85091 in CleanStart images (CLEANSTART-2026-LM00136)",
     "tracking": {
-      "current_release_date": "2026-11-18T05:11:00Z",
+      "current_release_date": "2026-12-17T13:13:34Z",
       "id": "CLEANSTART-2026-LM00136",
       "initial_release_date": "2026-11-10T16:11:31Z",
       "revision_history": [
@@ -189,10 +189,30 @@
           "date": "2026-11-18T05:11:00Z",
           "number": "34",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-17T13:11:00Z",
+          "number": "35",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-17T13:11:57Z",
+          "number": "36",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-17T13:13:23Z",
+          "number": "37",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-17T13:13:34Z",
+          "number": "38",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "34"
+      "version": "38"
     }
   },
   "product_tree": {
@@ -316,7 +336,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-85091: upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+          "text": "CVE-2026-85091: upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
           "title": "CleanStart position"
         }
       ],
@@ -335,12 +355,18 @@
           "category": "none_available",
           "details": "No fixed build yet; upgrade to the first zlib -rN that carries the fix.",
           "product_ids": [
-            "CSAFPID-REL-46d7ed68d348",
             "CSAFPID-REL-89297288f6b9",
+            "CSAFPID-REL-e57bcc860675"
+          ]
+        },
+        {
+          "category": "vendor_fix",
+          "details": "rebuild zlib at 1.4 or later",
+          "product_ids": [
+            "CSAFPID-REL-46d7ed68d348",
             "CSAFPID-REL-b4de253332ad",
             "CSAFPID-REL-c6c850897161",
-            "CSAFPID-REL-ceefbb16bc62",
-            "CSAFPID-REL-e57bcc860675"
+            "CSAFPID-REL-ceefbb16bc62"
           ]
         }
       ],

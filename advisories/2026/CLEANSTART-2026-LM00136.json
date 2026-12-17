@@ -5,7 +5,7 @@
   "CVE-2026-85091"
  ],
  "summary": "CVE-2026-85091 in zlib \u2014 CleanStart position: affected",
- "details": "shipped 1.3.2-r4 falls inside NVD [>= 1.3.1.2, <= 1.3.2] (NVD status: analyzing); neither upstream nor our recipe names a fix",
+ "details": "shipped 1.3.2-r4 falls inside NVD [>= 1.2.11, < 1.4] (NVD status: analyzing); upstream fixed it in 1.4, which we have not shipped",
  "affected": [
   {
    "package": {
@@ -15,7 +15,7 @@
    },
    "database_specific": {
     "status": "affected",
-    "derivation": "shipped 1.3.2-r4 falls inside NVD [>= 1.3.1.2, <= 1.3.2] (NVD status: analyzing); neither upstream nor our recipe names a fix",
+    "derivation": "shipped 1.3.2-r4 falls inside NVD [>= 1.2.11, < 1.4] (NVD status: analyzing); upstream fixed it in 1.4, which we have not shipped",
     "shipped_version": "1.3.2-r4",
     "severity": "HIGH",
     "source": "upstream-range",
@@ -25,6 +25,8 @@
      ],
      "source": "grype artifact.locations[].path"
     },
+    "upstream_fixed_in": "1.4",
+    "remediation": "rebuild zlib at 1.4 or later",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "scan",
@@ -81,7 +83,7 @@
      "type": "ECOSYSTEM",
      "events": [
       {
-       "introduced": "1.3.1.2"
+       "introduced": "1.2.11"
       }
      ]
     }
@@ -109,9 +111,9 @@
   "aliased_from": [
    "CLEANSTART-2026-LM00136"
   ],
-  "triage": "STILL_AFFECTED_NO_FIX",
-  "triage_code": "TRIAGE-0003",
-  "evaluated_at": "2026-11-09T19:26:01Z",
+  "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
+  "triage_code": "TRIAGE-0004",
+  "evaluated_at": "2026-12-17T13:10:32Z",
   "events": [
    {
     "timestamp": "2026-11-05T18:23:56Z",
@@ -136,7 +138,7 @@
   ]
  },
  "published": "2026-11-05T18:23:56Z",
- "modified": "2026-12-16T17:12:49Z",
+ "modified": "2026-12-17T13:10:32Z",
  "references": [
   {
    "type": "ADVISORY",
