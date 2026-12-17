@@ -1,21 +1,36 @@
 {
- "schema_version": "1.9.2",
- "id": "CLEANSTART-2026-JW15133",
- "upstream": [
-  "CVE-2026-39827"
- ],
- "summary": "Security fix for CVE-2026-39827 applied in: elastic-beats 8.19.15-r5",
- "details": "shipped elastic-beats is covered by the legacy aports secdb union (main/community/triam); fixed at 8.19.15-r5, 9.4.1-r1",
  "affected": [
   {
+   "database_specific": {
+    "branch_split": true,
+    "component_location": {
+     "paths": [],
+     "reason": "carried from the aports secdb union, not a scan finding",
+     "source": null
+    },
+    "derivation": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 8.19.15-r5, 9.4.1-r1",
+    "provenance": {
+     "determined_by": "scan",
+     "generated_via": "aports-secdb",
+     "index_sha256": null,
+     "is_public_surface": null,
+     "unsupplied": {
+      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
+      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+     }
+    },
+    "severity": null,
+    "shipped_version": null,
+    "source": "aports-secdb",
+    "status": "fixed"
+   },
    "package": {
-    "name": "elastic-beats",
     "ecosystem": "CleanStart",
+    "name": "elastic-beats",
     "purl": "pkg:apk/cleanstart/elastic-beats"
    },
    "ranges": [
     {
-     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
@@ -23,10 +38,10 @@
       {
        "fixed": "8.19.15-r5"
       }
-     ]
+     ],
+     "type": "ECOSYSTEM"
     },
     {
-     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
@@ -34,42 +49,23 @@
       {
        "fixed": "9.4.1-r1"
       }
-     ]
+     ],
+     "type": "ECOSYSTEM"
     }
-   ],
-   "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped elastic-beats is covered by the legacy aports secdb union (main/community/triam); fixed at 8.19.15-r5, 9.4.1-r1",
-    "shipped_version": null,
-    "severity": null,
-    "source": "legacy-aports-secdb",
-    "branch_split": true,
-    "component_location": {
-     "paths": [],
-     "source": null,
-     "reason": "carried from the legacy aports secdb union, not a scan finding"
-    },
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "legacy-aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    }
-   }
+   ]
   }
  ],
+ "credits": [],
  "database_specific": {
   "cleanstart_status": "fixed",
   "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "legacy-aports-secdb",
+  "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "modified": "2026-12-16T20:13:04Z",
- "published": "2026-12-16T20:13:04Z",
+ "details": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 8.19.15-r5, 9.4.1-r1",
+ "id": "CLEANSTART-2026-JW15133",
+ "modified": "2026-12-17T11:38:28Z",
+ "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
@@ -85,5 +81,9 @@
   }
  ],
  "related": [],
- "credits": []
+ "schema_version": "1.9.2",
+ "summary": "Security fix for CVE-2026-39827 applied in: elastic-beats 8.19.15-r5",
+ "upstream": [
+  "CVE-2026-39827"
+ ]
 }

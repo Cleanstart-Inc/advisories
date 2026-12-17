@@ -1,21 +1,36 @@
 {
- "schema_version": "1.9.2",
- "id": "CLEANSTART-2026-EU25546",
- "upstream": [
-  "GO-2026-4970"
- ],
- "summary": "Security fix for GO-2026-4970 applied in: multus-cni-fips 4.3.0-r1",
- "details": "shipped multus-cni-fips is covered by the legacy aports secdb union (main/community/triam); fixed at 4.3.0-r1",
  "affected": [
   {
+   "database_specific": {
+    "branch_split": false,
+    "component_location": {
+     "paths": [],
+     "reason": "carried from the aports secdb union, not a scan finding",
+     "source": null
+    },
+    "derivation": "shipped multus-cni-fips is covered by the aports secdb union (main/community/triam); fixed at 4.3.0-r1",
+    "provenance": {
+     "determined_by": "scan",
+     "generated_via": "aports-secdb",
+     "index_sha256": null,
+     "is_public_surface": null,
+     "unsupplied": {
+      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
+      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+     }
+    },
+    "severity": null,
+    "shipped_version": null,
+    "source": "aports-secdb",
+    "status": "fixed"
+   },
    "package": {
-    "name": "multus-cni-fips",
     "ecosystem": "CleanStart",
+    "name": "multus-cni-fips",
     "purl": "pkg:apk/cleanstart/multus-cni-fips"
    },
    "ranges": [
     {
-     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
@@ -23,42 +38,23 @@
       {
        "fixed": "4.3.0-r1"
       }
-     ]
+     ],
+     "type": "ECOSYSTEM"
     }
-   ],
-   "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped multus-cni-fips is covered by the legacy aports secdb union (main/community/triam); fixed at 4.3.0-r1",
-    "shipped_version": null,
-    "severity": null,
-    "source": "legacy-aports-secdb",
-    "branch_split": false,
-    "component_location": {
-     "paths": [],
-     "source": null,
-     "reason": "carried from the legacy aports secdb union, not a scan finding"
-    },
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "legacy-aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    }
-   }
+   ]
   }
  ],
+ "credits": [],
  "database_specific": {
   "cleanstart_status": "fixed",
   "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "legacy-aports-secdb",
+  "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "modified": "2026-12-16T20:13:04Z",
- "published": "2026-12-16T20:13:04Z",
+ "details": "shipped multus-cni-fips is covered by the aports secdb union (main/community/triam); fixed at 4.3.0-r1",
+ "id": "CLEANSTART-2026-EU25546",
+ "modified": "2026-12-17T11:38:28Z",
+ "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
@@ -70,5 +66,9 @@
   }
  ],
  "related": [],
- "credits": []
+ "schema_version": "1.9.2",
+ "summary": "Security fix for GO-2026-4970 applied in: multus-cni-fips 4.3.0-r1",
+ "upstream": [
+  "GO-2026-4970"
+ ]
 }

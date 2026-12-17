@@ -1,21 +1,36 @@
 {
- "schema_version": "1.9.2",
- "id": "CLEANSTART-2026-IY62562",
- "upstream": [
-  "GHSA-w8rr-5gcm-pp58"
- ],
- "summary": "Security fix for GHSA-w8rr-5gcm-pp58 applied in: opentofu-fips 1.7.10-r4",
- "details": "shipped opentofu-fips is covered by the legacy aports secdb union (main/community/triam); fixed at 1.7.10-r4, 1.8.11-r4, 1.9.4-r4, 1.10.9-r4, 1.11.6-r0",
  "affected": [
   {
+   "database_specific": {
+    "branch_split": true,
+    "component_location": {
+     "paths": [],
+     "reason": "carried from the aports secdb union, not a scan finding",
+     "source": null
+    },
+    "derivation": "shipped opentofu-fips is covered by the aports secdb union (main/community/triam); fixed at 1.7.10-r4, 1.8.11-r4, 1.9.4-r4, 1.10.9-r4, 1.11.6-r0",
+    "provenance": {
+     "determined_by": "scan",
+     "generated_via": "aports-secdb",
+     "index_sha256": null,
+     "is_public_surface": null,
+     "unsupplied": {
+      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
+      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+     }
+    },
+    "severity": null,
+    "shipped_version": null,
+    "source": "aports-secdb",
+    "status": "fixed"
+   },
    "package": {
-    "name": "opentofu-fips",
     "ecosystem": "CleanStart",
+    "name": "opentofu-fips",
     "purl": "pkg:apk/cleanstart/opentofu-fips"
    },
    "ranges": [
     {
-     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
@@ -23,10 +38,10 @@
       {
        "fixed": "1.7.10-r4"
       }
-     ]
+     ],
+     "type": "ECOSYSTEM"
     },
     {
-     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
@@ -34,10 +49,10 @@
       {
        "fixed": "1.8.11-r4"
       }
-     ]
+     ],
+     "type": "ECOSYSTEM"
     },
     {
-     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
@@ -45,10 +60,10 @@
       {
        "fixed": "1.9.4-r4"
       }
-     ]
+     ],
+     "type": "ECOSYSTEM"
     },
     {
-     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
@@ -56,10 +71,10 @@
       {
        "fixed": "1.10.9-r4"
       }
-     ]
+     ],
+     "type": "ECOSYSTEM"
     },
     {
-     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
@@ -67,42 +82,23 @@
       {
        "fixed": "1.11.6-r0"
       }
-     ]
+     ],
+     "type": "ECOSYSTEM"
     }
-   ],
-   "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped opentofu-fips is covered by the legacy aports secdb union (main/community/triam); fixed at 1.7.10-r4, 1.8.11-r4, 1.9.4-r4, 1.10.9-r4, 1.11.6-r0",
-    "shipped_version": null,
-    "severity": null,
-    "source": "legacy-aports-secdb",
-    "branch_split": true,
-    "component_location": {
-     "paths": [],
-     "source": null,
-     "reason": "carried from the legacy aports secdb union, not a scan finding"
-    },
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "legacy-aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    }
-   }
+   ]
   }
  ],
+ "credits": [],
  "database_specific": {
   "cleanstart_status": "fixed",
   "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "legacy-aports-secdb",
+  "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "modified": "2026-12-16T20:13:04Z",
- "published": "2026-12-16T20:13:04Z",
+ "details": "shipped opentofu-fips is covered by the aports secdb union (main/community/triam); fixed at 1.7.10-r4, 1.8.11-r4, 1.9.4-r4, 1.10.9-r4, 1.11.6-r0",
+ "id": "CLEANSTART-2026-IY62562",
+ "modified": "2026-12-17T11:38:28Z",
+ "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
@@ -114,5 +110,9 @@
   }
  ],
  "related": [],
- "credits": []
+ "schema_version": "1.9.2",
+ "summary": "Security fix for GHSA-w8rr-5gcm-pp58 applied in: opentofu-fips 1.7.10-r4",
+ "upstream": [
+  "GHSA-w8rr-5gcm-pp58"
+ ]
 }
