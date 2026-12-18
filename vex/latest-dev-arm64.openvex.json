@@ -2,7 +2,7 @@
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/biswajitde/advisories/blob/main/vex/latest-dev-arm64.openvex.json",
  "author": "CleanStart ADVISORY emulation pipeline",
- "timestamp": "2026-12-17T19:07:53Z",
+ "timestamp": "2026-12-18T02:45:24Z",
  "version": 1,
  "customer_context": "Internet reachability, likely exploitability and the PAIN N-rating are customer context, not asserted.",
  "statements": [
@@ -34,9 +34,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-17T18:21:23Z",
+    "db_built": "2026-12-18T01:52:21Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-17T19:07:22Z",
+    "scan_time": "2026-12-18T02:44:46Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-17T13:10:32Z",
@@ -90,9 +90,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-17T18:21:23Z",
+    "db_built": "2026-12-18T01:52:21Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-17T19:07:22Z",
+    "scan_time": "2026-12-18T02:44:46Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -140,9 +140,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-17T18:21:23Z",
+    "db_built": "2026-12-18T01:52:21Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-17T19:07:22Z",
+    "scan_time": "2026-12-18T02:44:46Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -190,9 +190,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-17T18:21:23Z",
+    "db_built": "2026-12-18T01:52:21Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-17T19:07:22Z",
+    "scan_time": "2026-12-18T02:44:46Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -240,9 +240,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-17T18:21:23Z",
+    "db_built": "2026-12-18T01:52:21Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-17T19:07:22Z",
+    "scan_time": "2026-12-18T02:44:46Z",
     "via": "scan"
    },
    "evaluated_at": "2026-11-10T04:00:10Z",
