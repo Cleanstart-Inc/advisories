@@ -1,0 +1,45 @@
+{
+ "code": "FINDGRP-0005",
+ "decision": "FINDGRP-0005\tGROUPED: rows=2 problems=2 codes={'FINDGRP-0001': 2}.\tnum:rows=2\tnum:problems=2\tnum:dispositioned=2\tnum:refused=0",
+ "detail": "rows=2 problems=2 codes={'FINDGRP-0001': 2}",
+ "dispositions": [
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-LM00136::zlib",
+   "reason": "APKINDEX origin zlib",
+   "row": 0
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-FI72020::zlib",
+   "reason": "APKINDEX origin zlib",
+   "row": 1
+  }
+ ],
+ "name": "GROUPED",
+ "summary": {
+  "codes": {
+   "FINDGRP-0001": 2
+  },
+  "dispositioned": 2,
+  "fan_out": [
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-FI72020::zlib",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-LM00136::zlib",
+    "rows": 1
+   }
+  ],
+  "problems": 2,
+  "refused": 0,
+  "rows": 2
+ }
+}

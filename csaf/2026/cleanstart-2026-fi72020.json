@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-27171 in CleanStart images (CLEANSTART-2026-FI72020)",
     "tracking": {
-      "current_release_date": "2026-12-18T21:00:23Z",
+      "current_release_date": "2026-12-18T22:17:37Z",
       "id": "CLEANSTART-2026-FI72020",
       "initial_release_date": "2026-11-10T16:11:31Z",
       "revision_history": [
@@ -234,10 +234,15 @@
           "date": "2026-12-18T21:00:23Z",
           "number": "43",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-18T22:17:37Z",
+          "number": "44",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "43"
+      "version": "44"
     }
   },
   "product_tree": {
@@ -384,7 +389,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-27171: fixed in 1.3.2-r4; shipped 1.3.2-r4; triage=FIXED_BY_UPSTREAM_VERSION; scan_completeness=COMPLETE | upstream_fix=1.3.2-r4; triage=FIXED_BY_UPSTREAM_VERSION; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RECIPE_ABSENT; scan_completeness=COMPLETE",
+          "text": "CVE-2026-27171: fixed in 1.3.2-r4; shipped 1.3.2-r4; triage=FIXED_BY_UPSTREAM_VERSION; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RECIPE_ABSENT; scan_completeness=COMPLETE",
           "title": "CleanStart position"
         }
       ],
