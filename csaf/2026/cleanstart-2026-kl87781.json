@@ -16,7 +16,7 @@
     },
     "title": "CVE-2021-42380 in CleanStart images (CLEANSTART-2026-KL87781)",
     "tracking": {
-      "current_release_date": "2026-11-14T04:57:02Z",
+      "current_release_date": "2026-12-18T19:31:34Z",
       "id": "CLEANSTART-2026-KL87781",
       "initial_release_date": "2026-11-10T16:11:31Z",
       "revision_history": [
@@ -89,10 +89,15 @@
           "date": "2026-11-14T04:57:02Z",
           "number": "14",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-18T19:31:34Z",
+          "number": "15",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "14"
+      "version": "15"
     }
   },
   "product_tree": {
@@ -112,6 +117,13 @@
         }
       },
       {
+        "name": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+        "product_id": "CSAFPID-IMG-c828f72c37e1",
+        "product_identification_helper": {
+          "purl": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3"
+        }
+      },
+      {
         "name": "ssl_client 1.38.0-r4",
         "product_id": "CSAFPID-PKG-0f1b8cea1eba",
         "product_identification_helper": {
@@ -126,6 +138,20 @@
         }
       },
       {
+        "name": "busybox-binsh 1.38.0-r1",
+        "product_id": "CSAFPID-PKG-508484220ed1",
+        "product_identification_helper": {
+          "purl": "pkg:apk/cleanstart/busybox-binsh@1.38.0-r1"
+        }
+      },
+      {
+        "name": "busybox 1.38.0-r1",
+        "product_id": "CSAFPID-PKG-9c92e6c98826",
+        "product_identification_helper": {
+          "purl": "pkg:apk/cleanstart/busybox@1.38.0-r1"
+        }
+      },
+      {
         "name": "busybox-extras 1.38.0-r4",
         "product_id": "CSAFPID-PKG-cda33c1c7894",
         "product_identification_helper": {
@@ -134,6 +160,24 @@
       }
     ],
     "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "busybox-binsh 1.38.0-r1 in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-0743443d83f3"
+        },
+        "product_reference": "CSAFPID-PKG-508484220ed1",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "busybox 1.38.0-r1 in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-21408cb3420c"
+        },
+        "product_reference": "CSAFPID-PKG-9c92e6c98826",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      },
       {
         "category": "default_component_of",
         "full_product_name": {
@@ -184,12 +228,14 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2021-42380: fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+          "text": "CVE-2021-42380: fixed in 1.34.0-r0; shipped 1.38.0-r1; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE | fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
           "title": "CleanStart position"
         }
       ],
       "product_status": {
         "fixed": [
+          "CSAFPID-REL-0743443d83f3",
+          "CSAFPID-REL-21408cb3420c",
           "CSAFPID-REL-23028d615d11",
           "CSAFPID-REL-9eb0d72f94f8",
           "CSAFPID-REL-bb8ce4f8bf05",
@@ -201,6 +247,8 @@
           "category": "vendor_fix",
           "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
           "product_ids": [
+            "CSAFPID-REL-0743443d83f3",
+            "CSAFPID-REL-21408cb3420c",
             "CSAFPID-REL-23028d615d11",
             "CSAFPID-REL-9eb0d72f94f8",
             "CSAFPID-REL-bb8ce4f8bf05",
@@ -218,6 +266,15 @@
             "CSAFPID-REL-9eb0d72f94f8",
             "CSAFPID-REL-bb8ce4f8bf05",
             "CSAFPID-REL-da748cfa1498"
+          ]
+        },
+        {
+          "category": "exploit_status",
+          "date": "2026-11-14T01:47:12Z",
+          "details": "not in CISA KEV as of 2026-11-14T01:47:12Z; EPSS 0.03087 (percentile 0.87918) as of 2026-11-16; point in time; re-issued when it changes",
+          "product_ids": [
+            "CSAFPID-REL-0743443d83f3",
+            "CSAFPID-REL-21408cb3420c"
           ]
         }
       ]

@@ -5,7 +5,7 @@
   "CVE-2022-4203"
  ],
  "summary": "Security fix for CVE-2022-4203 applied in: openssl 3.0.8-r0",
- "details": "shipped 3.6.5-r5 >= fixed 3.0.8-r0 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
+ "details": "shipped 3.6.5-r1 >= fixed 3.0.8-r0 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
  "affected": [
   {
    "package": {
@@ -28,8 +28,8 @@
    ],
    "database_specific": {
     "status": "fixed",
-    "derivation": "shipped 3.6.5-r5 >= fixed 3.0.8-r0 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
-    "shipped_version": "3.6.5-r5",
+    "derivation": "shipped 3.6.5-r1 >= fixed 3.0.8-r0 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
+    "shipped_version": "3.6.5-r1",
     "severity": null,
     "source": "recipe",
     "component_location": {
@@ -41,54 +41,11 @@
      "determined_by": "secfixes",
      "generated_via": "secfixes-carry",
      "index_sha256": null,
-     "is_public_surface": true,
+     "is_public_surface": null,
      "unsupplied": {
-      "index_sha256": "per-run: the sha256 of the index snapshot this run read is in the run provenance (provenance/<run>.json index.objects, keyed by index_uri)"
-     },
-     "index_observations": [
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
-       "arch": "aarch64",
-       "packages": [
-        "libcrypto3",
-        "libssl3",
-        "openssl",
-        "openssl-config-fipshardened",
-        "openssl-dbg",
-        "openssl-dev",
-        "openssl-doc",
-        "openssl-libs-static",
-        "openssl-misc"
-       ]
-      },
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
-       "arch": "noarch",
-       "packages": [
-        "openssl-config-fipshardened",
-        "openssl-doc",
-        "openssl-misc"
-       ]
-      },
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz",
-       "arch": "x86_64",
-       "packages": [
-        "libcrypto3",
-        "libssl3",
-        "openssl",
-        "openssl-config-fipshardened",
-        "openssl-dbg",
-        "openssl-dev",
-        "openssl-doc",
-        "openssl-libs-static",
-        "openssl-misc"
-       ]
-      }
-     ]
+      "index_sha256": "not supplied: no row for openssl@3.6.5-r1 in the index observations",
+      "is_public_surface": "not supplied: no row for openssl@3.6.5-r1 in the index observations"
+     }
     },
     "cleanstart": {
      "applies_to_subpackages": true
@@ -106,13 +63,12 @@
       "latest_event_status": "fixed",
       "latest_event_timestamp": "2026-11-10T19:38:25Z",
       "component_name": "openssl",
-      "component_version": "3.6.5-r5",
+      "component_version": "3.6.5-r1",
       "component_type": "apk",
       "component_location": "",
       "component_purl": "pkg:apk/openssl"
      }
-    ],
-    "origin": "openssl"
+    ]
    }
   }
  ],
@@ -131,8 +87,8 @@
   ],
   "severity_status": "not_assigned"
  },
- "modified": "2026-11-21T18:45:30Z",
  "published": "2026-11-10T19:38:25Z",
+ "modified": "2026-12-18T19:31:03Z",
  "references": [
   {
    "type": "ADVISORY",

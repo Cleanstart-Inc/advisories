@@ -1,0 +1,104 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "CleanStart",
+      "namespace": "https://cleanstart.com"
+    },
+    "title": "CVE-2026-111497 in CleanStart images (CLEANSTART-2026-LS90346)",
+    "tracking": {
+      "current_release_date": "2026-12-18T19:31:34Z",
+      "id": "CLEANSTART-2026-LS90346",
+      "initial_release_date": "2026-12-18T19:31:34Z",
+      "revision_history": [
+        {
+          "date": "2026-12-18T19:31:34Z",
+          "number": "1",
+          "summary": "Initial release."
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "full_product_names": [
+      {
+        "name": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+        "product_id": "CSAFPID-IMG-c828f72c37e1",
+        "product_identification_helper": {
+          "purl": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3"
+        }
+      },
+      {
+        "name": "brotli-libs 1.2.1-r0",
+        "product_id": "CSAFPID-PKG-079465629695",
+        "product_identification_helper": {
+          "purl": "pkg:apk/cleanstart/brotli-libs@1.2.1-r0"
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "brotli-libs 1.2.1-r0 in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-ce16344e7fad"
+        },
+        "product_reference": "CSAFPID-PKG-079465629695",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-111497",
+      "ids": [
+        {
+          "system_name": "CleanStart Advisory",
+          "text": "CLEANSTART-2026-LS90346"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE-2026-111497: fixed in 1.2.1-r0; shipped 1.2.1-r0; scan_completeness=COMPLETE",
+          "title": "CleanStart position"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "CSAFPID-REL-ce16344e7fad"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Fixed in the build shipped in this image.",
+          "product_ids": [
+            "CSAFPID-REL-ce16344e7fad"
+          ]
+        }
+      ],
+      "threats": [
+        {
+          "category": "exploit_status",
+          "date": "2026-11-14T01:47:12Z",
+          "details": "CISA KEV listed 2026-10-27, due 2026-11-10; EPSS 0.82641 (percentile 0.99673) as of 2026-11-16; point in time; re-issued when it changes",
+          "product_ids": [
+            "CSAFPID-REL-ce16344e7fad"
+          ]
+        }
+      ]
+    }
+  ]
+}

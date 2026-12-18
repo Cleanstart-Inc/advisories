@@ -4,8 +4,8 @@
  "upstream": [
   "CVE-2025-60876"
  ],
- "summary": "Security fix for CVE-2025-60876 applied in: busybox 1.38.0-r4",
- "details": "shipped 1.38.0-r4 is past upstream's fix (<= 1.37.0) per NVD [<= 1.37.0] (NVD status: active); fixed at our build 1.38.0-r4 (R1: the version written is ours)",
+ "summary": "CVE-2025-60876 in busybox \u2014 CleanStart position: under_investigation",
+ "details": "shipped 1.38.0-r1 is past upstream's fix (<= 1.37.0) per NVD [<= 1.37.0] (NVD status: active), but the recipe for busybox 1.38.0-r1 is not in our recipe corpus, so the version is not shown to be OUR build (R1)",
  "affected": [
   {
    "package": {
@@ -14,75 +14,26 @@
     "purl": "pkg:apk/cleanstart/busybox?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
    },
    "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped 1.38.0-r4 is past upstream's fix (<= 1.37.0) per NVD [<= 1.37.0] (NVD status: active); fixed at our build 1.38.0-r4 (R1: the version written is ours)",
-    "shipped_version": "1.38.0-r4",
+    "status": "under_investigation",
+    "derivation": "shipped 1.38.0-r1 is past upstream's fix (<= 1.37.0) per NVD [<= 1.37.0] (NVD status: active), but the recipe for busybox 1.38.0-r1 is not in our recipe corpus, so the version is not shown to be OUR build (R1)",
+    "shipped_version": "1.38.0-r1",
     "severity": "MEDIUM",
     "source": "upstream-range",
     "component_location": {
-     "paths": [],
-     "source": null,
-     "reason": "the scan carried no locations for this finding"
+     "paths": [
+      "/lib/apk/db/installed"
+     ],
+     "source": "grype artifact.locations[].path"
     },
     "provenance": {
      "determined_by": "scan",
      "generated_via": "scan",
      "index_sha256": null,
-     "is_public_surface": true,
+     "is_public_surface": null,
      "unsupplied": {
-      "index_sha256": "per-run: the sha256 of the index snapshot this run read is in the run provenance (provenance/<run>.json index.objects, keyed by index_uri)"
-     },
-     "index_observations": [
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
-       "arch": "aarch64",
-       "packages": [
-        "busybox",
-        "busybox-binsh",
-        "busybox-doc",
-        "busybox-extras",
-        "busybox-extras-openrc",
-        "busybox-ifupdown",
-        "busybox-mdev-openrc",
-        "busybox-openrc",
-        "busybox-static",
-        "busybox-suid",
-        "ssl_client"
-       ]
-      },
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
-       "arch": "noarch",
-       "packages": [
-        "busybox-binsh",
-        "busybox-doc",
-        "busybox-extras-openrc",
-        "busybox-ifupdown",
-        "busybox-mdev-openrc",
-        "busybox-openrc"
-       ]
-      },
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz",
-       "arch": "x86_64",
-       "packages": [
-        "busybox",
-        "busybox-binsh",
-        "busybox-doc",
-        "busybox-extras",
-        "busybox-extras-openrc",
-        "busybox-ifupdown",
-        "busybox-mdev-openrc",
-        "busybox-openrc",
-        "busybox-static",
-        "busybox-suid",
-        "ssl_client"
-       ]
-      }
-     ]
+      "index_sha256": "not supplied: no row for busybox@1.38.0-r1 in the index observations",
+      "is_public_surface": "not supplied: no row for busybox@1.38.0-r1 in the index observations"
+     }
     },
     "cleanstart": {
      "applies_to_subpackages": true
@@ -100,9 +51,6 @@
      "events": [
       {
        "introduced": "0"
-      },
-      {
-       "fixed": "1.38.0-r4"
       }
      ]
     }
@@ -110,29 +58,28 @@
    "ecosystem_specific": {
     "components": [
      {
-      "latest_event_status": "fixed",
-      "latest_event_timestamp": "2026-11-09T19:26:01Z",
+      "latest_event_status": "detection",
+      "latest_event_timestamp": "2026-12-18T19:31:03Z",
       "component_name": "busybox",
-      "component_version": "1.38.0-r4",
+      "component_version": "1.38.0-r1",
       "component_type": "apk",
-      "component_location": "",
+      "component_location": "/lib/apk/db/installed",
       "component_purl": "pkg:apk/busybox"
      }
-    ],
-    "origin": "busybox"
+    ]
    }
   }
  ],
  "database_specific": {
-  "cleanstart_status": "fixed",
+  "cleanstart_status": "under_investigation",
   "generated_by": "advisory-gen.py",
   "generated_via": "scan",
   "aliased_from": [
    "CLEANSTART-2026-EN38789"
   ],
-  "triage": "FIXED_BY_UPSTREAM_VERSION",
-  "triage_code": "TRIAGE-0001",
-  "evaluated_at": "2026-11-09T19:26:01Z",
+  "triage": "REFUSED_RECIPE_ABSENT",
+  "triage_code": "TRIAGE-0009",
+  "evaluated_at": "2026-12-18T19:31:03Z",
   "events": [
    {
     "timestamp": "2026-11-05T02:48:29Z",
@@ -141,6 +88,10 @@
    {
     "timestamp": "2026-11-09T19:26:01Z",
     "type": "fixed"
+   },
+   {
+    "timestamp": "2026-12-18T19:31:03Z",
+    "type": "detection"
    }
   ],
   "severity_scorers": [
@@ -152,7 +103,7 @@
   ]
  },
  "published": "2026-11-05T02:48:29Z",
- "modified": "2026-11-09T19:26:01Z",
+ "modified": "2026-12-18T19:31:03Z",
  "references": [
   {
    "type": "ADVISORY",

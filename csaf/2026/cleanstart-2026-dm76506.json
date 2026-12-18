@@ -1,0 +1,95 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "CleanStart",
+      "namespace": "https://cleanstart.com"
+    },
+    "title": "CVE-2026-86312 in CleanStart images (CLEANSTART-2026-DM76506)",
+    "tracking": {
+      "current_release_date": "2026-12-18T19:31:34Z",
+      "id": "CLEANSTART-2026-DM76506",
+      "initial_release_date": "2026-12-18T19:31:34Z",
+      "revision_history": [
+        {
+          "date": "2026-12-18T19:31:34Z",
+          "number": "1",
+          "summary": "Initial release."
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "full_product_names": [
+      {
+        "name": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+        "product_id": "CSAFPID-IMG-c828f72c37e1",
+        "product_identification_helper": {
+          "purl": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3"
+        }
+      },
+      {
+        "name": "solr-core 10.0.0",
+        "product_id": "CSAFPID-PKG-fe6a7d155564",
+        "product_identification_helper": {
+          "purl": "pkg:maven/org.apache.solr/solr-core@10.0.0"
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "solr-core 10.0.0 in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-273f1537051a"
+        },
+        "product_reference": "CSAFPID-PKG-fe6a7d155564",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-86312",
+      "ids": [
+        {
+          "system_name": "CleanStart Advisory",
+          "text": "CLEANSTART-2026-DM76506"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE-2026-86312: upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+          "title": "CleanStart position"
+        }
+      ],
+      "product_status": {
+        "under_investigation": [
+          "CSAFPID-REL-273f1537051a"
+        ]
+      },
+      "threats": [
+        {
+          "category": "exploit_status",
+          "date": "2026-11-14T01:47:12Z",
+          "details": "not in CISA KEV as of 2026-11-14T01:47:12Z; point in time; re-issued when it changes",
+          "product_ids": [
+            "CSAFPID-REL-273f1537051a"
+          ]
+        }
+      ]
+    }
+  ]
+}

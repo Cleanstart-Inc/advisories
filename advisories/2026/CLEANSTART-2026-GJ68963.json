@@ -2,16 +2,17 @@
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-GJ68963",
  "upstream": [
+  "GHSA-v5x9-67m3-7m56",
   "CVE-2026-118042"
  ],
- "summary": "Security fix for CVE-2026-118042 applied in: solr 10.0.0-r17",
- "details": "shipped solr is covered by the aports secdb union (main/community/triam); fixed at 10.0.0-r17",
+ "summary": "GHSA-v5x9-67m3-7m56 in a dependency vendored into solr \u2014 CleanStart position: under_investigation",
+ "details": "GHSA-v5x9-67m3-7m56 is reported against guava 33.7.2-jre, vendored inside the solr package we ship. Keyed on solr because that is the package a consumer can act on -- guava is not a package we ship independently.",
  "affected": [
   {
    "package": {
     "name": "solr",
     "ecosystem": "CleanStart",
-    "purl": "pkg:apk/cleanstart/solr"
+    "purl": "pkg:apk/cleanstart/solr?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
    },
    "ranges": [
     {
@@ -19,58 +20,91 @@
      "events": [
       {
        "introduced": "0"
-      },
-      {
-       "fixed": "10.0.0-r17"
       }
      ]
     }
    ],
    "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped solr is covered by the aports secdb union (main/community/triam); fixed at 10.0.0-r17",
-    "shipped_version": null,
-    "severity": null,
-    "source": "aports-secdb",
-    "branch_split": false,
+    "status": "under_investigation",
+    "derivation": "language-layer finding, keyed on its shipping apk origin (ADV-465 Part B), never on the vendored module",
+    "shipped_version": "33.7.2-jre",
+    "vendored_component": "guava 33.7.2-jre",
+    "source": "language-layer",
     "component_location": {
-     "paths": [],
-     "source": null,
-     "reason": "carried from the aports secdb union, not a scan finding"
+     "paths": [
+      "/usr/share/java/solr/server/solr-webapp/webapp/WEB-INF/lib/guava-33.7.2-jre.jar"
+     ],
+     "source": "grype artifact.locations[].path"
     },
+    "companion_skipped": "no single simple bound in the scanner report (constraints [], fix not-fixed [])",
     "provenance": {
      "determined_by": "scan",
-     "generated_via": "aports-secdb",
+     "generated_via": "language-layer",
      "index_sha256": null,
      "is_public_surface": null,
      "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+      "index_sha256": "not supplied: no row for solr@33.7.2-jre in the index observations",
+      "is_public_surface": "not supplied: no row for solr@33.7.2-jre in the index observations"
      }
+    },
+    "cleanstart": {
+     "applies_to_subpackages": true
+    },
+    "scan_completeness": {
+     "state": "COMPLETE",
+     "basis": "complete=true",
+     "skipped": null,
+     "accepted_by": null
     }
+   },
+   "ecosystem_specific": {
+    "components": [
+     {
+      "latest_event_status": "detection",
+      "latest_event_timestamp": "2026-12-18T19:31:03Z",
+      "component_name": "solr",
+      "component_version": "33.7.2-jre",
+      "component_type": "apk",
+      "component_location": "/usr/share/java/solr/server/solr-webapp/webapp/WEB-INF/lib/guava-33.7.2-jre.jar",
+      "component_purl": "pkg:apk/solr"
+     }
+    ]
    }
   }
  ],
  "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
+  "cleanstart_status": "under_investigation",
+  "generated_by": "advisory-gen.py",
+  "generated_via": "language-layer",
+  "registry": {
+   "reused_id": "CLEANSTART-2026-GJ68963",
+   "minted_would_have_been": "CLEANSTART-2026-GI03024"
+  },
+  "triage": "REFUSED_RANGE_ABSENT",
+  "triage_code": "TRIAGE-0010",
+  "evaluated_at": "2026-12-18T19:31:03Z",
+  "events": [
+   {
+    "timestamp": "2026-12-18T18:08:04Z",
+    "type": "fixed"
+   },
+   {
+    "timestamp": "2026-12-18T19:31:03Z",
+    "type": "detection"
+   }
+  ],
   "severity_status": "not_assigned"
  },
- "modified": "2026-12-18T18:08:04Z",
  "published": "2026-12-18T18:08:04Z",
+ "modified": "2026-12-18T19:31:03Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-GJ68963.json"
+   "url": "https://github.com/biswajitde/advisories/tree/main/advisories/2026/CLEANSTART-2026-GJ68963.json"
   },
   {
    "type": "WEB",
-   "url": "https://osv.dev/vulnerability/CVE-2026-118042"
-  },
-  {
-   "type": "WEB",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118042"
+   "url": "https://osv.dev/vulnerability/GHSA-v5x9-67m3-7m56"
   }
  ],
  "related": [],

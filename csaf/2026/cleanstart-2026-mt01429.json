@@ -1,0 +1,104 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "CleanStart",
+      "namespace": "https://cleanstart.com"
+    },
+    "title": "CVE-2020-14363 in CleanStart images (CLEANSTART-2026-MT01429)",
+    "tracking": {
+      "current_release_date": "2026-12-18T19:31:34Z",
+      "id": "CLEANSTART-2026-MT01429",
+      "initial_release_date": "2026-12-18T19:31:34Z",
+      "revision_history": [
+        {
+          "date": "2026-12-18T19:31:34Z",
+          "number": "1",
+          "summary": "Initial release."
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "full_product_names": [
+      {
+        "name": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+        "product_id": "CSAFPID-IMG-c828f72c37e1",
+        "product_identification_helper": {
+          "purl": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3"
+        }
+      },
+      {
+        "name": "libx11 1.8.9-r1",
+        "product_id": "CSAFPID-PKG-91510255182a",
+        "product_identification_helper": {
+          "purl": "pkg:apk/cleanstart/libx11@1.8.9-r1"
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libx11 1.8.9-r1 in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-595b7f321d3e"
+        },
+        "product_reference": "CSAFPID-PKG-91510255182a",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2020-14363",
+      "ids": [
+        {
+          "system_name": "CleanStart Advisory",
+          "text": "CLEANSTART-2026-MT01429"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE-2020-14363: fixed in 1.6.12-r0; shipped 1.8.9-r1; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+          "title": "CleanStart position"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "CSAFPID-REL-595b7f321d3e"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
+          "product_ids": [
+            "CSAFPID-REL-595b7f321d3e"
+          ]
+        }
+      ],
+      "threats": [
+        {
+          "category": "exploit_status",
+          "date": "2026-11-14T01:47:12Z",
+          "details": "not in CISA KEV as of 2026-11-14T01:47:12Z; EPSS 0.00562 (percentile 0.47285) as of 2026-11-16; point in time; re-issued when it changes",
+          "product_ids": [
+            "CSAFPID-REL-595b7f321d3e"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,36 +1,21 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-ZN94299",
+ "upstream": [
+  "CVE-2018-1000654"
+ ],
+ "summary": "Security fix for CVE-2018-1000654 applied in: libtasn1 4.14-r0",
+ "details": "shipped 4.21.0-r0 >= fixed 4.14-r0 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
  "affected": [
   {
-   "database_specific": {
-    "branch_split": false,
-    "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
-    },
-    "derivation": "shipped libtasn1 is covered by the aports secdb union (main/community/triam); fixed at 4.14-r0",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
    "package": {
-    "ecosystem": "CleanStart",
     "name": "libtasn1",
-    "purl": "pkg:apk/cleanstart/libtasn1"
+    "ecosystem": "CleanStart",
+    "purl": "pkg:apk/cleanstart/libtasn1?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
    },
    "ranges": [
     {
+     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
@@ -38,27 +23,108 @@
       {
        "fixed": "4.14-r0"
       }
-     ],
-     "type": "ECOSYSTEM"
+     ]
     }
-   ]
+   ],
+   "database_specific": {
+    "status": "fixed",
+    "derivation": "shipped 4.21.0-r0 >= fixed 4.14-r0 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
+    "shipped_version": "4.21.0-r0",
+    "severity": null,
+    "source": "recipe",
+    "component_location": {
+     "paths": [],
+     "source": null,
+     "reason": "carried from secfixes: the scan reported no finding, so there is no path"
+    },
+    "provenance": {
+     "determined_by": "secfixes",
+     "generated_via": "secfixes-carry",
+     "index_sha256": null,
+     "is_public_surface": true,
+     "unsupplied": {
+      "index_sha256": "per-run: the sha256 of the index snapshot this run read is in the run provenance (provenance/<run>.json index.objects, keyed by index_uri)"
+     },
+     "index_observations": [
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
+       "arch": "aarch64",
+       "packages": [
+        "libtasn1",
+        "libtasn1-dev",
+        "libtasn1-doc",
+        "libtasn1-progs"
+       ]
+      },
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
+       "arch": "noarch",
+       "packages": [
+        "libtasn1-doc"
+       ]
+      },
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz",
+       "arch": "x86_64",
+       "packages": [
+        "libtasn1",
+        "libtasn1-dev",
+        "libtasn1-doc",
+        "libtasn1-progs"
+       ]
+      }
+     ]
+    },
+    "cleanstart": {
+     "applies_to_subpackages": true
+    },
+    "scan_completeness": {
+     "state": "COMPLETE",
+     "basis": "complete=true",
+     "skipped": null,
+     "accepted_by": null
+    }
+   },
+   "ecosystem_specific": {
+    "components": [
+     {
+      "latest_event_status": "fixed",
+      "latest_event_timestamp": "2026-12-17T11:38:28Z",
+      "component_name": "libtasn1",
+      "component_version": "4.21.0-r0",
+      "component_type": "apk",
+      "component_location": "",
+      "component_purl": "pkg:apk/libtasn1"
+     }
+    ],
+    "origin": "libtasn1"
+   }
   }
  ],
- "credits": [],
  "database_specific": {
   "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
+  "generated_by": "advisory-gen.py",
+  "generated_via": "secfixes-carry",
+  "triage": "FIXED_BY_OUR_PATCH",
+  "triage_code": "TRIAGE-0002",
+  "evaluated_at": "2026-12-18T19:31:03Z",
+  "events": [
+   {
+    "timestamp": "2026-12-17T11:38:28Z",
+    "type": "fixed"
+   }
+  ],
   "severity_status": "not_assigned"
  },
- "details": "shipped libtasn1 is covered by the aports secdb union (main/community/triam); fixed at 4.14-r0",
- "id": "CLEANSTART-2026-ZN94299",
- "modified": "2026-12-17T11:38:28Z",
  "published": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-18T19:31:03Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-ZN94299.json"
+   "url": "https://github.com/biswajitde/advisories/tree/main/advisories/2026/CLEANSTART-2026-ZN94299.json"
   },
   {
    "type": "WEB",
@@ -70,9 +136,5 @@
   }
  ],
  "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2018-1000654 applied in: libtasn1 4.14-r0",
- "upstream": [
-  "CVE-2018-1000654"
- ]
+ "credits": []
 }

@@ -1,36 +1,21 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-MQ07069",
+ "upstream": [
+  "CVE-2019-12900"
+ ],
+ "summary": "Security fix for CVE-2019-12900 applied in: bzip2 1.0.6-r7",
+ "details": "shipped 1.0.8-r7 >= fixed 1.0.6-r7 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
  "affected": [
   {
-   "database_specific": {
-    "branch_split": false,
-    "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
-    },
-    "derivation": "shipped bzip2 is covered by the aports secdb union (main/community/triam); fixed at 1.0.6-r7",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
    "package": {
-    "ecosystem": "CleanStart",
     "name": "bzip2",
-    "purl": "pkg:apk/cleanstart/bzip2"
+    "ecosystem": "CleanStart",
+    "purl": "pkg:apk/cleanstart/bzip2?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
    },
    "ranges": [
     {
+     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
@@ -38,27 +23,110 @@
       {
        "fixed": "1.0.6-r7"
       }
-     ],
-     "type": "ECOSYSTEM"
+     ]
     }
-   ]
+   ],
+   "database_specific": {
+    "status": "fixed",
+    "derivation": "shipped 1.0.8-r7 >= fixed 1.0.6-r7 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
+    "shipped_version": "1.0.8-r7",
+    "severity": null,
+    "source": "recipe",
+    "component_location": {
+     "paths": [],
+     "source": null,
+     "reason": "carried from secfixes: the scan reported no finding, so there is no path"
+    },
+    "provenance": {
+     "determined_by": "secfixes",
+     "generated_via": "secfixes-carry",
+     "index_sha256": null,
+     "is_public_surface": true,
+     "unsupplied": {
+      "index_sha256": "per-run: the sha256 of the index snapshot this run read is in the run provenance (provenance/<run>.json index.objects, keyed by index_uri)"
+     },
+     "index_observations": [
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
+       "arch": "aarch64",
+       "packages": [
+        "bzip2",
+        "bzip2-dev",
+        "bzip2-doc",
+        "bzip2-static",
+        "libbz2"
+       ]
+      },
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
+       "arch": "noarch",
+       "packages": [
+        "bzip2-doc"
+       ]
+      },
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz",
+       "arch": "x86_64",
+       "packages": [
+        "bzip2",
+        "bzip2-dev",
+        "bzip2-doc",
+        "bzip2-static",
+        "libbz2"
+       ]
+      }
+     ]
+    },
+    "cleanstart": {
+     "applies_to_subpackages": true
+    },
+    "scan_completeness": {
+     "state": "COMPLETE",
+     "basis": "complete=true",
+     "skipped": null,
+     "accepted_by": null
+    }
+   },
+   "ecosystem_specific": {
+    "components": [
+     {
+      "latest_event_status": "fixed",
+      "latest_event_timestamp": "2026-12-17T11:38:28Z",
+      "component_name": "bzip2",
+      "component_version": "1.0.8-r7",
+      "component_type": "apk",
+      "component_location": "",
+      "component_purl": "pkg:apk/bzip2"
+     }
+    ],
+    "origin": "bzip2"
+   }
   }
  ],
- "credits": [],
  "database_specific": {
   "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
+  "generated_by": "advisory-gen.py",
+  "generated_via": "secfixes-carry",
+  "triage": "FIXED_BY_OUR_PATCH",
+  "triage_code": "TRIAGE-0002",
+  "evaluated_at": "2026-12-18T19:31:03Z",
+  "events": [
+   {
+    "timestamp": "2026-12-17T11:38:28Z",
+    "type": "fixed"
+   }
+  ],
   "severity_status": "not_assigned"
  },
- "details": "shipped bzip2 is covered by the aports secdb union (main/community/triam); fixed at 1.0.6-r7",
- "id": "CLEANSTART-2026-MQ07069",
- "modified": "2026-12-17T11:38:28Z",
  "published": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-18T19:31:03Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-MQ07069.json"
+   "url": "https://github.com/biswajitde/advisories/tree/main/advisories/2026/CLEANSTART-2026-MQ07069.json"
   },
   {
    "type": "WEB",
@@ -70,9 +138,5 @@
   }
  ],
  "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2019-12900 applied in: bzip2 1.0.6-r7",
- "upstream": [
-  "CVE-2019-12900"
- ]
+ "credits": []
 }

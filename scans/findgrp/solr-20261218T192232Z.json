@@ -1,0 +1,985 @@
+{
+ "code": "FINDGRP-0020",
+ "decision": "FINDGRP-0020\tNONDETERMINISTIC: a reordered copy of the input grouped differently.\tnum:rows=95\tnum:problems=50\tnum:dispositioned=95\tnum:refused=0\twhy=a reordered copy of the input grouped differently",
+ "detail": "a reordered copy of the input grouped differently",
+ "dispositions": [
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-YO24241::solr",
+   "reason": "identical file sha256 -> solr",
+   "row": 0
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-RT13280::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 1
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-UV90475::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 2
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-FM22364::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 3
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-FM22364::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 4
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-FM22364::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 5
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-FM22364::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 6
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-DM76506::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 7
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-UH49631::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 8
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-LP09978::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 9
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-OZ32941::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 10
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-MW15428::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 11
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-EO22582::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 12
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-EO22582::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 13
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-EY84064::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 14
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-UG84582::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 15
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-UG84582::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 16
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-UG84582::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 17
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-UG84582::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 18
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-EO22582::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 19
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-EO22582::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 20
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-LM73693::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 21
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-JJ31351::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 22
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-OB06079::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 23
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-LM00136::zlib",
+   "reason": "APKINDEX origin zlib",
+   "row": 24
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-MG07974::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 25
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-MG07974::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 26
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-MG07974::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 27
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-MG07974::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 28
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-EG59376::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 29
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-CQ48431::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 30
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-JR13640::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 31
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-PU42173::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 32
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-ZO39705::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 33
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-ZO39705::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 34
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-ZO39705::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 35
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-ZO39705::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 36
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-GU59517::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 37
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-GD80313::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 38
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-WK21269::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 39
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-FD30671::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 40
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-FD30671::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 41
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-FD30671::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 42
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-FD30671::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 43
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-IO60966::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 44
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-IO60966::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 45
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-UN87542::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 46
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-KN36919::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 47
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-IO60966::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 48
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-IO60966::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 49
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-CJ48606::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 50
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-CJ48606::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 51
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-CJ48606::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 52
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-CJ48606::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 53
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-OH81435::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 54
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-OH81435::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 55
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-OH81435::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 56
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-OH81435::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 57
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-AI49866::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 58
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-AI49866::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 59
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-AI49866::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 60
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-AI49866::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 61
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-AR61846::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 62
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-EN38789::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 63
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-EN38789::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 64
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-CH93892::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 65
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-CH93892::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 66
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-UW52292::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 67
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-UW52292::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 68
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-UW52292::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 69
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-UW52292::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 70
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-DA93784::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 71
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-DA93784::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 72
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-JN83200::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 73
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-JN83200::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 74
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-JN83200::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 75
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-JN83200::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 76
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-FI72020::zlib",
+   "reason": "APKINDEX origin zlib",
+   "row": 77
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-SX43215::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 78
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-SX43215::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 79
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-CQ55995::freetype",
+   "reason": "APKINDEX origin freetype",
+   "row": 80
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-BK11194::alsa-lib",
+   "reason": "APKINDEX origin alsa-lib",
+   "row": 81
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-OU02245::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 82
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-OU02245::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 83
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-UT02344::alsa-lib",
+   "reason": "APKINDEX origin alsa-lib",
+   "row": 84
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-RH34309::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 85
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-RH34309::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 86
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-RH34309::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 87
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-RH34309::solr",
+   "reason": "APKINDEX origin solr",
+   "row": 88
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-UV14235::alsa-lib",
+   "reason": "APKINDEX origin alsa-lib",
+   "row": 89
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-VJ43191::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 90
+  },
+  {
+   "code": "FINDGRP-0003",
+   "problem_id": "CLEANSTART-2026-VJ43191::busybox",
+   "reason": "APKINDEX origin busybox",
+   "row": 91
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-ZV81354::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 92
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-BO75224::solr",
+   "reason": "vendored_inside -> solr",
+   "row": 93
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-GJ68963::solr",
+   "reason": "identical file sha256 -> solr",
+   "row": 94
+  }
+ ],
+ "name": "NONDETERMINISTIC",
+ "summary": {
+  "codes": {
+   "FINDGRP-0001": 50,
+   "FINDGRP-0003": 45
+  },
+  "dispositioned": 95,
+  "fan_out": [
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-AI49866::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-AR61846::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-BK11194::alsa-lib",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-BO75224::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-CH93892::busybox",
+    "rows": 2
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-CJ48606::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-CQ48431::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-CQ55995::freetype",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-DA93784::busybox",
+    "rows": 2
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-DM76506::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-EG59376::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-EN38789::busybox",
+    "rows": 2
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-EO22582::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-EY84064::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-FD30671::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-FI72020::zlib",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-FM22364::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-GD80313::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-GJ68963::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-GU59517::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-IO60966::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-JJ31351::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-JN83200::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-JR13640::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-KN36919::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-LM00136::zlib",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-LM73693::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-LP09978::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-MG07974::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-MW15428::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-OB06079::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-OH81435::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-OU02245::busybox",
+    "rows": 2
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-OZ32941::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-PU42173::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-RH34309::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-RT13280::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-SX43215::busybox",
+    "rows": 2
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-UG84582::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-UH49631::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-UN87542::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-UT02344::alsa-lib",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-UV14235::alsa-lib",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-UV90475::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-UW52292::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-VJ43191::busybox",
+    "rows": 2
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-WK21269::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-YO24241::solr",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001",
+     "FINDGRP-0003",
+     "FINDGRP-0003",
+     "FINDGRP-0003"
+    ],
+    "problem_id": "CLEANSTART-2026-ZO39705::solr",
+    "rows": 4
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-ZV81354::solr",
+    "rows": 1
+   }
+  ],
+  "problems": 50,
+  "refused": 0,
+  "rows": 95
+ }
+}

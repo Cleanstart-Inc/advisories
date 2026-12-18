@@ -1,75 +1,115 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-UW52292",
+ "upstream": [
+  "CVE-2026-93451"
+ ],
+ "summary": "CVE-2026-93451 in solr \u2014 CleanStart position: under_investigation",
+ "details": "no fix version in our recipes and the scan carries no usable range; the pinned DB holds no NVD range naming solr (it names snappy-java)",
  "affected": [
   {
+   "package": {
+    "name": "solr",
+    "ecosystem": "CleanStart",
+    "purl": "pkg:apk/cleanstart/solr?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
+   },
    "database_specific": {
-    "branch_split": true,
+    "status": "under_investigation",
+    "derivation": "no fix version in our recipes and the scan carries no usable range; the pinned DB holds no NVD range naming solr (it names snappy-java)",
+    "shipped_version": "10.0.0-r16",
+    "severity": "MEDIUM",
+    "source": "none",
     "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
+     "paths": [
+      "/lib/apk/db/installed"
+     ],
+     "source": "grype artifact.locations[].path"
     },
-    "derivation": "shipped solr is covered by the aports secdb union (main/community/triam); fixed at 9.11.0-r0, 10.1.0-r0",
     "provenance": {
      "determined_by": "scan",
-     "generated_via": "aports-secdb",
+     "generated_via": "scan",
      "index_sha256": null,
      "is_public_surface": null,
      "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+      "index_sha256": "not supplied: no row for solr@10.0.0-r16 in the index observations",
+      "is_public_surface": "not supplied: no row for solr@10.0.0-r16 in the index observations"
      }
     },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
-   "package": {
-    "ecosystem": "CleanStart",
-    "name": "solr",
-    "purl": "pkg:apk/cleanstart/solr"
+    "cleanstart": {
+     "applies_to_subpackages": true
+    },
+    "scan_completeness": {
+     "state": "COMPLETE",
+     "basis": "complete=true",
+     "skipped": null,
+     "accepted_by": null
+    }
    },
    "ranges": [
     {
+     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
-      },
-      {
-       "fixed": "9.11.0-r0"
       }
-     ],
-     "type": "ECOSYSTEM"
-    },
-    {
-     "events": [
-      {
-       "introduced": "0"
-      },
-      {
-       "fixed": "10.1.0-r0"
-      }
-     ],
-     "type": "ECOSYSTEM"
+     ]
     }
-   ]
+   ],
+   "ecosystem_specific": {
+    "components": [
+     {
+      "latest_event_status": "detection",
+      "latest_event_timestamp": "2026-12-18T19:31:03Z",
+      "component_name": "solr",
+      "component_version": "10.0.0-r16",
+      "component_type": "apk",
+      "component_location": "/lib/apk/db/installed",
+      "component_purl": "pkg:apk/solr"
+     }
+    ]
+   }
   }
  ],
- "credits": [],
  "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
-  "severity_status": "not_assigned"
+  "cleanstart_status": "under_investigation",
+  "generated_by": "advisory-gen.py",
+  "generated_via": "scan",
+  "aliased_from": [
+   "CLEANSTART-2026-LQ61304",
+   "CLEANSTART-2026-UW52292"
+  ],
+  "triage": "REFUSED_RANGE_ABSENT",
+  "triage_code": "TRIAGE-0010",
+  "evaluated_at": "2026-12-18T19:31:03Z",
+  "events": [
+   {
+    "timestamp": "2026-12-17T11:38:28Z",
+    "type": "fixed"
+   },
+   {
+    "timestamp": "2026-12-18T19:31:03Z",
+    "type": "detection"
+   }
+  ],
+  "severity_scorers": [
+   {
+    "type": "CVSS_V3",
+    "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+    "scorer": "disclosure@vulncheck.com"
+   },
+   {
+    "type": "CVSS_V4",
+    "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "scorer": "disclosure@vulncheck.com"
+   }
+  ]
  },
- "details": "shipped solr is covered by the aports secdb union (main/community/triam); fixed at 9.11.0-r0, 10.1.0-r0",
- "id": "CLEANSTART-2026-UW52292",
- "modified": "2026-12-17T11:38:28Z",
  "published": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-18T19:31:03Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-UW52292.json"
+   "url": "https://github.com/biswajitde/advisories/tree/main/advisories/2026/CLEANSTART-2026-UW52292.json"
   },
   {
    "type": "WEB",
@@ -81,9 +121,15 @@
   }
  ],
  "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-93451 applied in: solr 9.11.0-r0",
- "upstream": [
-  "CVE-2026-93451"
+ "credits": [],
+ "severity": [
+  {
+   "type": "CVSS_V3",
+   "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+  },
+  {
+   "type": "CVSS_V4",
+   "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+  }
  ]
 }

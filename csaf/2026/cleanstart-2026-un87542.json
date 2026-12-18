@@ -1,0 +1,95 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "CleanStart",
+      "namespace": "https://cleanstart.com"
+    },
+    "title": "CVE-2026-147407 in CleanStart images (CLEANSTART-2026-UN87542)",
+    "tracking": {
+      "current_release_date": "2026-12-18T19:31:34Z",
+      "id": "CLEANSTART-2026-UN87542",
+      "initial_release_date": "2026-12-18T19:31:34Z",
+      "revision_history": [
+        {
+          "date": "2026-12-18T19:31:34Z",
+          "number": "1",
+          "summary": "Initial release."
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "full_product_names": [
+      {
+        "name": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+        "product_id": "CSAFPID-IMG-c828f72c37e1",
+        "product_identification_helper": {
+          "purl": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3"
+        }
+      },
+      {
+        "name": "netty-handler 4.2.17.Final",
+        "product_id": "CSAFPID-PKG-b4ee2c5306b1",
+        "product_identification_helper": {
+          "purl": "pkg:maven/io.netty/netty-handler@4.2.17.Final"
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "netty-handler 4.2.17.Final in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-c6cfa7917e7f"
+        },
+        "product_reference": "CSAFPID-PKG-b4ee2c5306b1",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-147407",
+      "ids": [
+        {
+          "system_name": "CleanStart Advisory",
+          "text": "CLEANSTART-2026-UN87542"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE-2026-147407: upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+          "title": "CleanStart position"
+        }
+      ],
+      "product_status": {
+        "under_investigation": [
+          "CSAFPID-REL-c6cfa7917e7f"
+        ]
+      },
+      "threats": [
+        {
+          "category": "exploit_status",
+          "date": "2026-11-14T01:47:12Z",
+          "details": "not in CISA KEV as of 2026-11-14T01:47:12Z; point in time; re-issued when it changes",
+          "product_ids": [
+            "CSAFPID-REL-c6cfa7917e7f"
+          ]
+        }
+      ]
+    }
+  ]
+}

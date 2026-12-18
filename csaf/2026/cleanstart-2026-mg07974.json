@@ -1,0 +1,113 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "CleanStart",
+      "namespace": "https://cleanstart.com"
+    },
+    "title": "CVE-2026-102554 in CleanStart images (CLEANSTART-2026-MG07974)",
+    "tracking": {
+      "current_release_date": "2026-12-18T19:31:34Z",
+      "id": "CLEANSTART-2026-MG07974",
+      "initial_release_date": "2026-12-18T19:31:34Z",
+      "revision_history": [
+        {
+          "date": "2026-12-18T19:31:34Z",
+          "number": "1",
+          "summary": "Initial release."
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "full_product_names": [
+      {
+        "name": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+        "product_id": "CSAFPID-IMG-c828f72c37e1",
+        "product_identification_helper": {
+          "purl": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3"
+        }
+      },
+      {
+        "name": "solr-oci-compat 10.0.0-r16",
+        "product_id": "CSAFPID-PKG-4aeefdb83623",
+        "product_identification_helper": {
+          "purl": "pkg:apk/cleanstart/solr-oci-compat@10.0.0-r16"
+        }
+      },
+      {
+        "name": "solr 10.0.0-r16",
+        "product_id": "CSAFPID-PKG-7d6eaee4f497",
+        "product_identification_helper": {
+          "purl": "pkg:apk/cleanstart/solr@10.0.0-r16"
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "solr 10.0.0-r16 in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-db6100762175"
+        },
+        "product_reference": "CSAFPID-PKG-7d6eaee4f497",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "solr-oci-compat 10.0.0-r16 in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-e447a5024391"
+        },
+        "product_reference": "CSAFPID-PKG-4aeefdb83623",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-102554",
+      "ids": [
+        {
+          "system_name": "CleanStart Advisory",
+          "text": "CLEANSTART-2026-MG07974"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE-2026-102554: upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; records=CLEANSTART-2026-MG07974; id_withheld=duplicate-in-document; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+          "title": "CleanStart position"
+        }
+      ],
+      "product_status": {
+        "under_investigation": [
+          "CSAFPID-REL-db6100762175",
+          "CSAFPID-REL-e447a5024391"
+        ]
+      },
+      "threats": [
+        {
+          "category": "exploit_status",
+          "date": "2026-11-14T01:47:12Z",
+          "details": "not in CISA KEV as of 2026-11-14T01:47:12Z; EPSS 0.00352 (percentile 0.29313) as of 2026-11-16; point in time; re-issued when it changes",
+          "product_ids": [
+            "CSAFPID-REL-db6100762175",
+            "CSAFPID-REL-e447a5024391"
+          ]
+        }
+      ]
+    }
+  ]
+}

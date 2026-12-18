@@ -16,7 +16,7 @@
     },
     "title": "CVE-2019-1547 in CleanStart images (CLEANSTART-2026-IJ30953)",
     "tracking": {
-      "current_release_date": "2026-11-10T19:38:34Z",
+      "current_release_date": "2026-12-18T19:31:34Z",
       "id": "CLEANSTART-2026-IJ30953",
       "initial_release_date": "2026-11-10T19:38:34Z",
       "revision_history": [
@@ -24,10 +24,15 @@
           "date": "2026-11-10T19:38:34Z",
           "number": "1",
           "summary": "Initial release."
+        },
+        {
+          "date": "2026-12-18T19:31:34Z",
+          "number": "2",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
@@ -40,10 +45,24 @@
         }
       },
       {
+        "name": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+        "product_id": "CSAFPID-IMG-c828f72c37e1",
+        "product_identification_helper": {
+          "purl": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3"
+        }
+      },
+      {
         "name": "libssl3 3.6.5-r5",
         "product_id": "CSAFPID-PKG-23f6c8a79954",
         "product_identification_helper": {
           "purl": "pkg:apk/cleanstart/libssl3@3.6.5-r5"
+        }
+      },
+      {
+        "name": "libcrypto3 3.6.5-r1",
+        "product_id": "CSAFPID-PKG-5204d5fae7cb",
+        "product_identification_helper": {
+          "purl": "pkg:apk/cleanstart/libcrypto3@3.6.5-r1"
         }
       },
       {
@@ -55,6 +74,15 @@
       }
     ],
     "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libcrypto3 3.6.5-r1 in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-10836e6c85f9"
+        },
+        "product_reference": "CSAFPID-PKG-5204d5fae7cb",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      },
       {
         "category": "default_component_of",
         "full_product_name": {
@@ -87,12 +115,13 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2019-1547: fixed in 1.1.1d-r1; shipped 3.6.5-r5; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+          "text": "CVE-2019-1547: fixed in 1.1.1d-r1; shipped 3.6.5-r1; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE | fixed in 1.1.1d-r1; shipped 3.6.5-r5; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
           "title": "CleanStart position"
         }
       ],
       "product_status": {
         "fixed": [
+          "CSAFPID-REL-10836e6c85f9",
           "CSAFPID-REL-49f1c3e97843",
           "CSAFPID-REL-519c31804c50"
         ]
@@ -102,6 +131,7 @@
           "category": "vendor_fix",
           "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
           "product_ids": [
+            "CSAFPID-REL-10836e6c85f9",
             "CSAFPID-REL-49f1c3e97843",
             "CSAFPID-REL-519c31804c50"
           ]
@@ -115,6 +145,14 @@
           "product_ids": [
             "CSAFPID-REL-49f1c3e97843",
             "CSAFPID-REL-519c31804c50"
+          ]
+        },
+        {
+          "category": "exploit_status",
+          "date": "2026-11-14T01:47:12Z",
+          "details": "not in CISA KEV as of 2026-11-14T01:47:12Z; EPSS 0.01129 (percentile 0.66914) as of 2026-11-16; point in time; re-issued when it changes",
+          "product_ids": [
+            "CSAFPID-REL-10836e6c85f9"
           ]
         }
       ]

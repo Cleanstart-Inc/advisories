@@ -1,0 +1,123 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "CleanStart",
+      "namespace": "https://cleanstart.com"
+    },
+    "title": "CVE-2021-39537 in CleanStart images (CLEANSTART-2026-GY69023)",
+    "tracking": {
+      "current_release_date": "2026-12-18T19:31:34Z",
+      "id": "CLEANSTART-2026-GY69023",
+      "initial_release_date": "2026-12-18T19:31:34Z",
+      "revision_history": [
+        {
+          "date": "2026-12-18T19:31:34Z",
+          "number": "1",
+          "summary": "Initial release."
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "full_product_names": [
+      {
+        "name": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+        "product_id": "CSAFPID-IMG-c828f72c37e1",
+        "product_identification_helper": {
+          "purl": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3"
+        }
+      },
+      {
+        "name": "libncursesw 6.5_p20241109-r2",
+        "product_id": "CSAFPID-PKG-51355b52fb57",
+        "product_identification_helper": {
+          "purl": "pkg:apk/cleanstart/libncursesw@6.5_p20241109-r2"
+        }
+      },
+      {
+        "name": "ncurses-terminfo-base 6.5_p20241109-r2",
+        "product_id": "CSAFPID-PKG-a3162abc04bf",
+        "product_identification_helper": {
+          "purl": "pkg:apk/cleanstart/ncurses-terminfo-base@6.5_p20241109-r2"
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "ncurses-terminfo-base 6.5_p20241109-r2 in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-0c78c292fee0"
+        },
+        "product_reference": "CSAFPID-PKG-a3162abc04bf",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "libncursesw 6.5_p20241109-r2 in pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
+          "product_id": "CSAFPID-REL-b8d8819096b7"
+        },
+        "product_reference": "CSAFPID-PKG-51355b52fb57",
+        "relates_to_product_reference": "CSAFPID-IMG-c828f72c37e1"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2021-39537",
+      "ids": [
+        {
+          "system_name": "CleanStart Advisory",
+          "text": "CLEANSTART-2026-GY69023"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE-2021-39537: fixed in 6.2_p20200530-r0; shipped 6.5_p20241109-r2; scan_completeness=COMPLETE",
+          "title": "CleanStart position"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "CSAFPID-REL-0c78c292fee0",
+          "CSAFPID-REL-b8d8819096b7"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Fixed in the build shipped in this image.",
+          "product_ids": [
+            "CSAFPID-REL-0c78c292fee0",
+            "CSAFPID-REL-b8d8819096b7"
+          ]
+        }
+      ],
+      "threats": [
+        {
+          "category": "exploit_status",
+          "date": "2026-11-14T01:47:12Z",
+          "details": "not in CISA KEV as of 2026-11-14T01:47:12Z; EPSS 0.03243 (percentile 0.88514) as of 2026-11-16; point in time; re-issued when it changes",
+          "product_ids": [
+            "CSAFPID-REL-0c78c292fee0",
+            "CSAFPID-REL-b8d8819096b7"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,78 +1,112 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-YO24241",
+ "upstream": [
+  "GHSA-qhr7-h655-pw6r",
+  "CVE-2026-44825"
+ ],
+ "summary": "GHSA-qhr7-h655-pw6r in a dependency vendored into solr \u2014 CleanStart position: under_investigation",
+ "details": "GHSA-qhr7-h655-pw6r is reported against solr-core 10.0.0, vendored inside the solr package we ship. Keyed on solr because that is the package a consumer can act on -- solr-core is not a package we ship independently.",
  "affected": [
   {
-   "database_specific": {
-    "branch_split": false,
-    "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
-    },
-    "derivation": "shipped solr is covered by the aports secdb union (main/community/triam); fixed at 9.9.0-r1",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
    "package": {
-    "ecosystem": "CleanStart",
     "name": "solr",
-    "purl": "pkg:apk/cleanstart/solr"
+    "ecosystem": "CleanStart",
+    "purl": "pkg:apk/cleanstart/solr?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
    },
    "ranges": [
     {
+     "type": "ECOSYSTEM",
      "events": [
       {
        "introduced": "0"
-      },
-      {
-       "fixed": "9.9.0-r1"
       }
-     ],
-     "type": "ECOSYSTEM"
+     ]
     }
-   ]
+   ],
+   "database_specific": {
+    "status": "under_investigation",
+    "derivation": "language-layer finding, keyed on its shipping apk origin (ADV-465 Part B), never on the vendored module",
+    "shipped_version": "10.0.0",
+    "vendored_component": "solr-core 10.0.0",
+    "source": "language-layer",
+    "component_location": {
+     "paths": [
+      "/usr/share/java/solr/server/solr-webapp/webapp/WEB-INF/lib/solr-core-10.0.0.jar"
+     ],
+     "source": "grype artifact.locations[].path"
+    },
+    "companion_skipped": "no single simple bound in the scanner report (constraints [], fix not-fixed [])",
+    "provenance": {
+     "determined_by": "scan",
+     "generated_via": "language-layer",
+     "index_sha256": null,
+     "is_public_surface": null,
+     "unsupplied": {
+      "index_sha256": "not supplied: no row for solr@10.0.0 in the index observations",
+      "is_public_surface": "not supplied: no row for solr@10.0.0 in the index observations"
+     }
+    },
+    "cleanstart": {
+     "applies_to_subpackages": true
+    },
+    "scan_completeness": {
+     "state": "COMPLETE",
+     "basis": "complete=true",
+     "skipped": null,
+     "accepted_by": null
+    }
+   },
+   "ecosystem_specific": {
+    "components": [
+     {
+      "latest_event_status": "detection",
+      "latest_event_timestamp": "2026-12-18T19:31:03Z",
+      "component_name": "solr",
+      "component_version": "10.0.0",
+      "component_type": "apk",
+      "component_location": "/usr/share/java/solr/server/solr-webapp/webapp/WEB-INF/lib/solr-core-10.0.0.jar",
+      "component_purl": "pkg:apk/solr"
+     }
+    ]
+   }
   }
  ],
- "credits": [],
  "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
+  "cleanstart_status": "under_investigation",
+  "generated_by": "advisory-gen.py",
+  "generated_via": "language-layer",
+  "registry": {
+   "reused_id": "CLEANSTART-2026-YO24241",
+   "minted_would_have_been": "CLEANSTART-2026-MW41264"
+  },
+  "triage": "REFUSED_RANGE_ABSENT",
+  "triage_code": "TRIAGE-0010",
+  "evaluated_at": "2026-12-18T19:31:03Z",
+  "events": [
+   {
+    "timestamp": "2026-12-17T11:38:28Z",
+    "type": "fixed"
+   },
+   {
+    "timestamp": "2026-12-18T19:31:03Z",
+    "type": "detection"
+   }
+  ],
   "severity_status": "not_assigned"
  },
- "details": "shipped solr is covered by the aports secdb union (main/community/triam); fixed at 9.9.0-r1",
- "id": "CLEANSTART-2026-YO24241",
- "modified": "2026-12-17T11:38:28Z",
  "published": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-18T19:31:03Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-YO24241.json"
+   "url": "https://github.com/biswajitde/advisories/tree/main/advisories/2026/CLEANSTART-2026-YO24241.json"
   },
   {
    "type": "WEB",
-   "url": "https://osv.dev/vulnerability/CVE-2026-44825"
-  },
-  {
-   "type": "WEB",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44825"
+   "url": "https://osv.dev/vulnerability/GHSA-qhr7-h655-pw6r"
   }
  ],
  "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-44825 applied in: solr 9.9.0-r1",
- "upstream": [
-  "CVE-2026-44825"
- ]
+ "credits": []
 }
