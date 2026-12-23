@@ -81,7 +81,7 @@
      "type": "ECOSYSTEM",
      "events": [
       {
-       "introduced": "1.2.12"
+       "introduced": "0"
       },
       {
        "fixed": "1.3.2-r4"
