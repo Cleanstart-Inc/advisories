@@ -1,6 +1,6 @@
 {
  "component_location_source": "grype artifact.locations[].path",
- "determined_at": "2026-12-23T12:04:51Z",
+ "determined_at": "2026-12-23T13:20:40Z",
  "index": {
   "objects": {
    "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz": [
