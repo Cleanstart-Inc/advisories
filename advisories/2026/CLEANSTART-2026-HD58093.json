@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 9.1.10-r5, 9.2.8-r7, 9.3.9-r0, 9.4.2-r3",
+    "derivation": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 9.1.10-r5, 9.2.8-r7, 9.3.8-r1, 9.4.2-r3",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "9.2_alpha"
       },
       {
        "fixed": "9.2.8-r7"
@@ -55,10 +55,10 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "9.3_alpha"
       },
       {
-       "fixed": "9.3.9-r0"
+       "fixed": "9.3.8-r1"
       }
      ],
      "type": "ECOSYSTEM"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "9.4_alpha"
       },
       {
        "fixed": "9.4.2-r3"
@@ -84,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 9.1.10-r5, 9.2.8-r7, 9.3.9-r0, 9.4.2-r3",
+ "details": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 9.1.10-r5, 9.2.8-r7, 9.3.8-r1, 9.4.2-r3",
  "id": "CLEANSTART-2026-HD58093",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T10:21:15Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

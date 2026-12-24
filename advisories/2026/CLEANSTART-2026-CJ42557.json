@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "7.8_alpha"
       },
       {
        "fixed": "7.9.6-r0"
@@ -64,7 +64,7 @@
  },
  "details": "shipped schema-registry is covered by the aports secdb union (main/community/triam); fixed at 7.7.8-r0, 7.9.6-r0",
  "id": "CLEANSTART-2026-CJ42557",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T10:21:15Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
