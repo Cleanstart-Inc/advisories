@@ -2,13 +2,13 @@
  "affected": [
   {
    "database_specific": {
-    "branch_split": false,
+    "branch_split": true,
     "component_location": {
      "paths": [],
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped kafka is covered by the aports secdb union (main/community/triam); fixed at 4.4.0-r3",
+    "derivation": "shipped kafka is covered by the aports secdb union (main/community/triam); fixed at 4.1.2-r8, 4.2.2-r3, 4.3.2-r3, 4.4.0-r3",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,6 +36,39 @@
        "introduced": "0"
       },
       {
+       "fixed": "4.1.2-r8"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.2_alpha"
+      },
+      {
+       "fixed": "4.2.2-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.3_alpha"
+      },
+      {
+       "fixed": "4.3.2-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.4_alpha"
+      },
+      {
        "fixed": "4.4.0-r3"
       }
      ],
@@ -51,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped kafka is covered by the aports secdb union (main/community/triam); fixed at 4.4.0-r3",
+ "details": "shipped kafka is covered by the aports secdb union (main/community/triam); fixed at 4.1.2-r8, 4.2.2-r3, 4.3.2-r3, 4.4.0-r3",
  "id": "CLEANSTART-2026-QD36033",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -71,7 +104,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-150716 applied in: kafka 4.4.0-r3",
+ "summary": "Security fix for CVE-2026-150716 applied in: kafka 4.1.2-r8",
  "upstream": [
   "CVE-2026-150716"
  ]

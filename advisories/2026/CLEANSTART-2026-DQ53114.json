@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.20_alpha"
       },
       {
        "fixed": "1.20.4-r9"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.21_alpha"
       },
       {
        "fixed": "1.21.4-r10"
@@ -75,7 +75,7 @@
  },
  "details": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.19.5-r3, 1.20.4-r9, 1.21.4-r10",
  "id": "CLEANSTART-2026-DQ53114",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

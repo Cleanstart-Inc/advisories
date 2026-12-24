@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped elasticsearch is covered by the aports secdb union (main/community/triam); fixed at 9.2.8-r3, 9.3.8-r1, 9.4.4-r4",
+    "derivation": "shipped elasticsearch is covered by the aports secdb union (main/community/triam); fixed at 9.2.8-r4, 9.3.8-r1, 9.4.4-r4",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,7 +36,7 @@
        "introduced": "0"
       },
       {
-       "fixed": "9.2.8-r3"
+       "fixed": "9.2.8-r4"
       }
      ],
      "type": "ECOSYSTEM"
@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "9.3_alpha"
       },
       {
        "fixed": "9.3.8-r1"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "9.4_alpha"
       },
       {
        "fixed": "9.4.4-r4"
@@ -73,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped elasticsearch is covered by the aports secdb union (main/community/triam); fixed at 9.2.8-r3, 9.3.8-r1, 9.4.4-r4",
+ "details": "shipped elasticsearch is covered by the aports secdb union (main/community/triam); fixed at 9.2.8-r4, 9.3.8-r1, 9.4.4-r4",
  "id": "CLEANSTART-2026-HE00974",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -93,7 +93,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-58059 applied in: elasticsearch 9.2.8-r3",
+ "summary": "Security fix for CVE-2026-58059 applied in: elasticsearch 9.2.8-r4",
  "upstream": [
   "CVE-2026-58059"
  ]

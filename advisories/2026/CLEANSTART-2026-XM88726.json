@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.22_alpha"
       },
       {
        "fixed": "1.22.1-r15"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.23_alpha"
       },
       {
        "fixed": "1.23.0-r8"
@@ -75,7 +75,7 @@
  },
  "details": "shipped knative-serving is covered by the aports secdb union (main/community/triam); fixed at 1.21.3-r11, 1.22.1-r15, 1.23.0-r8",
  "id": "CLEANSTART-2026-XM88726",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

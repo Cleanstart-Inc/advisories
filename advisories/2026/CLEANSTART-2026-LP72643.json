@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.2_alpha"
       },
       {
        "fixed": "3.2.12-r3"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.3_alpha"
       },
       {
        "fixed": "3.3.19-r3"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.4_alpha"
       },
       {
        "fixed": "3.4.5-r1"
@@ -86,7 +86,7 @@
  },
  "details": "shipped argo-cd is covered by the aports secdb union (main/community/triam); fixed at 3.1.16-r4, 3.2.12-r3, 3.3.19-r3, 3.4.5-r1",
  "id": "CLEANSTART-2026-LP72643",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

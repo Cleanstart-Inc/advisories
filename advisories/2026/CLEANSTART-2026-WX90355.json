@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 9.2.8-r4, 9.3.4-r4, 9.4.2-r1",
+    "derivation": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 9.1.10-r3, 9.2.8-r4, 9.3.4-r4, 9.4.2-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,6 +36,17 @@
        "introduced": "0"
       },
       {
+       "fixed": "9.1.10-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "9.2_alpha"
+      },
+      {
        "fixed": "9.2.8-r4"
       }
      ],
@@ -44,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "9.3_alpha"
       },
       {
        "fixed": "9.3.4-r4"
@@ -55,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "9.4_alpha"
       },
       {
        "fixed": "9.4.2-r1"
@@ -73,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 9.2.8-r4, 9.3.4-r4, 9.4.2-r1",
+ "details": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 9.1.10-r3, 9.2.8-r4, 9.3.4-r4, 9.4.2-r1",
  "id": "CLEANSTART-2026-WX90355",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -93,7 +104,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-2303 applied in: elastic-beats 9.2.8-r4",
+ "summary": "Security fix for CVE-2026-2303 applied in: elastic-beats 9.1.10-r3",
  "upstream": [
   "CVE-2026-2303"
  ]

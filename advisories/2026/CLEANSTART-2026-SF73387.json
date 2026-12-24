@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped caddy is covered by the aports secdb union (main/community/triam); fixed at 2.8.4-r1, 2.9.1-r1",
+    "derivation": "shipped caddy is covered by the aports secdb union (main/community/triam); fixed at 2.8.4-r2, 2.9.1-r2",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,7 +36,7 @@
        "introduced": "0"
       },
       {
-       "fixed": "2.8.4-r1"
+       "fixed": "2.8.4-r2"
       }
      ],
      "type": "ECOSYSTEM"
@@ -44,10 +44,10 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.9_alpha"
       },
       {
-       "fixed": "2.9.1-r1"
+       "fixed": "2.9.1-r2"
       }
      ],
      "type": "ECOSYSTEM"
@@ -62,9 +62,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped caddy is covered by the aports secdb union (main/community/triam); fixed at 2.8.4-r1, 2.9.1-r1",
+ "details": "shipped caddy is covered by the aports secdb union (main/community/triam); fixed at 2.8.4-r2, 2.9.1-r2",
  "id": "CLEANSTART-2026-SF73387",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +82,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-32286 applied in: caddy 2.8.4-r1",
+ "summary": "Security fix for CVE-2026-32286 applied in: caddy 2.8.4-r2",
  "upstream": [
   "CVE-2026-32286"
  ]

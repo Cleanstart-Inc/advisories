@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.22_alpha"
       },
       {
        "fixed": "0.22.4-r1"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.23_alpha"
       },
       {
        "fixed": "0.23.0-r0"
@@ -75,7 +75,7 @@
  },
  "details": "shipped nats-server-config-reloader is covered by the aports secdb union (main/community/triam); fixed at 0.21.1-r0, 0.22.4-r1, 0.23.0-r0",
  "id": "CLEANSTART-2026-VZ38619",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

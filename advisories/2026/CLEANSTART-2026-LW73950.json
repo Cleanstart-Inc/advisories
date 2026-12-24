@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.160_alpha"
       },
       {
        "fixed": "0.160.0-r4"
@@ -64,7 +64,7 @@
  },
  "details": "shipped opentelemetry-collector-contrib is covered by the aports secdb union (main/community/triam); fixed at 0.159.0-r4, 0.160.0-r4",
  "id": "CLEANSTART-2026-LW73950",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

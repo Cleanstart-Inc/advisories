@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "5.1_alpha"
       },
       {
        "fixed": "6.0.4-r7"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "6.1_alpha"
       },
       {
        "fixed": "7.1.1-r7"
@@ -75,7 +75,7 @@
  },
  "details": "shipped minio-operator-fips is covered by the aports secdb union (main/community/triam); fixed at 5.0.18-r7, 6.0.4-r7, 7.1.1-r7",
  "id": "CLEANSTART-2026-AU76180",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

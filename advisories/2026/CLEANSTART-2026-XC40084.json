@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.20_alpha"
       },
       {
        "fixed": "2.20.1-r10"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.21_alpha"
       },
       {
        "fixed": "2.22.4-r2"
@@ -75,7 +75,7 @@
  },
  "details": "shipped rabbitmq-cluster-operator is covered by the aports secdb union (main/community/triam); fixed at 2.19.2-r8, 2.20.1-r10, 2.22.4-r2",
  "id": "CLEANSTART-2026-XC40084",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

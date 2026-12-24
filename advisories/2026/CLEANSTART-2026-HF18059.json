@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.39_alpha"
       },
       {
        "fixed": "1.39.12-r0"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.40_alpha"
       },
       {
        "fixed": "1.40.0-r0"
@@ -75,7 +75,7 @@
  },
  "details": "shipped weaviate-fips is covered by the aports secdb union (main/community/triam); fixed at 1.38.20-r2, 1.39.12-r0, 1.40.0-r0",
  "id": "CLEANSTART-2026-HF18059",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

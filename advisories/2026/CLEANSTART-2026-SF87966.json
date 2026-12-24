@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped gitea is covered by the aports secdb union (main/community/triam); fixed at 28.1.0-r1, 28.3.0-r2, 28.4.0-r1",
+    "derivation": "shipped gitea is covered by the aports secdb union (main/community/triam); fixed at 1.27.3-r6, 28.4.0-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,7 +36,7 @@
        "introduced": "0"
       },
       {
-       "fixed": "28.1.0-r1"
+       "fixed": "1.27.3-r6"
       }
      ],
      "type": "ECOSYSTEM"
@@ -44,18 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
-      },
-      {
-       "fixed": "28.3.0-r2"
-      }
-     ],
-     "type": "ECOSYSTEM"
-    },
-    {
-     "events": [
-      {
-       "introduced": "0"
+       "introduced": "1.28_alpha"
       },
       {
        "fixed": "28.4.0-r1"
@@ -73,9 +62,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped gitea is covered by the aports secdb union (main/community/triam); fixed at 28.1.0-r1, 28.3.0-r2, 28.4.0-r1",
+ "details": "shipped gitea is covered by the aports secdb union (main/community/triam); fixed at 1.27.3-r6, 28.4.0-r1",
  "id": "CLEANSTART-2026-SF87966",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -93,7 +82,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-97048 applied in: gitea 28.1.0-r1",
+ "summary": "Security fix for CVE-2026-97048 applied in: gitea 1.27.3-r6",
  "upstream": [
   "CVE-2026-97048"
  ]

@@ -1,54 +1,14 @@
 {
- "schema_version": "1.9.2",
- "id": "CLEANSTART-2026-AP17489",
- "upstream": [
-  "CVE-2026-142020"
- ],
- "summary": "Security fix for CVE-2026-142020 applied in: miniforge3 25.11.0.1-r7",
- "details": "shipped miniforge3 is covered by the aports secdb union (main/community/triam); fixed at 25.11.0.1-r7, 26.9.4.2-r3",
  "affected": [
   {
-   "package": {
-    "name": "miniforge3",
-    "ecosystem": "CleanStart",
-    "purl": "pkg:apk/cleanstart/miniforge3"
-   },
-   "ranges": [
-    {
-     "type": "ECOSYSTEM",
-     "events": [
-      {
-       "introduced": "0"
-      },
-      {
-       "fixed": "25.11.0.1-r7"
-      }
-     ]
-    },
-    {
-     "type": "ECOSYSTEM",
-     "events": [
-      {
-       "introduced": "0"
-      },
-      {
-       "fixed": "26.9.4.2-r3"
-      }
-     ]
-    }
-   ],
    "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped miniforge3 is covered by the aports secdb union (main/community/triam); fixed at 25.11.0.1-r7, 26.9.4.2-r3",
-    "shipped_version": null,
-    "severity": null,
-    "source": "aports-secdb",
     "branch_split": true,
     "component_location": {
      "paths": [],
-     "source": null,
-     "reason": "carried from the aports secdb union, not a scan finding"
+     "reason": "carried from the aports secdb union, not a scan finding",
+     "source": null
     },
+    "derivation": "shipped miniforge3 is covered by the aports secdb union (main/community/triam); fixed at 25.11.0.1-r7, 26.9.4.2-r3",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -58,17 +18,53 @@
       "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
       "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
      }
+    },
+    "severity": null,
+    "shipped_version": null,
+    "source": "aports-secdb",
+    "status": "fixed"
+   },
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "miniforge3",
+    "purl": "pkg:apk/cleanstart/miniforge3"
+   },
+   "ranges": [
+    {
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "25.11.0.1-r7"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "25.12_alpha"
+      },
+      {
+       "fixed": "26.9.4.2-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
     }
-   }
+   ]
   }
  ],
+ "credits": [],
  "database_specific": {
   "cleanstart_status": "fixed",
   "generated_by": "legacy-secdb-to-osv.py",
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "modified": "2026-12-17T15:03:51Z",
+ "details": "shipped miniforge3 is covered by the aports secdb union (main/community/triam); fixed at 25.11.0.1-r7, 26.9.4.2-r3",
+ "id": "CLEANSTART-2026-AP17489",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T15:03:51Z",
  "references": [
   {
@@ -85,5 +81,9 @@
   }
  ],
  "related": [],
- "credits": []
+ "schema_version": "1.9.2",
+ "summary": "Security fix for CVE-2026-142020 applied in: miniforge3 25.11.0.1-r7",
+ "upstream": [
+  "CVE-2026-142020"
+ ]
 }

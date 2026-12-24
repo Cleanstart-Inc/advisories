@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.42_alpha"
       },
       {
        "fixed": "2.42.1-r4"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.43_alpha"
       },
       {
        "fixed": "2.43.1-r4"
@@ -75,7 +75,7 @@
  },
  "details": "shipped dex-fips is covered by the aports secdb union (main/community/triam); fixed at 2.41.1-r4, 2.42.1-r4, 2.43.1-r4",
  "id": "CLEANSTART-2026-QZ44098",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

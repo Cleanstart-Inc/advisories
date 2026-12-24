@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.6_alpha"
       },
       {
        "fixed": "3.6.10-r0"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.7_alpha"
       },
       {
        "fixed": "3.7.1-r0"
@@ -75,7 +75,7 @@
  },
  "details": "shipped loki is covered by the aports secdb union (main/community/triam); fixed at 3.5.7-r0, 3.6.10-r0, 3.7.1-r0",
  "id": "CLEANSTART-2026-SF41068",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

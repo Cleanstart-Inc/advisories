@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.29_alpha"
       },
       {
        "fixed": "1.29.7-r2"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.30_alpha"
       },
       {
        "fixed": "1.30.6-r1"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.31_alpha"
       },
       {
        "fixed": "1.31.1-r5"
@@ -86,7 +86,7 @@
  },
  "details": "shipped temporal-server is covered by the aports secdb union (main/community/triam); fixed at 1.28.4-r2, 1.29.7-r2, 1.30.6-r1, 1.31.1-r5",
  "id": "CLEANSTART-2026-WR85597",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.70_alpha"
       },
       {
        "fixed": "0.70.1-r0"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.71_alpha"
       },
       {
        "fixed": "0.71.0-r0"
@@ -75,7 +75,7 @@
  },
  "details": "shipped victoriametrics-operator-fips is covered by the aports secdb union (main/community/triam); fixed at 0.69.0-r0, 0.70.1-r0, 0.71.0-r0",
  "id": "CLEANSTART-2026-JH71616",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

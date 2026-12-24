@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped knative-net-istio is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r11, 1.22.1-r10, 1.23.0-r9",
+    "derivation": "shipped knative-net-istio is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r11, 1.22.1-r10, 1.23.0-r9, 1.24.1-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.22_alpha"
       },
       {
        "fixed": "1.22.1-r10"
@@ -55,10 +55,21 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.23_alpha"
       },
       {
        "fixed": "1.23.0-r9"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "1.24_alpha"
+      },
+      {
+       "fixed": "1.24.1-r1"
       }
      ],
      "type": "ECOSYSTEM"
@@ -73,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped knative-net-istio is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r11, 1.22.1-r10, 1.23.0-r9",
+ "details": "shipped knative-net-istio is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r11, 1.22.1-r10, 1.23.0-r9, 1.24.1-r1",
  "id": "CLEANSTART-2026-WB71629",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

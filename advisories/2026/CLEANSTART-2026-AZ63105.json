@@ -2,13 +2,13 @@
  "affected": [
   {
    "database_specific": {
-    "branch_split": false,
+    "branch_split": true,
     "component_location": {
      "paths": [],
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped opentelemetry-collector-contrib is covered by the aports secdb union (main/community/triam); fixed at 0.165.1-r1",
+    "derivation": "shipped opentelemetry-collector-contrib is covered by the aports secdb union (main/community/triam); fixed at 0.164.1-r3, 0.165.1-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,6 +36,17 @@
        "introduced": "0"
       },
       {
+       "fixed": "0.164.1-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "0.165_alpha"
+      },
+      {
        "fixed": "0.165.1-r1"
       }
      ],
@@ -51,9 +62,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped opentelemetry-collector-contrib is covered by the aports secdb union (main/community/triam); fixed at 0.165.1-r1",
+ "details": "shipped opentelemetry-collector-contrib is covered by the aports secdb union (main/community/triam); fixed at 0.164.1-r3, 0.165.1-r1",
  "id": "CLEANSTART-2026-AZ63105",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -71,7 +82,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-97050 applied in: opentelemetry-collector-contrib 0.165.1-r1",
+ "summary": "Security fix for CVE-2026-97050 applied in: opentelemetry-collector-contrib 0.164.1-r3",
  "upstream": [
   "CVE-2026-97050"
  ]

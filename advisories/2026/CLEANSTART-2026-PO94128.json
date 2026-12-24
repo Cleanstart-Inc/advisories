@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.16_alpha"
       },
       {
        "fixed": "1.16.2-r19"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.17_alpha"
       },
       {
        "fixed": "1.17.2-r15"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.18_alpha"
       },
       {
        "fixed": "1.19.0-r0"
@@ -86,7 +86,7 @@
  },
  "details": "shipped velero is covered by the aports secdb union (main/community/triam); fixed at 1.15.2-r15, 1.16.2-r19, 1.17.2-r15, 1.19.0-r0",
  "id": "CLEANSTART-2026-PO94128",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.10_alpha"
       },
       {
        "fixed": "2.10.29-r1"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.11_alpha"
       },
       {
        "fixed": "2.11.11-r0"
@@ -75,7 +75,7 @@
  },
  "details": "shipped nats-server-fips is covered by the aports secdb union (main/community/triam); fixed at 2.9.25-r1, 2.10.29-r1, 2.11.11-r0",
  "id": "CLEANSTART-2026-XD17644",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

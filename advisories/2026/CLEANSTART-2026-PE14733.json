@@ -2,13 +2,13 @@
  "affected": [
   {
    "database_specific": {
-    "branch_split": false,
+    "branch_split": true,
     "component_location": {
      "paths": [],
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped keycloak is covered by the aports secdb union (main/community/triam); fixed at 26.5.7-r13",
+    "derivation": "shipped keycloak is covered by the aports secdb union (main/community/triam); fixed at 26.5.7-r13, 26.6.9-r3, 26.7.5-r7, 26.8.2-r5",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -40,6 +40,39 @@
       }
      ],
      "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "26.6_alpha"
+      },
+      {
+       "fixed": "26.6.9-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "26.7_alpha"
+      },
+      {
+       "fixed": "26.7.5-r7"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "26.8_alpha"
+      },
+      {
+       "fixed": "26.8.2-r5"
+      }
+     ],
+     "type": "ECOSYSTEM"
     }
    ]
   }
@@ -51,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped keycloak is covered by the aports secdb union (main/community/triam); fixed at 26.5.7-r13",
+ "details": "shipped keycloak is covered by the aports secdb union (main/community/triam); fixed at 26.5.7-r13, 26.6.9-r3, 26.7.5-r7, 26.8.2-r5",
  "id": "CLEANSTART-2026-PE14733",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

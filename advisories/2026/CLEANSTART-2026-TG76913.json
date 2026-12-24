@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.7_alpha"
       },
       {
        "fixed": "0.7.0-r5"
@@ -64,7 +64,7 @@
  },
  "details": "shipped k8ssandra-client-fips is covered by the aports secdb union (main/community/triam); fixed at 0.6.4-r7, 0.7.0-r5",
  "id": "CLEANSTART-2026-TG76913",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.10_alpha"
       },
       {
        "fixed": "1.10.2-r8"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.11_alpha"
       },
       {
        "fixed": "1.11.1-r9"
@@ -75,7 +75,7 @@
  },
  "details": "shipped prometheus-node-exporter-fips is covered by the aports secdb union (main/community/triam); fixed at 1.9.1-r3, 1.10.2-r8, 1.11.1-r9",
  "id": "CLEANSTART-2026-ZD47734",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

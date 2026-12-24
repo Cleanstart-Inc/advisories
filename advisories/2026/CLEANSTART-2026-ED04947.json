@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "12.1_alpha"
       },
       {
        "fixed": "12.1.7-r2"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "12.2_alpha"
       },
       {
        "fixed": "12.2.8-r1"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "12.3_alpha"
       },
       {
        "fixed": "12.3.6-r0"
@@ -77,7 +77,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "12.4_alpha"
       },
       {
        "fixed": "12.4.2-r0"
@@ -97,7 +97,7 @@
  },
  "details": "shipped grafana is covered by the aports secdb union (main/community/triam); fixed at 12.0.10-r2, 12.1.7-r2, 12.2.8-r1, 12.3.6-r0, 12.4.2-r0",
  "id": "CLEANSTART-2026-ED04947",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

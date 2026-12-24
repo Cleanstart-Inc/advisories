@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.86_alpha"
       },
       {
        "fixed": "0.86.2-r1"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.87_alpha"
       },
       {
        "fixed": "0.87.0-r1"
@@ -75,7 +75,7 @@
  },
  "details": "shipped prometheus-operator-fips is covered by the aports secdb union (main/community/triam); fixed at 0.85.0-r2, 0.86.2-r1, 0.87.0-r1",
  "id": "CLEANSTART-2026-RJ36822",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

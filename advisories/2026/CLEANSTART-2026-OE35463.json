@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "9.4_alpha"
       },
       {
        "fixed": "9.4.2-r0"
@@ -64,7 +64,7 @@
  },
  "details": "shipped elasticsearch is covered by the aports secdb union (main/community/triam); fixed at 9.3.5-r2, 9.4.2-r0",
  "id": "CLEANSTART-2026-OE35463",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

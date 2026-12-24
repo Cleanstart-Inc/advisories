@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "44.32_alpha"
       },
       {
        "fixed": "44.32.6-r1"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "44.33_alpha"
       },
       {
        "fixed": "44.152.0-r2"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "44.153_alpha"
       },
       {
        "fixed": "44.154.1-r1"
@@ -86,7 +86,7 @@
  },
  "details": "shipped renovate is covered by the aports secdb union (main/community/triam); fixed at 44.31.0-r2, 44.32.6-r1, 44.152.0-r2, 44.154.1-r1",
  "id": "CLEANSTART-2026-RH54084",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

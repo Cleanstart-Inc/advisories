@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.8_alpha"
       },
       {
        "fixed": "3.9.4-r6"
@@ -64,7 +64,7 @@
  },
  "details": "shipped apache-zookeeper is covered by the aports secdb union (main/community/triam); fixed at 3.7.2-r4, 3.9.4-r6",
  "id": "CLEANSTART-2026-WO99923",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.70_alpha"
       },
       {
        "fixed": "0.87.1-r3"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.88_alpha"
       },
       {
        "fixed": "0.88.1-r0"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.89_alpha"
       },
       {
        "fixed": "0.89.0-r1"
@@ -77,7 +77,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.90_alpha"
       },
       {
        "fixed": "0.90.1-r0"
@@ -97,7 +97,7 @@
  },
  "details": "shipped prometheus-operator is covered by the aports secdb union (main/community/triam); fixed at 0.69.1-r1, 0.87.1-r3, 0.88.1-r0, 0.89.0-r1, 0.90.1-r0",
  "id": "CLEANSTART-2026-UO65599",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

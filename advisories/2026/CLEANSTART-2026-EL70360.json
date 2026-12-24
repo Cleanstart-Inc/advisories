@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "26.4_alpha"
       },
       {
        "fixed": "26.4.13-r1"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "26.5_alpha"
       },
       {
        "fixed": "26.5.7-r7"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "26.6_alpha"
       },
       {
        "fixed": "26.7.1-r0"
@@ -86,7 +86,7 @@
  },
  "details": "shipped keycloak is covered by the aports secdb union (main/community/triam); fixed at 26.3.5-r6, 26.4.13-r1, 26.5.7-r7, 26.7.1-r0",
  "id": "CLEANSTART-2026-EL70360",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.11_alpha"
       },
       {
        "fixed": "1.11.1-r3"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.12_alpha"
       },
       {
        "fixed": "1.12.2-r4"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.13_alpha"
       },
       {
        "fixed": "1.13.1-r3"
@@ -77,7 +77,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.14_alpha"
       },
       {
        "fixed": "1.14.0-r1"
@@ -97,7 +97,7 @@
  },
  "details": "shipped velero-plugin-for-aws is covered by the aports secdb union (main/community/triam); fixed at 1.10.1-r3, 1.11.1-r3, 1.12.2-r4, 1.13.1-r3, 1.14.0-r1",
  "id": "CLEANSTART-2026-NT87928",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

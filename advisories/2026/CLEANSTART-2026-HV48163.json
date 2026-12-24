@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.5_alpha"
       },
       {
        "fixed": "3.5.8-r0"
@@ -64,7 +64,7 @@
  },
  "details": "shipped spark-sc213-jdk17-py312 is covered by the aports secdb union (main/community/triam); fixed at 3.4.4-r1, 3.5.8-r0",
  "id": "CLEANSTART-2026-HV48163",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.18_alpha"
       },
       {
        "fixed": "1.19.1-r0"
@@ -64,7 +64,7 @@
  },
  "details": "shipped cert-manager-fips is covered by the aports secdb union (main/community/triam); fixed at 1.17.4-r0, 1.19.1-r0",
  "id": "CLEANSTART-2026-SM67241",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

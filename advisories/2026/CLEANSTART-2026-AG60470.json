@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "8.5_alpha"
       },
       {
        "fixed": "8.5.0-r0"
@@ -64,7 +64,7 @@
  },
  "details": "shipped kubernetes-csi-external-snapshotter-fips is covered by the aports secdb union (main/community/triam); fixed at 8.4.0-r0, 8.5.0-r0",
  "id": "CLEANSTART-2026-AG60470",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

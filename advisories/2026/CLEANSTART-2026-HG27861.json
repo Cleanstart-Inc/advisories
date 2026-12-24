@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped rundeck is covered by the aports secdb union (main/community/triam); fixed at 6.0.1-r14, 6.1.0-r8, 6.3.0-r4",
+    "derivation": "shipped rundeck is covered by the aports secdb union (main/community/triam); fixed at 6.0.1-r14, 6.1.0-r8, 6.2.1-r3, 6.3.0-r4",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "6.1_alpha"
       },
       {
        "fixed": "6.1.0-r8"
@@ -55,7 +55,18 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "6.2_alpha"
+      },
+      {
+       "fixed": "6.2.1-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "6.3_alpha"
       },
       {
        "fixed": "6.3.0-r4"
@@ -73,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped rundeck is covered by the aports secdb union (main/community/triam); fixed at 6.0.1-r14, 6.1.0-r8, 6.3.0-r4",
+ "details": "shipped rundeck is covered by the aports secdb union (main/community/triam); fixed at 6.0.1-r14, 6.1.0-r8, 6.2.1-r3, 6.3.0-r4",
  "id": "CLEANSTART-2026-HG27861",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "7.7_alpha"
       },
       {
        "fixed": "8.14.5-r2"
@@ -64,7 +64,7 @@
  },
  "details": "shipped gradle is covered by the aports secdb union (main/community/triam); fixed at 7.6.6-r1, 8.14.5-r2",
  "id": "CLEANSTART-2026-FG94329",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

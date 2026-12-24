@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.29_alpha"
       },
       {
        "fixed": "0.29.0-r1"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.30_alpha"
       },
       {
        "fixed": "0.30.0-r0"
@@ -75,7 +75,7 @@
  },
  "details": "shipped prometheus-statsd-exporter is covered by the aports secdb union (main/community/triam); fixed at 0.28.0-r4, 0.29.0-r1, 0.30.0-r0",
  "id": "CLEANSTART-2026-UP09162",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "9.2_alpha"
       },
       {
        "fixed": "9.2.8-r7"
@@ -64,7 +64,7 @@
  },
  "details": "shipped elastic-beats is covered by the aports secdb union (main/community/triam); fixed at 9.1.10-r5, 9.2.8-r7",
  "id": "CLEANSTART-2026-ZF82120",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

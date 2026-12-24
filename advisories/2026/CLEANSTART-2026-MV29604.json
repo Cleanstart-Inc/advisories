@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped nfs-subdir-external-provisioner is covered by the aports secdb union (main/community/triam); fixed at 3.0.0-r1, 4.0.2-r7",
+    "derivation": "shipped nfs-subdir-external-provisioner is covered by the aports secdb union (main/community/triam); fixed at 3.0.0-r1, 4.0.18-r7",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -44,10 +44,10 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.1_alpha"
       },
       {
-       "fixed": "4.0.2-r7"
+       "fixed": "4.0.18-r7"
       }
      ],
      "type": "ECOSYSTEM"
@@ -62,9 +62,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped nfs-subdir-external-provisioner is covered by the aports secdb union (main/community/triam); fixed at 3.0.0-r1, 4.0.2-r7",
+ "details": "shipped nfs-subdir-external-provisioner is covered by the aports secdb union (main/community/triam); fixed at 3.0.0-r1, 4.0.18-r7",
  "id": "CLEANSTART-2026-MV29604",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

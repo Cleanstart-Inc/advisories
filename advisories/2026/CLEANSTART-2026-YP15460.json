@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.11_alpha"
       },
       {
        "fixed": "2.18.0-r1"
@@ -64,7 +64,7 @@
  },
  "details": "shipped kube-state-metrics is covered by the aports secdb union (main/community/triam); fixed at 2.10.1-r1, 2.18.0-r1",
  "id": "CLEANSTART-2026-YP15460",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

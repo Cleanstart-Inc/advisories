@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.3_alpha"
       },
       {
        "fixed": "0.3.1-r0"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.4_alpha"
       },
       {
        "fixed": "0.4.0-r0"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.5_alpha"
       },
       {
        "fixed": "0.5.0-r0"
@@ -86,7 +86,7 @@
  },
  "details": "shipped paranoia is covered by the aports secdb union (main/community/triam); fixed at 0.2.1-r0, 0.3.1-r0, 0.4.0-r0, 0.5.0-r0",
  "id": "CLEANSTART-2026-TG78611",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

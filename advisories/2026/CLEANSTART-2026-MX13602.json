@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "6.5_alpha"
       },
       {
        "fixed": "6.5.2-r1"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "6.6_alpha"
       },
       {
        "fixed": "6.6.0-r1"
@@ -75,7 +75,7 @@
  },
  "details": "shipped kube-logging-operator is covered by the aports secdb union (main/community/triam); fixed at 6.4.0-r1, 6.5.2-r1, 6.6.0-r1",
  "id": "CLEANSTART-2026-MX13602",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

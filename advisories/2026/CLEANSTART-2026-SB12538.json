@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.34_alpha"
       },
       {
        "fixed": "0.34.0-r0"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.35_alpha"
       },
       {
        "fixed": "0.35.0-r0"
@@ -75,7 +75,7 @@
  },
  "details": "shipped sealed-secrets is covered by the aports secdb union (main/community/triam); fixed at 0.33.1-r0, 0.34.0-r0, 0.35.0-r0",
  "id": "CLEANSTART-2026-SB12538",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.1.8-r3, 3.2.1-r2",
+    "derivation": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.0.6-r15, 3.1.8-r3, 3.2.1-r2",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,6 +36,17 @@
        "introduced": "0"
       },
       {
+       "fixed": "3.0.6-r15"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.1_alpha"
+      },
+      {
        "fixed": "3.1.8-r3"
       }
      ],
@@ -44,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.2_alpha"
       },
       {
        "fixed": "3.2.1-r2"
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.1.8-r3, 3.2.1-r2",
+ "details": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.0.6-r15, 3.1.8-r3, 3.2.1-r2",
  "id": "CLEANSTART-2026-HZ24333",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +93,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-48524 applied in: airflow-3 3.1.8-r3",
+ "summary": "Security fix for CVE-2026-48524 applied in: airflow-3 3.0.6-r15",
  "upstream": [
   "CVE-2026-48524"
  ]

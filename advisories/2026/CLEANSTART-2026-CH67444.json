@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "8.16_alpha"
       },
       {
        "fixed": "8.16.0-r0"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "8.17_alpha"
       },
       {
        "fixed": "8.17.0-r0"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "8.18_alpha"
       },
       {
        "fixed": "8.18.0-r0"
@@ -86,7 +86,7 @@
  },
  "details": "shipped curl is covered by the aports secdb union (main/community/triam); fixed at 8.15.0-r0, 8.16.0-r0, 8.17.0-r0, 8.18.0-r0",
  "id": "CLEANSTART-2026-CH67444",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

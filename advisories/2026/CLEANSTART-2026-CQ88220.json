@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.19_alpha"
       },
       {
        "fixed": "1.19.1-r4"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.20_alpha"
       },
       {
        "fixed": "1.21.1-r10"
@@ -75,7 +75,7 @@
  },
  "details": "shipped cortex is covered by the aports secdb union (main/community/triam); fixed at 1.18.1-r6, 1.19.1-r4, 1.21.1-r10",
  "id": "CLEANSTART-2026-CQ88220",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

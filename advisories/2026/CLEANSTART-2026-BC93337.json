@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.47_alpha"
       },
       {
        "fixed": "0.47.1-r1"
@@ -64,7 +64,7 @@
  },
  "details": "shipped atlantis-fips is covered by the aports secdb union (main/community/triam); fixed at 0.46.0-r1, 0.47.1-r1",
  "id": "CLEANSTART-2026-BC93337",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

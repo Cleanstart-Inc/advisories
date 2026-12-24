@@ -1,54 +1,14 @@
 {
- "schema_version": "1.9.2",
- "id": "CLEANSTART-2026-GP85446",
- "upstream": [
-  "GHSA-rqrp-8cg2-5958"
- ],
- "summary": "Security fix for GHSA-rqrp-8cg2-5958 applied in: caddy 2.8.4-r3",
- "details": "shipped caddy is covered by the aports secdb union (main/community/triam); fixed at 2.8.4-r3, 2.11.9-r2",
  "affected": [
   {
-   "package": {
-    "name": "caddy",
-    "ecosystem": "CleanStart",
-    "purl": "pkg:apk/cleanstart/caddy"
-   },
-   "ranges": [
-    {
-     "type": "ECOSYSTEM",
-     "events": [
-      {
-       "introduced": "0"
-      },
-      {
-       "fixed": "2.8.4-r3"
-      }
-     ]
-    },
-    {
-     "type": "ECOSYSTEM",
-     "events": [
-      {
-       "introduced": "0"
-      },
-      {
-       "fixed": "2.11.9-r2"
-      }
-     ]
-    }
-   ],
    "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped caddy is covered by the aports secdb union (main/community/triam); fixed at 2.8.4-r3, 2.11.9-r2",
-    "shipped_version": null,
-    "severity": null,
-    "source": "aports-secdb",
     "branch_split": true,
     "component_location": {
      "paths": [],
-     "source": null,
-     "reason": "carried from the aports secdb union, not a scan finding"
+     "reason": "carried from the aports secdb union, not a scan finding",
+     "source": null
     },
+    "derivation": "shipped caddy is covered by the aports secdb union (main/community/triam); fixed at 2.8.4-r3, 2.11.9-r2",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -58,17 +18,53 @@
       "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
       "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
      }
+    },
+    "severity": null,
+    "shipped_version": null,
+    "source": "aports-secdb",
+    "status": "fixed"
+   },
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "caddy",
+    "purl": "pkg:apk/cleanstart/caddy"
+   },
+   "ranges": [
+    {
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "2.8.4-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "2.9_alpha"
+      },
+      {
+       "fixed": "2.11.9-r2"
+      }
+     ],
+     "type": "ECOSYSTEM"
     }
-   }
+   ]
   }
  ],
+ "credits": [],
  "database_specific": {
   "cleanstart_status": "fixed",
   "generated_by": "legacy-secdb-to-osv.py",
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "modified": "2026-12-17T15:03:51Z",
+ "details": "shipped caddy is covered by the aports secdb union (main/community/triam); fixed at 2.8.4-r3, 2.11.9-r2",
+ "id": "CLEANSTART-2026-GP85446",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T15:03:51Z",
  "references": [
   {
@@ -81,5 +77,9 @@
   }
  ],
  "related": [],
- "credits": []
+ "schema_version": "1.9.2",
+ "summary": "Security fix for GHSA-rqrp-8cg2-5958 applied in: caddy 2.8.4-r3",
+ "upstream": [
+  "GHSA-rqrp-8cg2-5958"
+ ]
 }

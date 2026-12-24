@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.40_alpha"
       },
       {
        "fixed": "1.40.0-r3"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.41_alpha"
       },
       {
        "fixed": "1.41.1-r6"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.42_alpha"
       },
       {
        "fixed": "1.42.3-r5"
@@ -86,7 +86,7 @@
  },
  "details": "shipped helm-operator is covered by the aports secdb union (main/community/triam); fixed at 1.39.2-r6, 1.40.0-r3, 1.41.1-r6, 1.42.3-r5",
  "id": "CLEANSTART-2026-MF67795",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

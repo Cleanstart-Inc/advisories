@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.1_alpha"
       },
       {
        "fixed": "3.1.1-r1"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.2_alpha"
       },
       {
        "fixed": "3.2.0-r1"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.3_alpha"
       },
       {
        "fixed": "3.3.0-r2"
@@ -86,7 +86,7 @@
  },
  "details": "shipped gitness is covered by the aports secdb union (main/community/triam); fixed at 3.0.1-r1, 3.1.1-r1, 3.2.0-r1, 3.3.0-r2",
  "id": "CLEANSTART-2026-DC10784",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

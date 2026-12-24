@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.78_alpha"
       },
       {
        "fixed": "1.78.0-r2"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.79_alpha"
       },
       {
        "fixed": "1.79.0-r2"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.80_alpha"
       },
       {
        "fixed": "1.80.1-r1"
@@ -86,7 +86,7 @@
  },
  "details": "shipped prometheus-redis-exporter-fips is covered by the aports secdb union (main/community/triam); fixed at 1.77.0-r2, 1.78.0-r2, 1.79.0-r2, 1.80.1-r1",
  "id": "CLEANSTART-2026-EY26113",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

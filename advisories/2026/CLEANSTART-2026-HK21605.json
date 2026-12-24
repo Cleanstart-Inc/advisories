@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "8.1_alpha"
       },
       {
        "fixed": "8.2.6-r1"
@@ -64,7 +64,7 @@
  },
  "details": "shipped mongodb is covered by the aports secdb union (main/community/triam); fixed at 8.0.20-r1, 8.2.6-r1",
  "id": "CLEANSTART-2026-HK21605",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

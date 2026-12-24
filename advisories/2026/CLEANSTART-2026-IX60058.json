@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "6.2_alpha"
       },
       {
        "fixed": "2021.41.0-r0"
@@ -64,7 +64,7 @@
  },
  "details": "shipped apache-superset is covered by the aports secdb union (main/community/triam); fixed at 6.1.0-r7, 2021.41.0-r0",
  "id": "CLEANSTART-2026-IX60058",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

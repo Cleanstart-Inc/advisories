@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.6_alpha"
       },
       {
        "fixed": "2.10.0-r16"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.11_alpha"
       },
       {
        "fixed": "2.11.0-r4"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.12_alpha"
       },
       {
        "fixed": "2.12.0-r7"
@@ -86,7 +86,7 @@
  },
  "details": "shipped apache-nifi is covered by the aports secdb union (main/community/triam); fixed at 2.5.0-r5, 2.10.0-r16, 2.11.0-r4, 2.12.0-r7",
  "id": "CLEANSTART-2026-DX11825",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

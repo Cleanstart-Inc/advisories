@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.45_alpha"
       },
       {
        "fixed": "1.45.0-r2"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.46_alpha"
       },
       {
        "fixed": "1.52.0-r0"
@@ -75,7 +75,7 @@
  },
  "details": "shipped syft is covered by the aports secdb union (main/community/triam); fixed at 1.44.0-r1, 1.45.0-r2, 1.52.0-r0",
  "id": "CLEANSTART-2026-DD24803",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

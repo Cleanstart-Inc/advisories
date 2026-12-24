@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.12_alpha"
       },
       {
        "fixed": "3.12.12-r0"
@@ -64,7 +64,7 @@
  },
  "details": "shipped python3 is covered by the aports secdb union (main/community/triam); fixed at 3.11.14-r0, 3.12.12-r0",
  "id": "CLEANSTART-2026-EQ81710",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

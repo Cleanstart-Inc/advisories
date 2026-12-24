@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.209_alpha"
       },
       {
        "fixed": "3.213.0-r1"
@@ -64,7 +64,7 @@
  },
  "details": "shipped langfuse is covered by the aports secdb union (main/community/triam); fixed at 3.208.0-r1, 3.213.0-r1",
  "id": "CLEANSTART-2026-VW57120",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

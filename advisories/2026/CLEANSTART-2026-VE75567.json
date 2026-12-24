@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "39.1_alpha"
       },
       {
        "fixed": "41.0.1-r1"
@@ -64,7 +64,7 @@
  },
  "details": "shipped wildfly is covered by the aports secdb union (main/community/triam); fixed at 39.0.1-r9, 41.0.1-r1",
  "id": "CLEANSTART-2026-VE75567",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

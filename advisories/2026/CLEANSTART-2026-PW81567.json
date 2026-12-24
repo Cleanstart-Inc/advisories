@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.86_alpha"
       },
       {
        "fixed": "1.90.4-r0"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.91_alpha"
       },
       {
        "fixed": "1.91.3-r0"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.92_alpha"
       },
       {
        "fixed": "1.92.0-r0"
@@ -86,7 +86,7 @@
  },
  "details": "shipped litellm-database is covered by the aports secdb union (main/community/triam); fixed at 1.85.1-r1, 1.90.4-r0, 1.91.3-r0, 1.92.0-r0",
  "id": "CLEANSTART-2026-PW81567",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

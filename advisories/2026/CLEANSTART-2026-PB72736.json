@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2021.37_alpha"
       },
       {
        "fixed": "2021.38.2-r0"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2021.39_alpha"
       },
       {
        "fixed": "2021.40.1-r0"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2021.41_alpha"
       },
       {
        "fixed": "2021.41.0-r0"
@@ -86,7 +86,7 @@
  },
  "details": "shipped apache-superset is covered by the aports secdb union (main/community/triam); fixed at 2021.36.5-r0, 2021.38.2-r0, 2021.40.1-r0, 2021.41.0-r0",
  "id": "CLEANSTART-2026-PB72736",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

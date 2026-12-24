@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.35_alpha"
       },
       {
        "fixed": "1.36.8-r0"
@@ -64,7 +64,7 @@
  },
  "details": "shipped eks-distro-kube-apiserver is covered by the aports secdb union (main/community/triam); fixed at 1.34.11-r1, 1.36.8-r0",
  "id": "CLEANSTART-2026-DK90581",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

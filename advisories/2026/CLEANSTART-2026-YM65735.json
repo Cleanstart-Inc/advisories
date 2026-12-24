@@ -1,43 +1,14 @@
 {
- "schema_version": "1.9.2",
- "id": "CLEANSTART-2026-YM65735",
- "upstream": [
-  "GHSA-rfgr-cjwv-66j6"
- ],
- "summary": "Security fix for GHSA-rfgr-cjwv-66j6 applied in: langfuse-worker 4.99.0-r1",
- "details": "shipped langfuse-worker is covered by the aports secdb union (main/community/triam); fixed at 4.99.0-r1",
  "affected": [
   {
-   "package": {
-    "name": "langfuse-worker",
-    "ecosystem": "CleanStart",
-    "purl": "pkg:apk/cleanstart/langfuse-worker"
-   },
-   "ranges": [
-    {
-     "type": "ECOSYSTEM",
-     "events": [
-      {
-       "introduced": "0"
-      },
-      {
-       "fixed": "4.99.0-r1"
-      }
-     ]
-    }
-   ],
    "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped langfuse-worker is covered by the aports secdb union (main/community/triam); fixed at 4.99.0-r1",
-    "shipped_version": null,
-    "severity": null,
-    "source": "aports-secdb",
-    "branch_split": false,
+    "branch_split": true,
     "component_location": {
      "paths": [],
-     "source": null,
-     "reason": "carried from the aports secdb union, not a scan finding"
+     "reason": "carried from the aports secdb union, not a scan finding",
+     "source": null
     },
+    "derivation": "shipped langfuse-worker is covered by the aports secdb union (main/community/triam); fixed at 3.225.9-r11, 4.99.0-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -47,17 +18,53 @@
       "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
       "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
      }
+    },
+    "severity": null,
+    "shipped_version": null,
+    "source": "aports-secdb",
+    "status": "fixed"
+   },
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "langfuse-worker",
+    "purl": "pkg:apk/cleanstart/langfuse-worker"
+   },
+   "ranges": [
+    {
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "3.225.9-r11"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.226_alpha"
+      },
+      {
+       "fixed": "4.99.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
     }
-   }
+   ]
   }
  ],
+ "credits": [],
  "database_specific": {
   "cleanstart_status": "fixed",
   "generated_by": "legacy-secdb-to-osv.py",
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "modified": "2026-12-17T14:59:17Z",
+ "details": "shipped langfuse-worker is covered by the aports secdb union (main/community/triam); fixed at 3.225.9-r11, 4.99.0-r1",
+ "id": "CLEANSTART-2026-YM65735",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T14:59:17Z",
  "references": [
   {
@@ -70,5 +77,9 @@
   }
  ],
  "related": [],
- "credits": []
+ "schema_version": "1.9.2",
+ "summary": "Security fix for GHSA-rfgr-cjwv-66j6 applied in: langfuse-worker 3.225.9-r11",
+ "upstream": [
+  "GHSA-rfgr-cjwv-66j6"
+ ]
 }

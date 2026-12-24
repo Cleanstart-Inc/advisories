@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "4.1_alpha"
       },
       {
        "fixed": "4.1.6-r1"
@@ -64,7 +64,7 @@
  },
  "details": "shipped argo-workflows is covered by the aports secdb union (main/community/triam); fixed at 4.0.15-r2, 4.1.6-r1",
  "id": "CLEANSTART-2026-ZY15678",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.15_alpha"
       },
       {
        "fixed": "0.15.2-r0"
@@ -64,7 +64,7 @@
  },
  "details": "shipped metallb is covered by the aports secdb union (main/community/triam); fixed at 0.14.9-r0, 0.15.2-r0",
  "id": "CLEANSTART-2026-GK96089",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

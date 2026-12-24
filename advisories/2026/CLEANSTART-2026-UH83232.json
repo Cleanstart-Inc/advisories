@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.18_alpha"
       },
       {
        "fixed": "0.18.0-r5"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.19_alpha"
       },
       {
        "fixed": "0.19.0-r4"
@@ -75,7 +75,7 @@
  },
  "details": "shipped prometheus-mysqld-exporter is covered by the aports secdb union (main/community/triam); fixed at 0.17.2-r5, 0.18.0-r5, 0.19.0-r4",
  "id": "CLEANSTART-2026-UH83232",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

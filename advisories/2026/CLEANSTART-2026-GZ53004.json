@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.16_alpha"
       },
       {
        "fixed": "1.16.4-r7"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.17_alpha"
       },
       {
        "fixed": "1.17.2-r8"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.18_alpha"
       },
       {
        "fixed": "1.18.1-r5"
@@ -86,7 +86,7 @@
  },
  "details": "shipped kyverno is covered by the aports secdb union (main/community/triam); fixed at 1.15.3-r5, 1.16.4-r7, 1.17.2-r8, 1.18.1-r5",
  "id": "CLEANSTART-2026-GZ53004",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

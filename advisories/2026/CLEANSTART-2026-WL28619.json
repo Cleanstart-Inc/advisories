@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped prometheus-alertmanager is covered by the aports secdb union (main/community/triam); fixed at 0.31.1-r0, 0.32.2-r1, 0.33.1-r4, 0.34.1-r2",
+    "derivation": "shipped prometheus-alertmanager is covered by the aports secdb union (main/community/triam); fixed at 0.31.1-r0, 0.32.2-r2, 0.33.1-r5, 0.34.1-r2",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -44,10 +44,10 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.32_alpha"
       },
       {
-       "fixed": "0.32.2-r1"
+       "fixed": "0.32.2-r2"
       }
      ],
      "type": "ECOSYSTEM"
@@ -55,10 +55,10 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.33_alpha"
       },
       {
-       "fixed": "0.33.1-r4"
+       "fixed": "0.33.1-r5"
       }
      ],
      "type": "ECOSYSTEM"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.34_alpha"
       },
       {
        "fixed": "0.34.1-r2"
@@ -84,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped prometheus-alertmanager is covered by the aports secdb union (main/community/triam); fixed at 0.31.1-r0, 0.32.2-r1, 0.33.1-r4, 0.34.1-r2",
+ "details": "shipped prometheus-alertmanager is covered by the aports secdb union (main/community/triam); fixed at 0.31.1-r0, 0.32.2-r2, 0.33.1-r5, 0.34.1-r2",
  "id": "CLEANSTART-2026-WL28619",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

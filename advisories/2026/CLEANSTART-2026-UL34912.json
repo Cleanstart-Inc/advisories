@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped prometheus-alertmanager is covered by the aports secdb union (main/community/triam); fixed at 0.32.0-r0",
+    "derivation": "shipped prometheus-alertmanager is covered by the aports secdb union (main/community/triam); fixed at 0.32.0-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,7 +36,7 @@
        "introduced": "0"
       },
       {
-       "fixed": "0.32.0-r0"
+       "fixed": "0.32.0-r1"
       }
      ],
      "type": "ECOSYSTEM"
@@ -51,9 +51,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped prometheus-alertmanager is covered by the aports secdb union (main/community/triam); fixed at 0.32.0-r0",
+ "details": "shipped prometheus-alertmanager is covered by the aports secdb union (main/community/triam); fixed at 0.32.0-r1",
  "id": "CLEANSTART-2026-UL34912",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -71,7 +71,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-56852 applied in: prometheus-alertmanager 0.32.0-r0",
+ "summary": "Security fix for CVE-2026-56852 applied in: prometheus-alertmanager 0.32.0-r1",
  "upstream": [
   "CVE-2026-56852"
  ]

@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.42_alpha"
       },
       {
        "fixed": "1.2.1-r1"
@@ -64,7 +64,7 @@
  },
  "details": "shipped flux-image-automation-controller is covered by the aports secdb union (main/community/triam); fixed at 0.41.2-r2, 1.2.1-r1",
  "id": "CLEANSTART-2026-XL71966",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

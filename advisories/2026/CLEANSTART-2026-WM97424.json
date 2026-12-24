@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped n8n is covered by the aports secdb union (main/community/triam); fixed at 2.28.0-r6, 2.48.8-r0",
+    "derivation": "shipped n8n is covered by the aports secdb union (main/community/triam); fixed at 2.48.8-r0, 3.5.4-r0",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,7 +36,7 @@
        "introduced": "0"
       },
       {
-       "fixed": "2.28.0-r6"
+       "fixed": "2.48.8-r0"
       }
      ],
      "type": "ECOSYSTEM"
@@ -44,10 +44,10 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.49_alpha"
       },
       {
-       "fixed": "2.48.8-r0"
+       "fixed": "3.5.4-r0"
       }
      ],
      "type": "ECOSYSTEM"
@@ -62,9 +62,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped n8n is covered by the aports secdb union (main/community/triam); fixed at 2.28.0-r6, 2.48.8-r0",
+ "details": "shipped n8n is covered by the aports secdb union (main/community/triam); fixed at 2.48.8-r0, 3.5.4-r0",
  "id": "CLEANSTART-2026-WM97424",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +82,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-118773 applied in: n8n 2.28.0-r6",
+ "summary": "Security fix for CVE-2026-118773 applied in: n8n 2.48.8-r0",
  "upstream": [
   "CVE-2026-118773"
  ]

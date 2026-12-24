@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "0.9_alpha"
       },
       {
        "fixed": "1.35.2-r1"
@@ -64,7 +64,7 @@
  },
  "details": "shipped node-problem-detector is covered by the aports secdb union (main/community/triam); fixed at 0.8.25-r1, 1.35.2-r1",
  "id": "CLEANSTART-2026-AD52326",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

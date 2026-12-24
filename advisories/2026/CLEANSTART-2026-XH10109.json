@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "26.9_alpha"
       },
       {
        "fixed": "26.10.0.133078-r1"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "26.11_alpha"
       },
       {
        "fixed": "26.11.0.134175-r1"
@@ -75,7 +75,7 @@
  },
  "details": "shipped sonarqube is covered by the aports secdb union (main/community/triam); fixed at 26.8.0.126808-r6, 26.10.0.133078-r1, 26.11.0.134175-r1",
  "id": "CLEANSTART-2026-XH10109",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

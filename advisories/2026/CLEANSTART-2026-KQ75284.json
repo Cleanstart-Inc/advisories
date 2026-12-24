@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped migrate is covered by the aports secdb union (main/community/triam); fixed at 4.19.1-r6",
+    "derivation": "shipped migrate is covered by the aports secdb union (main/community/triam); fixed at 4.19.1-r7",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,7 +36,7 @@
        "introduced": "0"
       },
       {
-       "fixed": "4.19.1-r6"
+       "fixed": "4.19.1-r7"
       }
      ],
      "type": "ECOSYSTEM"
@@ -51,9 +51,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped migrate is covered by the aports secdb union (main/community/triam); fixed at 4.19.1-r6",
+ "details": "shipped migrate is covered by the aports secdb union (main/community/triam); fixed at 4.19.1-r7",
  "id": "CLEANSTART-2026-KQ75284",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -71,7 +71,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-128085 applied in: migrate 4.19.1-r6",
+ "summary": "Security fix for CVE-2026-128085 applied in: migrate 4.19.1-r7",
  "upstream": [
   "CVE-2026-128085"
  ]

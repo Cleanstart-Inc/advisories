@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.1_alpha"
       },
       {
        "fixed": "3.1.8-r14"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.2_alpha"
       },
       {
        "fixed": "3.2.2-r10"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.3_alpha"
       },
       {
        "fixed": "3.3.2-r4"
@@ -77,7 +77,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.4_alpha"
       },
       {
        "fixed": "3.4.0-r1"
@@ -97,7 +97,7 @@
  },
  "details": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.0.6-r11, 3.1.8-r14, 3.2.2-r10, 3.3.2-r4, 3.4.0-r1",
  "id": "CLEANSTART-2026-FC96841",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

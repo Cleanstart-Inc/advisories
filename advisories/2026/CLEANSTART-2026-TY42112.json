@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.27_alpha"
       },
       {
        "fixed": "1.27.0-r0"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.28_alpha"
       },
       {
        "fixed": "1.28.0-r0"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.29_alpha"
       },
       {
        "fixed": "1.29.0-r0"
@@ -86,7 +86,7 @@
  },
  "details": "shipped k8ssandra-operator-fips is covered by the aports secdb union (main/community/triam); fixed at 1.26.0-r0, 1.27.0-r0, 1.28.0-r0, 1.29.0-r0",
  "id": "CLEANSTART-2026-TY42112",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

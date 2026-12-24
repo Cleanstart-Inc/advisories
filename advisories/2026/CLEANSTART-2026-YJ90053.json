@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.9_alpha"
       },
       {
        "fixed": "1.10.0-r3"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.11_alpha"
       },
       {
        "fixed": "1.11.3-r1"
@@ -75,7 +75,7 @@
  },
  "details": "shipped prometheus-pushgateway-fips is covered by the aports secdb union (main/community/triam); fixed at 1.8.0-r2, 1.10.0-r3, 1.11.3-r1",
  "id": "CLEANSTART-2026-YJ90053",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

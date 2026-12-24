@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.2_alpha"
       },
       {
        "fixed": "2.2.2-r9"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.3_alpha"
       },
       {
        "fixed": "2.3.3-r8"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.4_alpha"
       },
       {
        "fixed": "2.4.4-r8"
@@ -77,7 +77,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.5_alpha"
       },
       {
        "fixed": "2.5.3-r0"
@@ -97,7 +97,7 @@
  },
  "details": "shipped openbao-fips is covered by the aports secdb union (main/community/triam); fixed at 2.1.1-r11, 2.2.2-r9, 2.3.3-r8, 2.4.4-r8, 2.5.3-r0",
  "id": "CLEANSTART-2026-OP67748",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

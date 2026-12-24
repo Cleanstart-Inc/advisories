@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.6_alpha"
       },
       {
        "fixed": "1.6.6-r2"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.7_alpha"
       },
       {
        "fixed": "1.7.1-r3"
@@ -75,7 +75,7 @@
  },
  "details": "shipped fulcio-fips is covered by the aports secdb union (main/community/triam); fixed at 1.5.1-r3, 1.6.6-r2, 1.7.1-r3",
  "id": "CLEANSTART-2026-PM02262",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

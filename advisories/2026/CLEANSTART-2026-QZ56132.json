@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "6.6_alpha"
       },
       {
        "fixed": "7.0.0-r2"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "7.1_alpha"
       },
       {
        "fixed": "8.0.2-r0"
@@ -75,7 +75,7 @@
  },
  "details": "shipped proxy-agent is covered by the aports secdb union (main/community/triam); fixed at 6.5.0-r0, 7.0.0-r2, 8.0.2-r0",
  "id": "CLEANSTART-2026-QZ56132",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

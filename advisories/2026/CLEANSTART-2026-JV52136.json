@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.17_alpha"
       },
       {
        "fixed": "1.17.0-r0"
@@ -55,7 +55,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.18_alpha"
       },
       {
        "fixed": "1.18.0-r4"
@@ -66,7 +66,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.19_alpha"
       },
       {
        "fixed": "1.19.1-r0"
@@ -86,7 +86,7 @@
  },
  "details": "shipped percona-xtradb-cluster-operator-fips is covered by the aports secdb union (main/community/triam); fixed at 1.16.1-r1, 1.17.0-r0, 1.18.0-r4, 1.19.1-r0",
  "id": "CLEANSTART-2026-JV52136",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

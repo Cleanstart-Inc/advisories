@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "3.2_alpha"
       },
       {
        "fixed": "3.2.2-r9"
@@ -64,7 +64,7 @@
  },
  "details": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.1.8-r6, 3.2.2-r9",
  "id": "CLEANSTART-2026-PL22216",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

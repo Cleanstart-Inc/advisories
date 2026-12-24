@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "2.15_alpha"
       },
       {
        "fixed": "3.1.9-r0"
@@ -64,7 +64,7 @@
  },
  "details": "shipped argo-cd-fips is covered by the aports secdb union (main/community/triam); fixed at 2.14.20-r0, 3.1.9-r0",
  "id": "CLEANSTART-2026-DY09313",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

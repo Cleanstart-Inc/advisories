@@ -44,7 +44,7 @@
     {
      "events": [
       {
-       "introduced": "0"
+       "introduced": "1.1_alpha"
       },
       {
        "fixed": "2.0.44-r4"
@@ -64,7 +64,7 @@
  },
  "details": "shipped stargate is covered by the aports secdb union (main/community/triam); fixed at 1.0.90-r4, 2.0.44-r4",
  "id": "CLEANSTART-2026-EP81702",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-24T06:18:00Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
