@@ -2,7 +2,7 @@
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/biswajitde/advisories/blob/main/vex/latest.openvex.json",
  "author": "CleanStart ADVISORY emulation pipeline",
- "timestamp": "2026-12-24T13:22:25Z",
+ "timestamp": "2026-12-24T15:06:42Z",
  "version": 1,
  "customer_context": "Internet reachability, likely exploitability and the PAIN N-rating are customer context, not asserted.",
  "statements": [
@@ -33,10 +33,10 @@
    "first_detected": "2026-11-05T18:23:56Z",
    "detection_source": {
     "scanner": "grype",
-    "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-24T12:34:25Z",
+    "scanner_version": "cleanstart-a841fe077208",
+    "db_built": "2026-12-24T14:19:08Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-24T13:21:45Z",
+    "scan_time": "2026-12-24T15:06:02Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-17T13:10:32Z",
@@ -89,10 +89,10 @@
    "first_detected": "2026-11-08T04:16:22Z",
    "detection_source": {
     "scanner": "grype",
-    "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-24T12:34:25Z",
+    "scanner_version": "cleanstart-a841fe077208",
+    "db_built": "2026-12-24T14:19:08Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-24T13:21:45Z",
+    "scan_time": "2026-12-24T15:06:02Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -139,10 +139,10 @@
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
     "scanner": "grype",
-    "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-24T12:34:25Z",
+    "scanner_version": "cleanstart-a841fe077208",
+    "db_built": "2026-12-24T14:19:08Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-24T13:21:45Z",
+    "scan_time": "2026-12-24T15:06:02Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -189,10 +189,10 @@
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
     "scanner": "grype",
-    "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-24T12:34:25Z",
+    "scanner_version": "cleanstart-a841fe077208",
+    "db_built": "2026-12-24T14:19:08Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-24T13:21:45Z",
+    "scan_time": "2026-12-24T15:06:02Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -239,10 +239,10 @@
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
     "scanner": "grype",
-    "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-24T12:34:25Z",
+    "scanner_version": "cleanstart-a841fe077208",
+    "db_built": "2026-12-24T14:19:08Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-24T13:21:45Z",
+    "scan_time": "2026-12-24T15:06:02Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T20:57:21Z",
