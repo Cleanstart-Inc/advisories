@@ -1,0 +1,207 @@
+{
+ "built_from": {
+  "image-ref.txt": "e54eb30bdf9a2df8a014c69168ff42ef40a9c94a28712a3f8c0280810f17ed48",
+  "run-metadata.json": "963ed85a5469f808446998c9261a33c1d3e24beab56cf00ebd277e7b8062f791",
+  "sbom.syft.json": "dd4e0d1b9bc4f577de6f7b45f4aca8cadcb25fb79ca64413bdb41dc6509b75e0",
+  "scanner_outputs/grype.json": "fd2277cbafb1f4310ea6a200ff2560258309d94b371486918b1e0a6fa73c54fa"
+ },
+ "db": {
+  "built": "2026-12-25T14:31:30Z",
+  "location": "gs://clnstrt-emulation-materials/grype-db/vulnerability-db_v6.1.9_2026-12-23T19:47:24Z_1798209090.tar.zst",
+  "schema": "v6.1.9",
+  "sha256": "sha256:84059dc8e50587b33f34e830c6bd0f8d540db280fa438a09a28a998b4671d076"
+ },
+ "findings": [
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-AB36718",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-BR96791",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-DQ98526",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-FW58112",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-GA21340",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-HY63053",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-IJ81067",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-JG12021",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-JX96764",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-LM00136",
+   "installed_version": "1.3.2-r4",
+   "package": "zlib"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-OD67067",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-PB65072",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-PK57587",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-QD31381",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-QQ48436",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-RR24891",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-RY65656",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-SC80240",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-SD33674",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-SG57018",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-TS06586",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-UI56190",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-UX73211",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-VW95551",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-VZ69239",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-WU42973",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-XB05745",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-XI25681",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-YG17501",
+   "installed_version": "2.43-r5",
+   "package": "glibc-cleanstart"
+  }
+ ],
+ "record": "scan-record/v1",
+ "release": "r20261225082157-976c9688",
+ "run_id": "ct2-s2-rebuild-20261225T152348Z-arm64",
+ "sbom_sha256": "sha256:863b3e3d910a33d90a06c8dc846ecee21fd8f75914817a99dabd74a071610fb8",
+ "scan_status": "ok",
+ "scan_status_detail": "grype.json status='ok'",
+ "scanner": {
+  "binary_sha256": "sha256:04801d2a4c7961ca467f343b721096f199c41f67d764406fed858ac30dabfa4d",
+  "name": "grype",
+  "version": "cleanstart-19ceb1183182"
+ },
+ "stream": {
+  "platform": "linux/arm64",
+  "repo": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild",
+  "variant": "prod-arm64"
+ },
+ "subject_digest": "sha256:acb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8"
+}

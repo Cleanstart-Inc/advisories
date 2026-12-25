@@ -85,10 +85,17 @@
     "type": "fixed"
    }
   ],
-  "severity_status": "not_assigned"
+  "withdrawal": {
+   "kind": "generator-defect",
+   "defect": "CVE-2025-66109 is a WooCommerce plugin vulnerability, not an OpenSSL one (NVD); the openssl recipe no longer lists it and lists CVE-2025-66199 at 3.6.1-r0",
+   "ruling": "BD 2026-12-26, ADV-1715",
+   "keys": [
+    "CleanStart:openssl:CVE-2025-66109"
+   ]
+  }
  },
  "published": "2026-11-10T19:38:25Z",
- "modified": "2026-12-18T19:31:03Z",
+ "modified": "2026-12-25T19:19:46Z",
  "references": [
   {
    "type": "ADVISORY",
@@ -104,5 +111,6 @@
   }
  ],
  "related": [],
- "credits": []
+ "credits": [],
+ "withdrawn": "2026-12-25T18:58:53Z"
 }

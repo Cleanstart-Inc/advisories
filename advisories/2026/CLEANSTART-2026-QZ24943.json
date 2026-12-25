@@ -4,8 +4,8 @@
  "upstream": [
   "CVE-2025-11187"
  ],
- "summary": "Security fix for CVE-2025-11187 applied in: openssl 3.6.0-r0",
- "details": "shipped 3.6.5-r1 >= fixed 3.6.0-r0 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
+ "summary": "Security fix for CVE-2025-11187 applied in: openssl 3.6.1-r0",
+ "details": "shipped 3.6.5-r1 >= fixed 3.6.1-r0 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
  "affected": [
   {
    "package": {
@@ -21,14 +21,14 @@
        "introduced": "0"
       },
       {
-       "fixed": "3.6.0-r0"
+       "fixed": "3.6.1-r0"
       }
      ]
     }
    ],
    "database_specific": {
     "status": "fixed",
-    "derivation": "shipped 3.6.5-r1 >= fixed 3.6.0-r0 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
+    "derivation": "shipped 3.6.5-r1 >= fixed 3.6.1-r0 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
     "shipped_version": "3.6.5-r1",
     "severity": null,
     "source": "recipe",
@@ -88,7 +88,7 @@
   "severity_status": "not_assigned"
  },
  "published": "2026-11-10T19:38:25Z",
- "modified": "2026-12-18T19:31:03Z",
+ "modified": "2026-12-25T18:58:53Z",
  "references": [
   {
    "type": "ADVISORY",
