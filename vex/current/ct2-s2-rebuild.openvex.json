@@ -2,8 +2,8 @@
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/biswajitde/advisories/blob/main/vex/current/ct2-s2-rebuild.openvex.json",
  "author": "CleanStart ADVISORY emulation pipeline",
- "timestamp": "2026-12-25T11:12:14Z",
- "version": 28,
+ "timestamp": "2026-12-25T12:06:10Z",
+ "version": 29,
  "customer_context": "Internet reachability, likely exploitability and the PAIN N-rating are customer context, not asserted.",
  "exploitation_source": {
   "epss": {
@@ -18,7 +18,10 @@
  "statements": [
   {
    "vulnerability": {
-    "name": "CVE-2026-5450"
+    "name": "CVE-2026-5450",
+    "aliases": [
+     "CLEANSTART-2026-GA21340"
+    ]
    },
    "products": [
     {
@@ -41,9 +44,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -63,7 +66,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
@@ -120,7 +124,10 @@
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-4046"
+    "name": "CVE-2026-4046",
+    "aliases": [
+     "CLEANSTART-2026-SG57018"
+    ]
    },
    "products": [
     {
@@ -143,9 +150,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -165,11 +172,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-5928"
+    "name": "CVE-2026-5928",
+    "aliases": [
+     "CLEANSTART-2026-RR24891"
+    ]
    },
    "products": [
     {
@@ -192,9 +203,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -214,11 +225,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-4437"
+    "name": "CVE-2026-4437",
+    "aliases": [
+     "CLEANSTART-2026-PB65072"
+    ]
    },
    "products": [
     {
@@ -241,9 +256,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -263,11 +278,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-146837"
+    "name": "CVE-2026-146837",
+    "aliases": [
+     "CLEANSTART-2026-YG17501"
+    ]
    },
    "products": [
     {
@@ -290,9 +309,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -308,11 +327,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-124024"
+    "name": "CVE-2026-124024",
+    "aliases": [
+     "CLEANSTART-2026-IJ81067"
+    ]
    },
    "products": [
     {
@@ -335,9 +358,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -353,11 +376,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-121758"
+    "name": "CVE-2026-121758",
+    "aliases": [
+     "CLEANSTART-2026-UX73211"
+    ]
    },
    "products": [
     {
@@ -380,9 +407,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -398,11 +425,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-6238"
+    "name": "CVE-2026-6238",
+    "aliases": [
+     "CLEANSTART-2026-QQ48436"
+    ]
    },
    "products": [
     {
@@ -425,9 +456,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -447,11 +478,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-19499"
+    "name": "CVE-2026-19499",
+    "aliases": [
+     "CLEANSTART-2026-TS06586"
+    ]
    },
    "products": [
     {
@@ -474,9 +509,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -496,11 +531,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-84243"
+    "name": "CVE-2026-84243",
+    "aliases": [
+     "CLEANSTART-2026-DQ98526"
+    ]
    },
    "products": [
     {
@@ -523,9 +562,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -545,11 +584,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-5435"
+    "name": "CVE-2026-5435",
+    "aliases": [
+     "CLEANSTART-2026-RY65656"
+    ]
    },
    "products": [
     {
@@ -572,9 +615,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -594,11 +637,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-77117"
+    "name": "CVE-2026-77117",
+    "aliases": [
+     "CLEANSTART-2026-PK57587"
+    ]
    },
    "products": [
     {
@@ -621,9 +668,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -643,11 +690,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-80489"
+    "name": "CVE-2026-80489",
+    "aliases": [
+     "CLEANSTART-2026-JX96764"
+    ]
    },
    "products": [
     {
@@ -670,9 +721,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -692,11 +743,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-136270"
+    "name": "CVE-2026-136270",
+    "aliases": [
+     "CLEANSTART-2026-FW58112"
+    ]
    },
    "products": [
     {
@@ -719,9 +774,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -737,11 +792,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-8674"
+    "name": "CVE-2026-8674",
+    "aliases": [
+     "CLEANSTART-2026-QD31381"
+    ]
    },
    "products": [
     {
@@ -764,9 +823,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -786,11 +845,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-146838"
+    "name": "CVE-2026-146838",
+    "aliases": [
+     "CLEANSTART-2026-UI56190"
+    ]
    },
    "products": [
     {
@@ -813,9 +876,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -831,11 +894,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-126765"
+    "name": "CVE-2026-126765",
+    "aliases": [
+     "CLEANSTART-2026-BR96791"
+    ]
    },
    "products": [
     {
@@ -858,9 +925,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -876,11 +943,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-115819"
+    "name": "CVE-2026-115819",
+    "aliases": [
+     "CLEANSTART-2026-WU42973"
+    ]
    },
    "products": [
     {
@@ -903,9 +974,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -925,11 +996,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-145112"
+    "name": "CVE-2026-145112",
+    "aliases": [
+     "CLEANSTART-2026-OD67067"
+    ]
    },
    "products": [
     {
@@ -952,9 +1027,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -970,11 +1045,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-100290"
+    "name": "CVE-2026-100290",
+    "aliases": [
+     "CLEANSTART-2026-XI25681"
+    ]
    },
    "products": [
     {
@@ -997,9 +1076,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -1019,11 +1098,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-6791"
+    "name": "CVE-2026-6791",
+    "aliases": [
+     "CLEANSTART-2026-SD33674"
+    ]
    },
    "products": [
     {
@@ -1046,9 +1129,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -1068,11 +1151,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-19542"
+    "name": "CVE-2026-19542",
+    "aliases": [
+     "CLEANSTART-2026-AB36718"
+    ]
    },
    "products": [
     {
@@ -1095,9 +1182,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -1117,11 +1204,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-89092"
+    "name": "CVE-2026-89092",
+    "aliases": [
+     "CLEANSTART-2026-HY63053"
+    ]
    },
    "products": [
     {
@@ -1144,9 +1235,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -1166,11 +1257,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-4438"
+    "name": "CVE-2026-4438",
+    "aliases": [
+     "CLEANSTART-2026-VW95551"
+    ]
    },
    "products": [
     {
@@ -1193,9 +1288,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -1215,11 +1310,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-97399"
+    "name": "CVE-2026-97399",
+    "aliases": [
+     "CLEANSTART-2026-XB05745"
+    ]
    },
    "products": [
     {
@@ -1242,9 +1341,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -1264,11 +1363,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-18374"
+    "name": "CVE-2026-18374",
+    "aliases": [
+     "CLEANSTART-2026-SC80240"
+    ]
    },
    "products": [
     {
@@ -1291,9 +1394,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -1313,11 +1416,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-86805"
+    "name": "CVE-2026-86805",
+    "aliases": [
+     "CLEANSTART-2026-JG12021"
+    ]
    },
    "products": [
     {
@@ -1340,9 +1447,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -1362,11 +1469,15 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-95818"
+    "name": "CVE-2026-95818",
+    "aliases": [
+     "CLEANSTART-2026-VZ69239"
+    ]
    },
    "products": [
     {
@@ -1389,9 +1500,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-19ceb1183182",
-    "db_built": "2026-12-25T10:14:01Z",
+    "db_built": "2026-12-25T11:17:17Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T11:11:28Z",
+    "scan_time": "2026-12-25T12:05:31Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-25T11:11:28Z",
@@ -1411,7 +1522,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-25T11:12:14Z"
+   "timestamp": "2026-12-25T12:06:10Z",
+   "last_updated": "2026-12-25T12:06:10Z"
   },
   {
    "vulnerability": {

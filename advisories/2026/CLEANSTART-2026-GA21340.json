@@ -100,6 +100,9 @@
   "cleanstart_status": "affected",
   "generated_by": "advisory-gen.py",
   "generated_via": "scan",
+  "aliased_from": [
+   "CLEANSTART-2026-GA21340"
+  ],
   "triage": "STILL_AFFECTED_NO_FIX",
   "triage_code": "TRIAGE-0003",
   "evaluated_at": "2026-12-25T11:11:28Z",
@@ -108,10 +111,17 @@
     "timestamp": "2026-12-25T11:11:28Z",
     "type": "true-positive-determination"
    }
+  ],
+  "severity_scorers": [
+   {
+    "type": "CVSS_V3",
+    "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "scorer": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+   }
   ]
  },
- "modified": "2026-12-25T11:11:28Z",
  "published": "2026-12-25T11:11:28Z",
+ "modified": "2026-12-25T12:03:03Z",
  "references": [
   {
    "type": "ADVISORY",
