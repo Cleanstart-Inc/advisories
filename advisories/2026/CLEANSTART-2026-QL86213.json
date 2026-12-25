@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped argo-workflows-fips is covered by the aports secdb union (main/community/triam); fixed at 3.7.10-r2, 4.0.2-r0",
+    "derivation": "shipped argo-workflows-fips is covered by the aports secdb union (main/community/triam); fixed at 3.6.19-r1, 3.7.10-r2, 4.0.2-r0",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -34,6 +34,17 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "3.6.19-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.7_alpha"
       },
       {
        "fixed": "3.7.10-r2"
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped argo-workflows-fips is covered by the aports secdb union (main/community/triam); fixed at 3.7.10-r2, 4.0.2-r0",
+ "details": "shipped argo-workflows-fips is covered by the aports secdb union (main/community/triam); fixed at 3.6.19-r1, 3.7.10-r2, 4.0.2-r0",
  "id": "CLEANSTART-2026-QL86213",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +93,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2025-15558 applied in: argo-workflows-fips 3.7.10-r2",
+ "summary": "Security fix for CVE-2025-15558 applied in: argo-workflows-fips 3.6.19-r1",
  "upstream": [
   "CVE-2025-15558"
  ]

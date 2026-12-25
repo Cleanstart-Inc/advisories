@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped tempo is covered by the aports secdb union (main/community/triam); fixed at 2.10.8-r4, 3.0.3-r3",
+    "derivation": "shipped tempo is covered by the aports secdb union (main/community/triam); fixed at 2.9.5-r3, 2.10.8-r4, 3.0.3-r3",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -34,6 +34,17 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "2.9.5-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "2.10_alpha"
       },
       {
        "fixed": "2.10.8-r4"
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped tempo is covered by the aports secdb union (main/community/triam); fixed at 2.10.8-r4, 3.0.3-r3",
+ "details": "shipped tempo is covered by the aports secdb union (main/community/triam); fixed at 2.9.5-r3, 2.10.8-r4, 3.0.3-r3",
  "id": "CLEANSTART-2026-XA27004",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +93,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-97032 applied in: tempo 2.10.8-r4",
+ "summary": "Security fix for CVE-2026-97032 applied in: tempo 2.9.5-r3",
  "upstream": [
   "CVE-2026-97032"
  ]

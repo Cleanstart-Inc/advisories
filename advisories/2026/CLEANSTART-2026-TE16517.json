@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped solr is covered by the aports secdb union (main/community/triam); fixed at 9.10.1-r8, 10.0.0-r8",
+    "derivation": "shipped solr is covered by the aports secdb union (main/community/triam); fixed at 9.8.1-r3, 9.9.0-r2, 9.10.1-r8, 10.0.0-r8",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -34,6 +34,28 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "9.8.1-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "9.9_alpha"
+      },
+      {
+       "fixed": "9.9.0-r2"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "9.10_alpha"
       },
       {
        "fixed": "9.10.1-r8"
@@ -62,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped solr is covered by the aports secdb union (main/community/triam); fixed at 9.10.1-r8, 10.0.0-r8",
+ "details": "shipped solr is covered by the aports secdb union (main/community/triam); fixed at 9.8.1-r3, 9.9.0-r2, 9.10.1-r8, 10.0.0-r8",
  "id": "CLEANSTART-2026-TE16517",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +104,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-83557 applied in: solr 9.10.1-r8",
+ "summary": "Security fix for CVE-2026-83557 applied in: solr 9.8.1-r3",
  "upstream": [
   "CVE-2026-83557"
  ]

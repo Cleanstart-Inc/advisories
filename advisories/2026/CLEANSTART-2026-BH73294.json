@@ -2,13 +2,13 @@
  "affected": [
   {
    "database_specific": {
-    "branch_split": false,
+    "branch_split": true,
     "component_location": {
      "paths": [],
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped harbor is covered by the aports secdb union (main/community/triam); fixed at 2.15.5-r2",
+    "derivation": "shipped harbor is covered by the aports secdb union (main/community/triam); fixed at 2.13.6-r1, 2.14.5-r0, 2.15.5-r2",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,6 +36,28 @@
        "introduced": "0"
       },
       {
+       "fixed": "2.13.6-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "2.14_alpha"
+      },
+      {
+       "fixed": "2.14.5-r0"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "2.15_alpha"
+      },
+      {
        "fixed": "2.15.5-r2"
       }
      ],
@@ -51,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped harbor is covered by the aports secdb union (main/community/triam); fixed at 2.15.5-r2",
+ "details": "shipped harbor is covered by the aports secdb union (main/community/triam); fixed at 2.13.6-r1, 2.14.5-r0, 2.15.5-r2",
  "id": "CLEANSTART-2026-BH73294",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -71,7 +93,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-97048 applied in: harbor 2.15.5-r2",
+ "summary": "Security fix for CVE-2026-97048 applied in: harbor 2.13.6-r1",
  "upstream": [
   "CVE-2026-97048"
  ]

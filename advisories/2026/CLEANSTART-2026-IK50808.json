@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped langfuse is covered by the aports secdb union (main/community/triam); fixed at 3.225.0-r1, 4.12.0-r1",
+    "derivation": "shipped langfuse is covered by the aports secdb union (main/community/triam); fixed at 3.208.0-r1, 3.213.0-r1, 3.225.0-r1, 4.2.0-r1, 4.5.0-r1, 4.9.0-r1, 4.10.0-r1, 4.12.0-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,6 +36,28 @@
        "introduced": "0"
       },
       {
+       "fixed": "3.208.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.209_alpha"
+      },
+      {
+       "fixed": "3.213.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.214_alpha"
+      },
+      {
        "fixed": "3.225.0-r1"
       }
      ],
@@ -45,6 +67,50 @@
      "events": [
       {
        "introduced": "3.226_alpha"
+      },
+      {
+       "fixed": "4.2.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.3_alpha"
+      },
+      {
+       "fixed": "4.5.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.6_alpha"
+      },
+      {
+       "fixed": "4.9.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.10_alpha"
+      },
+      {
+       "fixed": "4.10.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.11_alpha"
       },
       {
        "fixed": "4.12.0-r1"
@@ -62,9 +128,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped langfuse is covered by the aports secdb union (main/community/triam); fixed at 3.225.0-r1, 4.12.0-r1",
+ "details": "shipped langfuse is covered by the aports secdb union (main/community/triam); fixed at 3.208.0-r1, 3.213.0-r1, 3.225.0-r1, 4.2.0-r1, 4.5.0-r1, 4.9.0-r1, 4.10.0-r1, 4.12.0-r1",
  "id": "CLEANSTART-2026-IK50808",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +148,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-69207 applied in: langfuse 3.225.0-r1",
+ "summary": "Security fix for CVE-2026-69207 applied in: langfuse 3.208.0-r1",
  "upstream": [
   "CVE-2026-69207"
  ]

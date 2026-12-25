@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped rabbitmq-messaging-topology-operator is covered by the aports secdb union (main/community/triam); fixed at 1.16.0-r5, 1.17.4-r4, 1.19.3-r10, 1.20.5-r1",
+    "derivation": "shipped rabbitmq-messaging-topology-operator is covered by the aports secdb union (main/community/triam); fixed at 1.16.0-r5, 1.17.4-r4, 1.18.3-r7, 1.19.3-r10, 1.20.5-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -58,6 +58,17 @@
        "introduced": "1.18_alpha"
       },
       {
+       "fixed": "1.18.3-r7"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "1.19_alpha"
+      },
+      {
        "fixed": "1.19.3-r10"
       }
      ],
@@ -84,9 +95,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped rabbitmq-messaging-topology-operator is covered by the aports secdb union (main/community/triam); fixed at 1.16.0-r5, 1.17.4-r4, 1.19.3-r10, 1.20.5-r1",
+ "details": "shipped rabbitmq-messaging-topology-operator is covered by the aports secdb union (main/community/triam); fixed at 1.16.0-r5, 1.17.4-r4, 1.18.3-r7, 1.19.3-r10, 1.20.5-r1",
  "id": "CLEANSTART-2026-SG30358",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

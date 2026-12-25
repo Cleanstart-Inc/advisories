@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped grafana is covered by the aports secdb union (main/community/triam); fixed at 12.4.3-r1, 13.0.1-r0",
+    "derivation": "shipped grafana is covered by the aports secdb union (main/community/triam); fixed at 12.2.8-r3, 12.3.6-r2, 12.4.3-r1, 13.0.1-r0",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -34,6 +34,28 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "12.2.8-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "12.3_alpha"
+      },
+      {
+       "fixed": "12.3.6-r2"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "12.4_alpha"
       },
       {
        "fixed": "12.4.3-r1"
@@ -62,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped grafana is covered by the aports secdb union (main/community/triam); fixed at 12.4.3-r1, 13.0.1-r0",
+ "details": "shipped grafana is covered by the aports secdb union (main/community/triam); fixed at 12.2.8-r3, 12.3.6-r2, 12.4.3-r1, 13.0.1-r0",
  "id": "CLEANSTART-2026-LC67124",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +104,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-41131 applied in: grafana 12.4.3-r1",
+ "summary": "Security fix for CVE-2026-41131 applied in: grafana 12.2.8-r3",
  "upstream": [
   "CVE-2026-41131"
  ]

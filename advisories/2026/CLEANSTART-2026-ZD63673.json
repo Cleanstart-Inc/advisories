@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r9, 2.0.3-r0",
+    "derivation": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.19.5-r2, 1.21.4-r9, 2.0.3-r0",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -34,6 +34,17 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "1.19.5-r2"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "1.20_alpha"
       },
       {
        "fixed": "1.21.4-r9"
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r9, 2.0.3-r0",
+ "details": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.19.5-r2, 1.21.4-r9, 2.0.3-r0",
  "id": "CLEANSTART-2026-ZD63673",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -78,7 +89,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for GHSA-hrxh-6v49-42gf applied in: vault 1.21.4-r9",
+ "summary": "Security fix for GHSA-hrxh-6v49-42gf applied in: vault 1.19.5-r2",
  "upstream": [
   "GHSA-hrxh-6v49-42gf"
  ]

@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped ruby is covered by the aports secdb union (main/community/triam); fixed at 3.4.9-r1, 4.0.2-r1",
+    "derivation": "shipped ruby is covered by the aports secdb union (main/community/triam); fixed at 3.2.11-r1, 3.4.9-r1, 4.0.2-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -34,6 +34,17 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "3.2.11-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.3_alpha"
       },
       {
        "fixed": "3.4.9-r1"
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped ruby is covered by the aports secdb union (main/community/triam); fixed at 3.4.9-r1, 4.0.2-r1",
+ "details": "shipped ruby is covered by the aports secdb union (main/community/triam); fixed at 3.2.11-r1, 3.4.9-r1, 4.0.2-r1",
  "id": "CLEANSTART-2026-QA02829",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -78,7 +89,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for GHSA-3m6g-2423-7cp3 applied in: ruby 3.4.9-r1",
+ "summary": "Security fix for GHSA-3m6g-2423-7cp3 applied in: ruby 3.2.11-r1",
  "upstream": [
   "GHSA-3m6g-2423-7cp3"
  ]

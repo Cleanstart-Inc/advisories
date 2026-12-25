@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped cassandra-reaper-fips is covered by the aports secdb union (main/community/triam); fixed at 3.8.0-r3, 4.0.1-r1",
+    "derivation": "shipped cassandra-reaper-fips is covered by the aports secdb union (main/community/triam); fixed at 3.6.1-r3, 3.7.1-r4, 3.8.0-r3, 4.0.1-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -34,6 +34,28 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "3.6.1-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.7_alpha"
+      },
+      {
+       "fixed": "3.7.1-r4"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.8_alpha"
       },
       {
        "fixed": "3.8.0-r3"
@@ -62,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped cassandra-reaper-fips is covered by the aports secdb union (main/community/triam); fixed at 3.8.0-r3, 4.0.1-r1",
+ "details": "shipped cassandra-reaper-fips is covered by the aports secdb union (main/community/triam); fixed at 3.6.1-r3, 3.7.1-r4, 3.8.0-r3, 4.0.1-r1",
  "id": "CLEANSTART-2026-YZ97328",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -78,7 +100,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for GHSA-qqpg-mvqg-649v applied in: cassandra-reaper-fips 3.8.0-r3",
+ "summary": "Security fix for GHSA-qqpg-mvqg-649v applied in: cassandra-reaper-fips 3.6.1-r3",
  "upstream": [
   "GHSA-qqpg-mvqg-649v"
  ]

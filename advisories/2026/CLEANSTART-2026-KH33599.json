@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped spring-boot is covered by the aports secdb union (main/community/triam); fixed at 3.5.16-r1, 4.2.0-r0",
+    "derivation": "shipped spring-boot is covered by the aports secdb union (main/community/triam); fixed at 3.4.13-r3, 3.5.16-r1, 4.0.7-r0, 4.1.0-r0, 4.2.0-r0",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,6 +36,17 @@
        "introduced": "0"
       },
       {
+       "fixed": "3.4.13-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.5_alpha"
+      },
+      {
        "fixed": "3.5.16-r1"
       }
      ],
@@ -45,6 +56,28 @@
      "events": [
       {
        "introduced": "3.6_alpha"
+      },
+      {
+       "fixed": "4.0.7-r0"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.1_alpha"
+      },
+      {
+       "fixed": "4.1.0-r0"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.2_alpha"
       },
       {
        "fixed": "4.2.0-r0"
@@ -62,9 +95,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped spring-boot is covered by the aports secdb union (main/community/triam); fixed at 3.5.16-r1, 4.2.0-r0",
+ "details": "shipped spring-boot is covered by the aports secdb union (main/community/triam); fixed at 3.4.13-r3, 3.5.16-r1, 4.0.7-r0, 4.1.0-r0, 4.2.0-r0",
  "id": "CLEANSTART-2026-KH33599",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +115,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-54428 applied in: spring-boot 3.5.16-r1",
+ "summary": "Security fix for CVE-2026-54428 applied in: spring-boot 3.4.13-r3",
  "upstream": [
   "CVE-2026-54428"
  ]

@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped langfuse-worker is covered by the aports secdb union (main/community/triam); fixed at 3.225.0-r1, 4.3.1-r1",
+    "derivation": "shipped langfuse-worker is covered by the aports secdb union (main/community/triam); fixed at 3.194.1-r1, 3.212.0-r1, 3.213.0-r1, 3.214.0-r1, 3.215.0-r1, 3.216.0-r1, 3.217.0-r1, 3.218.0-r1, 3.219.0-r1, 3.220.0-r1, 3.221.1-r1, 3.223.0-r2, 3.224.4-r1, 3.225.0-r1, 4.0.0-r1, 4.3.1-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,6 +36,149 @@
        "introduced": "0"
       },
       {
+       "fixed": "3.194.1-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.195_alpha"
+      },
+      {
+       "fixed": "3.212.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.213_alpha"
+      },
+      {
+       "fixed": "3.213.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.214_alpha"
+      },
+      {
+       "fixed": "3.214.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.215_alpha"
+      },
+      {
+       "fixed": "3.215.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.216_alpha"
+      },
+      {
+       "fixed": "3.216.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.217_alpha"
+      },
+      {
+       "fixed": "3.217.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.218_alpha"
+      },
+      {
+       "fixed": "3.218.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.219_alpha"
+      },
+      {
+       "fixed": "3.219.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.220_alpha"
+      },
+      {
+       "fixed": "3.220.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.221_alpha"
+      },
+      {
+       "fixed": "3.221.1-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.222_alpha"
+      },
+      {
+       "fixed": "3.223.0-r2"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.224_alpha"
+      },
+      {
+       "fixed": "3.224.4-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.225_alpha"
+      },
+      {
        "fixed": "3.225.0-r1"
       }
      ],
@@ -45,6 +188,17 @@
      "events": [
       {
        "introduced": "3.226_alpha"
+      },
+      {
+       "fixed": "4.0.0-r1"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.1_alpha"
       },
       {
        "fixed": "4.3.1-r1"
@@ -62,9 +216,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped langfuse-worker is covered by the aports secdb union (main/community/triam); fixed at 3.225.0-r1, 4.3.1-r1",
+ "details": "shipped langfuse-worker is covered by the aports secdb union (main/community/triam); fixed at 3.194.1-r1, 3.212.0-r1, 3.213.0-r1, 3.214.0-r1, 3.215.0-r1, 3.216.0-r1, 3.217.0-r1, 3.218.0-r1, 3.219.0-r1, 3.220.0-r1, 3.221.1-r1, 3.223.0-r2, 3.224.4-r1, 3.225.0-r1, 4.0.0-r1, 4.3.1-r1",
  "id": "CLEANSTART-2026-YX36945",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +236,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-69192 applied in: langfuse-worker 3.225.0-r1",
+ "summary": "Security fix for CVE-2026-69192 applied in: langfuse-worker 3.194.1-r1",
  "upstream": [
   "CVE-2026-69192"
  ]

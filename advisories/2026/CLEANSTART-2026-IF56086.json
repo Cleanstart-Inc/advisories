@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped cassandra-fips is covered by the aports secdb union (main/community/triam); fixed at 4.1.10-r2, 5.0.6-r2",
+    "derivation": "shipped cassandra-fips is covered by the aports secdb union (main/community/triam); fixed at 4.0.19-r3, 4.1.10-r2, 5.0.6-r2",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -34,6 +34,17 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "4.0.19-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.1_alpha"
       },
       {
        "fixed": "4.1.10-r2"
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped cassandra-fips is covered by the aports secdb union (main/community/triam); fixed at 4.1.10-r2, 5.0.6-r2",
+ "details": "shipped cassandra-fips is covered by the aports secdb union (main/community/triam); fixed at 4.0.19-r3, 4.1.10-r2, 5.0.6-r2",
  "id": "CLEANSTART-2026-IF56086",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +93,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2024-9287 applied in: cassandra-fips 4.1.10-r2",
+ "summary": "Security fix for CVE-2024-9287 applied in: cassandra-fips 4.0.19-r3",
  "upstream": [
   "CVE-2024-9287"
  ]

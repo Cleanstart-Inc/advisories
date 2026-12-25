@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped miniforge3 is covered by the aports secdb union (main/community/triam); fixed at 25.11.0.1-r6, 26.7.2.1-r1",
+    "derivation": "shipped miniforge3 is covered by the aports secdb union (main/community/triam); fixed at 25.11.0.1-r6, 26.3.2.3-r8, 26.7.2.1-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -47,6 +47,17 @@
        "introduced": "25.12_alpha"
       },
       {
+       "fixed": "26.3.2.3-r8"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "26.4_alpha"
+      },
+      {
        "fixed": "26.7.2.1-r1"
       }
      ],
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped miniforge3 is covered by the aports secdb union (main/community/triam); fixed at 25.11.0.1-r6, 26.7.2.1-r1",
+ "details": "shipped miniforge3 is covered by the aports secdb union (main/community/triam); fixed at 25.11.0.1-r6, 26.3.2.3-r8, 26.7.2.1-r1",
  "id": "CLEANSTART-2026-OS18232",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.0.6-r16, 3.3.2-r5, 3.4.0-r3",
+    "derivation": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.0.6-r16, 3.2.2-r11, 3.3.2-r5, 3.4.0-r3",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -47,6 +47,17 @@
        "introduced": "3.1_alpha"
       },
       {
+       "fixed": "3.2.2-r11"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.3_alpha"
+      },
+      {
        "fixed": "3.3.2-r5"
       }
      ],
@@ -73,9 +84,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.0.6-r16, 3.3.2-r5, 3.4.0-r3",
+ "details": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.0.6-r16, 3.2.2-r11, 3.3.2-r5, 3.4.0-r3",
  "id": "CLEANSTART-2026-FV45769",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

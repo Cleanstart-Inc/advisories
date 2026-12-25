@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped argo-workflows is covered by the aports secdb union (main/community/triam); fixed at 3.7.15-r0, 4.1.6-r1",
+    "derivation": "shipped argo-workflows is covered by the aports secdb union (main/community/triam); fixed at 3.6.19-r5, 3.7.15-r0, 4.1.6-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -34,6 +34,17 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "3.6.19-r5"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "3.7_alpha"
       },
       {
        "fixed": "3.7.15-r0"
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped argo-workflows is covered by the aports secdb union (main/community/triam); fixed at 3.7.15-r0, 4.1.6-r1",
+ "details": "shipped argo-workflows is covered by the aports secdb union (main/community/triam); fixed at 3.6.19-r5, 3.7.15-r0, 4.1.6-r1",
  "id": "CLEANSTART-2026-LS76866",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +93,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2024-45341 applied in: argo-workflows 3.7.15-r0",
+ "summary": "Security fix for CVE-2024-45341 applied in: argo-workflows 3.6.19-r5",
  "upstream": [
   "CVE-2024-45341"
  ]

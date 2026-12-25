@@ -2,13 +2,13 @@
  "affected": [
   {
    "database_specific": {
-    "branch_split": false,
+    "branch_split": true,
     "component_location": {
      "paths": [],
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped rabbitmq-messaging-topology-operator is covered by the aports secdb union (main/community/triam); fixed at 1.16.0-r0",
+    "derivation": "shipped rabbitmq-messaging-topology-operator is covered by the aports secdb union (main/community/triam); fixed at 1.16.0-r0, 1.18.3-r0",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -40,6 +40,17 @@
       }
      ],
      "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "1.17_alpha"
+      },
+      {
+       "fixed": "1.18.3-r0"
+      }
+     ],
+     "type": "ECOSYSTEM"
     }
    ]
   }
@@ -51,9 +62,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped rabbitmq-messaging-topology-operator is covered by the aports secdb union (main/community/triam); fixed at 1.16.0-r0",
+ "details": "shipped rabbitmq-messaging-topology-operator is covered by the aports secdb union (main/community/triam); fixed at 1.16.0-r0, 1.18.3-r0",
  "id": "CLEANSTART-2026-JD72799",
- "modified": "2026-12-17T11:38:28Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

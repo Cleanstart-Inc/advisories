@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped apache-hive is covered by the aports secdb union (main/community/triam); fixed at 3.1.3-r3, 4.1.0-r5",
+    "derivation": "shipped apache-hive is covered by the aports secdb union (main/community/triam); fixed at 3.1.3-r3, 4.0.1-r8, 4.1.0-r5",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -47,6 +47,17 @@
        "introduced": "3.2_alpha"
       },
       {
+       "fixed": "4.0.1-r8"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.1_alpha"
+      },
+      {
        "fixed": "4.1.0-r5"
       }
      ],
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped apache-hive is covered by the aports secdb union (main/community/triam); fixed at 3.1.3-r3, 4.1.0-r5",
+ "details": "shipped apache-hive is covered by the aports secdb union (main/community/triam); fixed at 3.1.3-r3, 4.0.1-r8, 4.1.0-r5",
  "id": "CLEANSTART-2026-KB60178",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

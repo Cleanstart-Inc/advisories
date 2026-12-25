@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped azure-functions-host is covered by the aports secdb union (main/community/triam); fixed at 4.1054.200-r2, 4.1055.100-r2",
+    "derivation": "shipped azure-functions-host is covered by the aports secdb union (main/community/triam); fixed at 4.1053.100-r2, 4.1054.200-r2, 4.1055.100-r2",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -34,6 +34,17 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "4.1053.100-r2"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.1054_alpha"
       },
       {
        "fixed": "4.1054.200-r2"
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped azure-functions-host is covered by the aports secdb union (main/community/triam); fixed at 4.1054.200-r2, 4.1055.100-r2",
+ "details": "shipped azure-functions-host is covered by the aports secdb union (main/community/triam); fixed at 4.1053.100-r2, 4.1054.200-r2, 4.1055.100-r2",
  "id": "CLEANSTART-2026-LF13095",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-18T05:44:50Z",
  "references": [
   {
@@ -82,7 +93,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-137193 applied in: azure-functions-host 4.1054.200-r2",
+ "summary": "Security fix for CVE-2026-137193 applied in: azure-functions-host 4.1053.100-r2",
  "upstream": [
   "CVE-2026-137193"
  ]

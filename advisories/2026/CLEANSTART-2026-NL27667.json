@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped gradle is covered by the aports secdb union (main/community/triam); fixed at 6.9.4-r0, 7.6.6-r0, 8.14.5-r2, 9.9.1-r0",
+    "derivation": "shipped gradle is covered by the aports secdb union (main/community/triam); fixed at 6.9.4-r0, 7.6.6-r0, 8.14.5-r2, 9.8.2-r0, 9.9.1-r0",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -69,6 +69,17 @@
        "introduced": "8.15_alpha"
       },
       {
+       "fixed": "9.8.2-r0"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "9.9_alpha"
+      },
+      {
        "fixed": "9.9.1-r0"
       }
      ],
@@ -84,9 +95,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped gradle is covered by the aports secdb union (main/community/triam); fixed at 6.9.4-r0, 7.6.6-r0, 8.14.5-r2, 9.9.1-r0",
+ "details": "shipped gradle is covered by the aports secdb union (main/community/triam); fixed at 6.9.4-r0, 7.6.6-r0, 8.14.5-r2, 9.8.2-r0, 9.9.1-r0",
  "id": "CLEANSTART-2026-NL27667",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

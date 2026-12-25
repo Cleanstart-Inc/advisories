@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped npm is covered by the aports secdb union (main/community/triam); fixed at 10.9.2-r3, 11.19.1-r4, 12.2.0-r4",
+    "derivation": "shipped npm is covered by the aports secdb union (main/community/triam); fixed at 10.9.2-r3, 11.12.1-r3, 11.19.1-r4, 12.0.2-r6, 12.2.0-r4",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -47,6 +47,17 @@
        "introduced": "10.10_alpha"
       },
       {
+       "fixed": "11.12.1-r3"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "11.13_alpha"
+      },
+      {
        "fixed": "11.19.1-r4"
       }
      ],
@@ -56,6 +67,17 @@
      "events": [
       {
        "introduced": "11.20_alpha"
+      },
+      {
+       "fixed": "12.0.2-r6"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "12.1_alpha"
       },
       {
        "fixed": "12.2.0-r4"
@@ -73,9 +95,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped npm is covered by the aports secdb union (main/community/triam); fixed at 10.9.2-r3, 11.19.1-r4, 12.2.0-r4",
+ "details": "shipped npm is covered by the aports secdb union (main/community/triam); fixed at 10.9.2-r3, 11.12.1-r3, 11.19.1-r4, 12.0.2-r6, 12.2.0-r4",
  "id": "CLEANSTART-2026-FX84357",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

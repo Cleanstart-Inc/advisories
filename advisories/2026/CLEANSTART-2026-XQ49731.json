@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped kafka is covered by the aports secdb union (main/community/triam); fixed at 4.0.2-r1, 4.2.0-r2",
+    "derivation": "shipped kafka is covered by the aports secdb union (main/community/triam); fixed at 4.0.2-r1, 4.1.1-r2, 4.2.0-r2",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -47,6 +47,17 @@
        "introduced": "4.1_alpha"
       },
       {
+       "fixed": "4.1.1-r2"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "4.2_alpha"
+      },
+      {
        "fixed": "4.2.0-r2"
       }
      ],
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped kafka is covered by the aports secdb union (main/community/triam); fixed at 4.0.2-r1, 4.2.0-r2",
+ "details": "shipped kafka is covered by the aports secdb union (main/community/triam); fixed at 4.0.2-r1, 4.1.1-r2, 4.2.0-r2",
  "id": "CLEANSTART-2026-XQ49731",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

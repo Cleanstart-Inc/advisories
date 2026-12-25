@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r15, 2.1.1-r1",
+    "derivation": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.19.5-r8, 1.20.4-r14, 1.21.4-r15, 2.0.4-r7, 2.1.1-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,6 +36,28 @@
        "introduced": "0"
       },
       {
+       "fixed": "1.19.5-r8"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "1.20_alpha"
+      },
+      {
+       "fixed": "1.20.4-r14"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "1.21_alpha"
+      },
+      {
        "fixed": "1.21.4-r15"
       }
      ],
@@ -45,6 +67,17 @@
      "events": [
       {
        "introduced": "1.22_alpha"
+      },
+      {
+       "fixed": "2.0.4-r7"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "2.1_alpha"
       },
       {
        "fixed": "2.1.1-r1"
@@ -62,9 +95,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r15, 2.1.1-r1",
+ "details": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.19.5-r8, 1.20.4-r14, 1.21.4-r15, 2.0.4-r7, 2.1.1-r1",
  "id": "CLEANSTART-2026-VU95050",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +115,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-78669 applied in: vault 1.21.4-r15",
+ "summary": "Security fix for CVE-2026-78669 applied in: vault 1.19.5-r8",
  "upstream": [
   "CVE-2026-78669"
  ]

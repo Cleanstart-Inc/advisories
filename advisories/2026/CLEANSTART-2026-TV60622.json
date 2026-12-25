@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r19, 2.1.2-r4",
+    "derivation": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r19, 2.0.4-r13, 2.1.2-r4",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -47,6 +47,17 @@
        "introduced": "1.22_alpha"
       },
       {
+       "fixed": "2.0.4-r13"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "2.1_alpha"
+      },
+      {
        "fixed": "2.1.2-r4"
       }
      ],
@@ -62,9 +73,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r19, 2.1.2-r4",
+ "details": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.21.4-r19, 2.0.4-r13, 2.1.2-r4",
  "id": "CLEANSTART-2026-TV60622",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {

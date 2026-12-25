@@ -8,7 +8,7 @@
      "reason": "carried from the aports secdb union, not a scan finding",
      "source": null
     },
-    "derivation": "shipped renovate is covered by the aports secdb union (main/community/triam); fixed at 43.181.2-r1, 44.154.1-r1",
+    "derivation": "shipped renovate is covered by the aports secdb union (main/community/triam); fixed at 43.177.9-r2, 43.180.0-r2, 43.181.2-r1, 44.152.0-r2, 44.154.1-r1",
     "provenance": {
      "determined_by": "scan",
      "generated_via": "aports-secdb",
@@ -36,6 +36,28 @@
        "introduced": "0"
       },
       {
+       "fixed": "43.177.9-r2"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "43.178_alpha"
+      },
+      {
+       "fixed": "43.180.0-r2"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "43.181_alpha"
+      },
+      {
        "fixed": "43.181.2-r1"
       }
      ],
@@ -45,6 +67,17 @@
      "events": [
       {
        "introduced": "43.182_alpha"
+      },
+      {
+       "fixed": "44.152.0-r2"
+      }
+     ],
+     "type": "ECOSYSTEM"
+    },
+    {
+     "events": [
+      {
+       "introduced": "44.153_alpha"
       },
       {
        "fixed": "44.154.1-r1"
@@ -62,9 +95,9 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "details": "shipped renovate is covered by the aports secdb union (main/community/triam); fixed at 43.181.2-r1, 44.154.1-r1",
+ "details": "shipped renovate is covered by the aports secdb union (main/community/triam); fixed at 43.177.9-r2, 43.180.0-r2, 43.181.2-r1, 44.152.0-r2, 44.154.1-r1",
  "id": "CLEANSTART-2026-EK51682",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-25T08:09:22Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
@@ -82,7 +115,7 @@
  ],
  "related": [],
  "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-102276 applied in: renovate 43.181.2-r1",
+ "summary": "Security fix for CVE-2026-102276 applied in: renovate 43.177.9-r2",
  "upstream": [
   "CVE-2026-102276"
  ]
