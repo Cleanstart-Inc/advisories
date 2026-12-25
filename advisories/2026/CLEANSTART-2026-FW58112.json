@@ -1,0 +1,137 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-FW58112",
+ "upstream": [
+  "CVE-2026-136270"
+ ],
+ "summary": "CVE-2026-136270 in glibc-cleanstart \u2014 CleanStart position: affected",
+ "details": "shipped 2.43-r5 falls inside NVD [>= 2.2, <= 2.44 || = 2.44.0] (NVD status: analyzing); neither upstream nor our recipe names a fix",
+ "affected": [
+  {
+   "package": {
+    "name": "glibc-cleanstart",
+    "ecosystem": "CleanStart",
+    "purl": "pkg:apk/cleanstart/glibc-cleanstart?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
+   },
+   "database_specific": {
+    "status": "affected",
+    "derivation": "shipped 2.43-r5 falls inside NVD [>= 2.2, <= 2.44 || = 2.44.0] (NVD status: analyzing); neither upstream nor our recipe names a fix",
+    "shipped_version": "2.43-r5",
+    "severity": "HIGH",
+    "source": "upstream-range",
+    "component_location": {
+     "paths": [
+      "/lib/apk/db/installed"
+     ],
+     "source": "grype artifact.locations[].path"
+    },
+    "provenance": {
+     "determined_by": "scan",
+     "generated_via": "scan",
+     "index_sha256": null,
+     "is_public_surface": true,
+     "unsupplied": {
+      "index_sha256": "per-run: the sha256 of the index snapshot this run read is in the run provenance (provenance/<run>.json index.objects, keyed by index_uri)"
+     },
+     "index_observations": [
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
+       "arch": "aarch64",
+       "packages": [
+        "glibc-cleanstart",
+        "glibc-cleanstart-bin",
+        "glibc-cleanstart-dev",
+        "glibc-cleanstart-i18n",
+        "glibc-cleanstart-utils"
+       ]
+      },
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz",
+       "arch": "x86_64",
+       "packages": [
+        "glibc-cleanstart",
+        "glibc-cleanstart-bin",
+        "glibc-cleanstart-dev",
+        "glibc-cleanstart-i18n",
+        "glibc-cleanstart-utils"
+       ]
+      }
+     ]
+    },
+    "cleanstart": {
+     "applies_to_subpackages": true
+    },
+    "scan_completeness": {
+     "state": "COMPLETE",
+     "basis": "complete=true",
+     "skipped": null,
+     "accepted_by": null
+    }
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      }
+     ]
+    }
+   ],
+   "ecosystem_specific": {
+    "components": [
+     {
+      "latest_event_status": "true_positive_determination",
+      "latest_event_timestamp": "2026-12-25T11:11:28Z",
+      "component_name": "glibc-cleanstart",
+      "component_version": "2.43-r5",
+      "component_type": "apk",
+      "component_location": "/lib/apk/db/installed",
+      "component_purl": "pkg:apk/glibc-cleanstart"
+     }
+    ],
+    "origin": "glibc-cleanstart"
+   }
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "affected",
+  "generated_by": "advisory-gen.py",
+  "generated_via": "scan",
+  "triage": "STILL_AFFECTED_NO_FIX",
+  "triage_code": "TRIAGE-0003",
+  "evaluated_at": "2026-12-25T11:11:28Z",
+  "events": [
+   {
+    "timestamp": "2026-12-25T11:11:28Z",
+    "type": "true-positive-determination"
+   }
+  ]
+ },
+ "modified": "2026-12-25T11:11:28Z",
+ "published": "2026-12-25T11:11:28Z",
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/biswajitde/advisories/tree/main/advisories/2026/CLEANSTART-2026-FW58112.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/CVE-2026-136270"
+  },
+  {
+   "type": "WEB",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136270"
+  }
+ ],
+ "related": [],
+ "credits": [],
+ "severity": [
+  {
+   "type": "CVSS_V3",
+   "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+  }
+ ]
+}

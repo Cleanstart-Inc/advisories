@@ -1,0 +1,176 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "CleanStart",
+      "namespace": "https://cleanstart.com"
+    },
+    "title": "CVE-2026-115819 in CleanStart images (CLEANSTART-2026-WU42973)",
+    "tracking": {
+      "current_release_date": "2026-12-25T11:12:58Z",
+      "id": "CLEANSTART-2026-WU42973",
+      "initial_release_date": "2026-12-25T11:09:43Z",
+      "revision_history": [
+        {
+          "date": "2026-12-25T11:09:43Z",
+          "number": "1",
+          "summary": "Initial release."
+        },
+        {
+          "date": "2026-12-25T11:11:30Z",
+          "number": "2",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-25T11:12:14Z",
+          "number": "3",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-25T11:12:58Z",
+          "number": "4",
+          "summary": "Status or product set changed."
+        }
+      ],
+      "status": "final",
+      "version": "4"
+    }
+  },
+  "product_tree": {
+    "full_product_names": [
+      {
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3Aadc660273bf20883f375481854c3255e4e5f158243a9fec1e31f623930319492",
+        "product_id": "CSAFPID-IMG-0bc897f1ffb1",
+        "product_identification_helper": {
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3Aadc660273bf20883f375481854c3255e4e5f158243a9fec1e31f623930319492"
+        }
+      },
+      {
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+        "product_id": "CSAFPID-IMG-1bb0c5dd6488",
+        "product_identification_helper": {
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8"
+        }
+      },
+      {
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3A9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30",
+        "product_id": "CSAFPID-IMG-affd5f6ef9ed",
+        "product_identification_helper": {
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3A9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30"
+        }
+      },
+      {
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3A6b1a55f975a077f07dd586619775cde9f0476fba89bbd071224605557973b2ed",
+        "product_id": "CSAFPID-IMG-edc2bb0b5d0d",
+        "product_identification_helper": {
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3A6b1a55f975a077f07dd586619775cde9f0476fba89bbd071224605557973b2ed"
+        }
+      },
+      {
+        "name": "glibc-cleanstart 2.43-r5",
+        "product_id": "CSAFPID-PKG-93618b2c205c",
+        "product_identification_helper": {
+          "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "glibc-cleanstart 2.43-r5 in pkg:oci/ct2-s2-rebuild@sha256%3Aadc660273bf20883f375481854c3255e4e5f158243a9fec1e31f623930319492",
+          "product_id": "CSAFPID-REL-5664fbee40e9"
+        },
+        "product_reference": "CSAFPID-PKG-93618b2c205c",
+        "relates_to_product_reference": "CSAFPID-IMG-0bc897f1ffb1"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "glibc-cleanstart 2.43-r5 in pkg:oci/ct2-s2-rebuild@sha256%3A9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30",
+          "product_id": "CSAFPID-REL-7fc4e91f00b4"
+        },
+        "product_reference": "CSAFPID-PKG-93618b2c205c",
+        "relates_to_product_reference": "CSAFPID-IMG-affd5f6ef9ed"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "glibc-cleanstart 2.43-r5 in pkg:oci/ct2-s2-rebuild@sha256%3A6b1a55f975a077f07dd586619775cde9f0476fba89bbd071224605557973b2ed",
+          "product_id": "CSAFPID-REL-87d8b4cd2abf"
+        },
+        "product_reference": "CSAFPID-PKG-93618b2c205c",
+        "relates_to_product_reference": "CSAFPID-IMG-edc2bb0b5d0d"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "glibc-cleanstart 2.43-r5 in pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+          "product_id": "CSAFPID-REL-ca59ab51e78d"
+        },
+        "product_reference": "CSAFPID-PKG-93618b2c205c",
+        "relates_to_product_reference": "CSAFPID-IMG-1bb0c5dd6488"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-115819",
+      "ids": [
+        {
+          "system_name": "CleanStart Advisory",
+          "text": "CLEANSTART-2026-WU42973"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE-2026-115819: upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+          "title": "CleanStart position"
+        }
+      ],
+      "product_status": {
+        "known_affected": [
+          "CSAFPID-REL-5664fbee40e9",
+          "CSAFPID-REL-7fc4e91f00b4",
+          "CSAFPID-REL-87d8b4cd2abf",
+          "CSAFPID-REL-ca59ab51e78d"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "none_available",
+          "details": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+          "product_ids": [
+            "CSAFPID-REL-5664fbee40e9",
+            "CSAFPID-REL-7fc4e91f00b4",
+            "CSAFPID-REL-87d8b4cd2abf",
+            "CSAFPID-REL-ca59ab51e78d"
+          ]
+        }
+      ],
+      "threats": [
+        {
+          "category": "exploit_status",
+          "date": "2026-11-14T01:47:12Z",
+          "details": "not in CISA KEV as of 2026-11-14T01:47:12Z; EPSS 0.00263 (percentile 0.18263) as of 2026-11-16; point in time; re-issued when it changes",
+          "product_ids": [
+            "CSAFPID-REL-5664fbee40e9",
+            "CSAFPID-REL-7fc4e91f00b4",
+            "CSAFPID-REL-87d8b4cd2abf",
+            "CSAFPID-REL-ca59ab51e78d"
+          ]
+        }
+      ]
+    }
+  ]
+}

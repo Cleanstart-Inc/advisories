@@ -2,10 +2,58 @@
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/biswajitde/advisories/blob/main/vex/latest-arm64.openvex.json",
  "author": "CleanStart ADVISORY emulation pipeline",
- "timestamp": "2026-12-25T08:38:27Z",
+ "timestamp": "2026-12-25T11:09:43Z",
  "version": 1,
  "customer_context": "Internet reachability, likely exploitability and the PAIN N-rating are customer context, not asserted.",
  "statements": [
+  {
+   "vulnerability": {
+    "name": "CVE-2026-5450"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GA21340",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00502,
+     "percentile": 0.43555,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
   {
    "vulnerability": {
     "name": "CVE-2026-85091",
@@ -33,10 +81,10 @@
    "first_detected": "2026-11-05T18:23:56Z",
    "detection_source": {
     "scanner": "grype",
-    "scanner_version": "cleanstart-a841fe077208",
-    "db_built": "2026-12-25T07:50:49Z",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T08:37:57Z",
+    "scan_time": "2026-12-25T11:09:13Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-17T13:10:32Z",
@@ -51,6 +99,1274 @@
     "epss": {
      "score": 0.00469,
      "percentile": 0.41107,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-4046"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SG57018",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00397,
+     "percentile": 0.34489,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-5928"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RR24891",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00369,
+     "percentile": 0.31253,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-4437"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-PB65072",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.0038,
+     "percentile": 0.32567,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-146837"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YG17501",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-124024"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-IJ81067",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-121758"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UX73211",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-6238"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QQ48436",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00358,
+     "percentile": 0.30031,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-19499"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-TS06586",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00297,
+     "percentile": 0.22632,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-84243"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-DQ98526",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
+   "triage_code": "TRIAGE-0004",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00297,
+     "percentile": 0.22685,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-5435"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RY65656",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00237,
+     "percentile": 0.14849,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-77117"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-PK57587",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00358,
+     "percentile": 0.30043,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-80489"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JX96764",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00358,
+     "percentile": 0.30043,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-136270"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-FW58112",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-8674"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QD31381",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00315,
+     "percentile": 0.24784,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-146838"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UI56190",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-126765"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-BR96791",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-115819"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-WU42973",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00263,
+     "percentile": 0.18263,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-145112"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-OD67067",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-100290"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-XI25681",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00336,
+     "percentile": 0.27391,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-6791"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "action_statement": "rebuild glibc-cleanstart at 2.44 or later",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SD33674",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
+   "triage_code": "TRIAGE-0004",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.0022,
+     "percentile": 0.12559,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-19542"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AB36718",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00226,
+     "percentile": 0.13353,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-89092"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HY63053",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
+   "triage_code": "TRIAGE-0004",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.0024,
+     "percentile": 0.15229,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-4438"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VW95551",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_NO_FIX",
+   "triage_code": "TRIAGE-0003",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00345,
+     "percentile": 0.28446,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-97399"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-XB05745",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
+   "triage_code": "TRIAGE-0004",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00281,
+     "percentile": 0.20846,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-18374"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SC80240",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
+   "triage_code": "TRIAGE-0004",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00144,
+     "percentile": 0.03743,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-86805"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JG12021",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
+   "triage_code": "TRIAGE-0004",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00097,
+     "percentile": 0.00719,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-95818"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "affected",
+   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VZ69239",
+   "first_detected": "2026-12-25T11:09:13Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-25T11:09:13Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-25T11:09:13Z",
+   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
+   "triage_code": "TRIAGE-0004",
+   "disposition": {
+    "status": "affected"
+   },
+   "action_statement_timestamp": "2026-12-25T11:09:13Z",
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00102,
+     "percentile": 0.0095,
      "score_date": "2026-11-16"
     },
     "as_of": "2026-11-14T01:47:12Z",
@@ -89,10 +1405,10 @@
    "first_detected": "2026-11-08T04:16:22Z",
    "detection_source": {
     "scanner": "grype",
-    "scanner_version": "cleanstart-a841fe077208",
-    "db_built": "2026-12-25T07:50:49Z",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T08:37:57Z",
+    "scan_time": "2026-12-25T11:09:13Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -139,10 +1455,10 @@
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
     "scanner": "grype",
-    "scanner_version": "cleanstart-a841fe077208",
-    "db_built": "2026-12-25T07:50:49Z",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T08:37:57Z",
+    "scan_time": "2026-12-25T11:09:13Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -189,10 +1505,10 @@
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
     "scanner": "grype",
-    "scanner_version": "cleanstart-a841fe077208",
-    "db_built": "2026-12-25T07:50:49Z",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T08:37:57Z",
+    "scan_time": "2026-12-25T11:09:13Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -239,10 +1555,10 @@
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
     "scanner": "grype",
-    "scanner_version": "cleanstart-a841fe077208",
-    "db_built": "2026-12-25T07:50:49Z",
+    "scanner_version": "cleanstart-19ceb1183182",
+    "db_built": "2026-12-25T10:14:01Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-25T08:37:57Z",
+    "scan_time": "2026-12-25T11:09:13Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T20:57:21Z",

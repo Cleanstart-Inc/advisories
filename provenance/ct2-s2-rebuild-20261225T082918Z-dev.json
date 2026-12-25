@@ -1,31 +1,31 @@
 {
  "component_location_source": "grype artifact.locations[].path",
- "determined_at": "2026-12-25T08:40:46Z",
+ "determined_at": "2026-12-25T09:32:50Z",
  "index": {
   "objects": {
    "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz": [
     {
-     "index_sha256": "b9657417cdb1026378f06aa2d7a82c7d90fff8fffe3cb7b6ce5f31480933fae5",
-     "observed_at": "2026-12-21T08:11:07+0000"
+     "index_sha256": "996718ad20c068c5c944ef2d8bfc4ead48c807a86f4078d8eb4dcdd919b02d85",
+     "observed_at": "2026-12-25T08:41:22+0000"
     }
    ],
    "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz": [
     {
-     "index_sha256": "cf39f5491f369b85c7af75d99e805b1556c2f558bbdff58e6a48dc7c2a2c4e50",
-     "observed_at": "2026-12-21T08:11:07+0000"
+     "index_sha256": "9a608d6247762635824c2dce7f577f6a524395128b9b817ebd6d4b5bd673e3db",
+     "observed_at": "2026-12-25T08:41:22+0000"
     }
    ],
    "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz": [
     {
-     "index_sha256": "a0ac7e41599706520111a79b2838adabbc02c08dbdcc1bbff8a6bea3836f5e89",
-     "observed_at": "2026-12-21T08:11:07+0000"
+     "index_sha256": "ec1b94bfafc2c65e5a7f71c6e8f2c8efffec8ae0d86fe5aee60ea618f08c2bdc",
+     "observed_at": "2026-12-25T08:41:22+0000"
     }
    ]
   },
   "source": {
    "path": "index-observations.ndjson",
    "rows": 482,
-   "sha256": "7b59667a9951de22a2a7cd203ad8a6c4153a239e2cf05de33be23c168eddcb7b"
+   "sha256": "88a49f9173c40abb80c173f25bed0339b60e0df238867e5c69c08fdd21a53fd0"
   }
  },
  "instrument": {
