@@ -2,8 +2,8 @@
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/biswajitde/advisories/blob/main/vex/current/ct2-s2-rebuild-dev-arm64.openvex.json",
  "author": "CleanStart ADVISORY emulation pipeline",
- "timestamp": "2026-12-26T10:50:40Z",
- "version": 23,
+ "timestamp": "2026-12-26T16:31:51Z",
+ "version": 24,
  "customer_context": "Internet reachability, likely exploitability and the PAIN N-rating are customer context, not asserted.",
  "exploitation_source": {
   "epss": {
@@ -18,10 +18,7 @@
  "statements": [
   {
    "vulnerability": {
-    "name": "CVE-2026-5450",
-    "aliases": [
-     "CLEANSTART-2026-GA21340"
-    ]
+    "name": "CVE-2026-5450"
    },
    "products": [
     {
@@ -36,26 +33,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GA21340",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -66,8 +62,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
@@ -124,10 +120,7 @@
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-4046",
-    "aliases": [
-     "CLEANSTART-2026-SG57018"
-    ]
+    "name": "CVE-2026-4046"
    },
    "products": [
     {
@@ -142,26 +135,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SG57018",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -172,15 +164,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-5928",
-    "aliases": [
-     "CLEANSTART-2026-RR24891"
-    ]
+    "name": "CVE-2026-5928"
    },
    "products": [
     {
@@ -195,26 +184,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RR24891",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -225,15 +213,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-4437",
-    "aliases": [
-     "CLEANSTART-2026-PB65072"
-    ]
+    "name": "CVE-2026-4437"
    },
    "products": [
     {
@@ -248,26 +233,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-PB65072",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -278,15 +262,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-146837",
-    "aliases": [
-     "CLEANSTART-2026-YG17501"
-    ]
+    "name": "CVE-2026-146837"
    },
    "products": [
     {
@@ -301,41 +282,37 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YG17501",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-124024",
-    "aliases": [
-     "CLEANSTART-2026-IJ81067"
-    ]
+    "name": "CVE-2026-124024"
    },
    "products": [
     {
@@ -350,41 +327,37 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-IJ81067",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-121758",
-    "aliases": [
-     "CLEANSTART-2026-UX73211"
-    ]
+    "name": "CVE-2026-121758"
    },
    "products": [
     {
@@ -399,41 +372,37 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UX73211",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-6238",
-    "aliases": [
-     "CLEANSTART-2026-QQ48436"
-    ]
+    "name": "CVE-2026-19499"
    },
    "products": [
     {
@@ -448,79 +417,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
-   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QQ48436",
-   "first_detected": "2026-12-25T11:11:28Z",
-   "detection_source": {
-    "scanner": "grype",
-    "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
-    "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
-    "via": "scan"
-   },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
-   "disposition": {
-    "status": "affected"
-   },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
-   "exploitation": {
-    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
-    "epss": {
-     "score": 0.00358,
-     "percentile": 0.30031,
-     "score_date": "2026-11-16"
-    },
-    "as_of": "2026-11-14T01:47:12Z",
-    "note": "point in time; re-issued when it changes"
-   },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
-  },
-  {
-   "vulnerability": {
-    "name": "CVE-2026-19499",
-    "aliases": [
-     "CLEANSTART-2026-TS06586"
-    ]
-   },
-   "products": [
-    {
-     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5",
-     "subcomponents": [
-      {
-       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6",
-       "identifiers": {
-        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6"
-       }
-      }
-     ]
-    }
-   ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-TS06586",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -531,15 +446,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-84243",
-    "aliases": [
-     "CLEANSTART-2026-DQ98526"
-    ]
+    "name": "CVE-2026-6238"
    },
    "products": [
     {
@@ -554,26 +466,74 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
-   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QQ48436",
+   "first_detected": "2026-12-25T11:11:28Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-33db5d8bc2d3",
+    "db_built": "2026-12-26T15:14:47Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-26T16:31:21Z",
+    "via": "scan"
+   },
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
+   "disposition": {
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
+   },
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00358,
+     "percentile": 0.30031,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   },
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-84243"
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-DQ98526",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
-   "triage_code": "TRIAGE-0004",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -584,15 +544,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-5435",
-    "aliases": [
-     "CLEANSTART-2026-RY65656"
-    ]
+    "name": "CVE-2026-5435"
    },
    "products": [
     {
@@ -607,26 +564,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RY65656",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -637,15 +593,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-77117",
-    "aliases": [
-     "CLEANSTART-2026-PK57587"
-    ]
+    "name": "CVE-2026-77117"
    },
    "products": [
     {
@@ -660,26 +613,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-PK57587",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -690,15 +642,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-80489",
-    "aliases": [
-     "CLEANSTART-2026-JX96764"
-    ]
+    "name": "CVE-2026-80489"
    },
    "products": [
     {
@@ -713,26 +662,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JX96764",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -743,15 +691,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-136270",
-    "aliases": [
-     "CLEANSTART-2026-FW58112"
-    ]
+    "name": "CVE-2026-136270"
    },
    "products": [
     {
@@ -766,41 +711,37 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-FW58112",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-8674",
-    "aliases": [
-     "CLEANSTART-2026-QD31381"
-    ]
+    "name": "CVE-2026-8674"
    },
    "products": [
     {
@@ -815,26 +756,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QD31381",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -845,15 +785,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-146838",
-    "aliases": [
-     "CLEANSTART-2026-UI56190"
-    ]
+    "name": "CVE-2026-146838"
    },
    "products": [
     {
@@ -868,41 +805,37 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UI56190",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-126765",
-    "aliases": [
-     "CLEANSTART-2026-BR96791"
-    ]
+    "name": "CVE-2026-126765"
    },
    "products": [
     {
@@ -917,41 +850,37 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-BR96791",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-115819",
-    "aliases": [
-     "CLEANSTART-2026-WU42973"
-    ]
+    "name": "CVE-2026-115819"
    },
    "products": [
     {
@@ -966,26 +895,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-WU42973",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -996,15 +924,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-145112",
-    "aliases": [
-     "CLEANSTART-2026-OD67067"
-    ]
+    "name": "CVE-2026-145112"
    },
    "products": [
     {
@@ -1019,41 +944,37 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-OD67067",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-100290",
-    "aliases": [
-     "CLEANSTART-2026-XI25681"
-    ]
+    "name": "CVE-2026-100290"
    },
    "products": [
     {
@@ -1068,26 +989,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-XI25681",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1098,15 +1018,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-6791",
-    "aliases": [
-     "CLEANSTART-2026-SD33674"
-    ]
+    "name": "CVE-2026-6791"
    },
    "products": [
     {
@@ -1121,26 +1038,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
-   "action_statement": "rebuild glibc-cleanstart at 2.44 or later",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SD33674",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
-   "triage_code": "TRIAGE-0004",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1151,15 +1067,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-19542",
-    "aliases": [
-     "CLEANSTART-2026-AB36718"
-    ]
+    "name": "CVE-2026-19542"
    },
    "products": [
     {
@@ -1174,26 +1087,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AB36718",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1204,15 +1116,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-89092",
-    "aliases": [
-     "CLEANSTART-2026-HY63053"
-    ]
+    "name": "CVE-2026-89092"
    },
    "products": [
     {
@@ -1227,26 +1136,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
-   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HY63053",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
-   "triage_code": "TRIAGE-0004",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1257,15 +1165,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-4438",
-    "aliases": [
-     "CLEANSTART-2026-VW95551"
-    ]
+    "name": "CVE-2026-4438"
    },
    "products": [
     {
@@ -1280,26 +1185,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VW95551",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_NO_FIX",
-   "triage_code": "TRIAGE-0003",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1310,15 +1214,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-97399",
-    "aliases": [
-     "CLEANSTART-2026-XB05745"
-    ]
+    "name": "CVE-2026-97399"
    },
    "products": [
     {
@@ -1333,26 +1234,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
-   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-XB05745",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
-   "triage_code": "TRIAGE-0004",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1363,15 +1263,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-18374",
-    "aliases": [
-     "CLEANSTART-2026-SC80240"
-    ]
+    "name": "CVE-2026-18374"
    },
    "products": [
     {
@@ -1386,26 +1283,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
-   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SC80240",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
-   "triage_code": "TRIAGE-0004",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1416,15 +1312,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-86805",
-    "aliases": [
-     "CLEANSTART-2026-JG12021"
-    ]
+    "name": "CVE-2026-86805"
    },
    "products": [
     {
@@ -1439,26 +1332,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
-   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JG12021",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
-   "triage_code": "TRIAGE-0004",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1469,15 +1361,12 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
-    "name": "CVE-2026-95818",
-    "aliases": [
-     "CLEANSTART-2026-VZ69239"
-    ]
+    "name": "CVE-2026-95818"
    },
    "products": [
     {
@@ -1492,26 +1381,25 @@
      ]
     }
    ],
-   "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
-   "action_statement": "rebuild glibc-cleanstart at 2.45 or later",
+   "status": "fixed",
+   "status_notes": "upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VZ69239",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-26T09:32:43Z",
+    "db_built": "2026-12-26T15:14:47Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-26T10:50:01Z",
+    "scan_time": "2026-12-26T16:31:21Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-25T11:11:28Z",
-   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
-   "triage_code": "TRIAGE-0004",
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "affected"
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
    },
-   "action_statement_timestamp": "2026-12-25T11:11:28Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1522,8 +1410,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-26T10:50:40Z",
-   "last_updated": "2026-12-26T10:50:40Z"
+   "timestamp": "2026-12-26T16:31:51Z",
+   "last_updated": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {
@@ -1582,6 +1470,151 @@
    },
    "timestamp": "2026-12-26T10:50:40Z",
    "last_updated": "2026-12-26T10:50:40Z"
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-121757",
+    "aliases": [
+     "CLEANSTART-2026-VK12890"
+    ]
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "fixed",
+   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VK12890",
+   "first_detected": "2026-12-26T15:05:30Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-33db5d8bc2d3",
+    "db_built": "2026-12-26T15:14:47Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-26T16:31:21Z",
+    "via": "secfixes-carry"
+   },
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
+   "disposition": {
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
+   },
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   },
+   "timestamp": "2026-12-26T16:31:51Z"
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-148716",
+    "aliases": [
+     "CLEANSTART-2026-VR50487"
+    ]
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "fixed",
+   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VR50487",
+   "first_detected": "2026-12-26T15:05:30Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-33db5d8bc2d3",
+    "db_built": "2026-12-26T15:14:47Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-26T16:31:21Z",
+    "via": "secfixes-carry"
+   },
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
+   "disposition": {
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
+   },
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   },
+   "timestamp": "2026-12-26T16:31:51Z"
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-6368",
+    "aliases": [
+     "CLEANSTART-2026-YO35651"
+    ]
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "fixed",
+   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YO35651",
+   "first_detected": "2026-12-26T15:05:30Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-33db5d8bc2d3",
+    "db_built": "2026-12-26T15:14:47Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2026-12-26T16:31:21Z",
+    "via": "secfixes-carry"
+   },
+   "evaluated_at": "2026-12-26T15:05:30Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
+   "disposition": {
+    "status": "fixed",
+    "fixed_version": "2.43-r6"
+   },
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00107,
+     "percentile": 0.01171,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   },
+   "timestamp": "2026-12-26T16:31:51Z"
   },
   {
    "vulnerability": {

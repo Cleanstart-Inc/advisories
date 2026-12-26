@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-95818 in CleanStart images (CLEANSTART-2026-VZ69239)",
     "tracking": {
-      "current_release_date": "2026-12-26T15:06:07Z",
+      "current_release_date": "2026-12-26T16:36:02Z",
       "id": "CLEANSTART-2026-VZ69239",
       "initial_release_date": "2026-12-25T11:09:43Z",
       "revision_history": [
@@ -64,10 +64,25 @@
           "date": "2026-12-26T15:06:07Z",
           "number": "9",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T16:31:51Z",
+          "number": "10",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T16:35:35Z",
+          "number": "11",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T16:36:02Z",
+          "number": "12",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "12"
     }
   },
   "product_tree": {
@@ -159,16 +174,14 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-95818: upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+          "text": "CVE-2026-95818: upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
           "title": "CleanStart position"
         }
       ],
       "product_status": {
         "fixed": [
-          "CSAFPID-REL-74ba3d14c8f6"
-        ],
-        "known_affected": [
           "CSAFPID-REL-46c9f56ba889",
+          "CSAFPID-REL-74ba3d14c8f6",
           "CSAFPID-REL-9434df76a1db",
           "CSAFPID-REL-aca7b9c9bb93"
         ]
@@ -178,14 +191,8 @@
           "category": "vendor_fix",
           "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
           "product_ids": [
-            "CSAFPID-REL-74ba3d14c8f6"
-          ]
-        },
-        {
-          "category": "vendor_fix",
-          "details": "rebuild glibc-cleanstart at 2.45 or later",
-          "product_ids": [
             "CSAFPID-REL-46c9f56ba889",
+            "CSAFPID-REL-74ba3d14c8f6",
             "CSAFPID-REL-9434df76a1db",
             "CSAFPID-REL-aca7b9c9bb93"
           ]

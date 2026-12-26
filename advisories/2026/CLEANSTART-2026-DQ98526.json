@@ -103,9 +103,6 @@
   "cleanstart_status": "fixed",
   "generated_by": "advisory-gen.py",
   "generated_via": "scan",
-  "aliased_from": [
-   "CLEANSTART-2026-DQ98526"
-  ],
   "triage": "FIXED_BY_OUR_PATCH",
   "triage_code": "TRIAGE-0002",
   "evaluated_at": "2026-12-26T15:05:30Z",
@@ -118,17 +115,10 @@
     "timestamp": "2026-12-26T15:05:30Z",
     "type": "fixed"
    }
-  ],
-  "severity_scorers": [
-   {
-    "type": "CVSS_V3",
-    "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "scorer": "3ff69d7a-14f2-4f67-a097-88dee7810d18"
-   }
   ]
  },
  "published": "2026-12-25T11:11:28Z",
- "modified": "2026-12-26T15:05:30Z",
+ "modified": "2026-12-26T16:31:21Z",
  "references": [
   {
    "type": "ADVISORY",
