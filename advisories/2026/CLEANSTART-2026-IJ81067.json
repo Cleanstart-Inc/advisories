@@ -4,8 +4,8 @@
  "upstream": [
   "CVE-2026-124024"
  ],
- "summary": "CVE-2026-124024 in glibc-cleanstart \u2014 CleanStart position: affected",
- "details": "shipped 2.43-r6 falls inside NVD [>= 2.3.3, <= 2.44 || = 2.44.0] (NVD status: analyzing); neither upstream nor our recipe names a fix",
+ "summary": "Security fix for CVE-2026-124024 applied in: glibc-cleanstart 2.43-r6",
+ "details": "shipped 2.43-r6 >= fixed 2.43-r6 (our recipe)",
  "affected": [
   {
    "package": {
@@ -14,11 +14,11 @@
     "purl": "pkg:apk/cleanstart/glibc-cleanstart?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
    },
    "database_specific": {
-    "status": "affected",
-    "derivation": "shipped 2.43-r6 falls inside NVD [>= 2.3.3, <= 2.44 || = 2.44.0] (NVD status: analyzing); neither upstream nor our recipe names a fix",
+    "status": "fixed",
+    "derivation": "shipped 2.43-r6 >= fixed 2.43-r6 (our recipe)",
     "shipped_version": "2.43-r6",
     "severity": "MEDIUM",
-    "source": "upstream-range",
+    "source": "recipe",
     "component_location": {
      "paths": [
       "/lib/apk/db/installed"
@@ -76,6 +76,9 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "2.43-r6"
       }
      ]
     }
@@ -83,8 +86,8 @@
    "ecosystem_specific": {
     "components": [
      {
-      "latest_event_status": "true_positive_determination",
-      "latest_event_timestamp": "2026-12-25T11:11:28Z",
+      "latest_event_status": "fixed",
+      "latest_event_timestamp": "2026-12-26T15:05:30Z",
       "component_name": "glibc-cleanstart",
       "component_version": "2.43-r6",
       "component_type": "apk",
@@ -97,19 +100,23 @@
   }
  ],
  "database_specific": {
-  "cleanstart_status": "affected",
+  "cleanstart_status": "fixed",
   "generated_by": "advisory-gen.py",
   "generated_via": "scan",
   "aliased_from": [
    "CLEANSTART-2026-IJ81067"
   ],
-  "triage": "STILL_AFFECTED_NO_FIX",
-  "triage_code": "TRIAGE-0003",
-  "evaluated_at": "2026-12-25T11:11:28Z",
+  "triage": "FIXED_BY_OUR_PATCH",
+  "triage_code": "TRIAGE-0002",
+  "evaluated_at": "2026-12-26T15:05:30Z",
   "events": [
    {
     "timestamp": "2026-12-25T11:11:28Z",
     "type": "true-positive-determination"
+   },
+   {
+    "timestamp": "2026-12-26T15:05:30Z",
+    "type": "fixed"
    }
   ],
   "severity_scorers": [
@@ -121,7 +128,7 @@
   ]
  },
  "published": "2026-12-25T11:11:28Z",
- "modified": "2026-12-26T10:50:01Z",
+ "modified": "2026-12-26T15:05:30Z",
  "references": [
   {
    "type": "ADVISORY",

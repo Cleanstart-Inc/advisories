@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-126765 in CleanStart images (CLEANSTART-2026-BR96791)",
     "tracking": {
-      "current_release_date": "2026-12-26T10:51:33Z",
+      "current_release_date": "2026-12-26T15:06:07Z",
       "id": "CLEANSTART-2026-BR96791",
       "initial_release_date": "2026-12-25T11:09:43Z",
       "revision_history": [
@@ -59,10 +59,15 @@
           "date": "2026-12-26T10:51:33Z",
           "number": "8",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T15:06:07Z",
+          "number": "9",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -154,14 +159,16 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-126765: upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+          "text": "CVE-2026-126765: upstream_fix=2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
           "title": "CleanStart position"
         }
       ],
       "product_status": {
+        "fixed": [
+          "CSAFPID-REL-74ba3d14c8f6"
+        ],
         "known_affected": [
           "CSAFPID-REL-46c9f56ba889",
-          "CSAFPID-REL-74ba3d14c8f6",
           "CSAFPID-REL-9434df76a1db",
           "CSAFPID-REL-aca7b9c9bb93"
         ]
@@ -172,9 +179,15 @@
           "details": "No fixed build yet; upgrade to the first glibc-cleanstart -rN that carries the fix.",
           "product_ids": [
             "CSAFPID-REL-46c9f56ba889",
-            "CSAFPID-REL-74ba3d14c8f6",
             "CSAFPID-REL-9434df76a1db",
             "CSAFPID-REL-aca7b9c9bb93"
+          ]
+        },
+        {
+          "category": "vendor_fix",
+          "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
+          "product_ids": [
+            "CSAFPID-REL-74ba3d14c8f6"
           ]
         }
       ],

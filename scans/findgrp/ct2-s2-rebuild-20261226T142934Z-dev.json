@@ -1,0 +1,396 @@
+{
+ "code": "FINDGRP-0005",
+ "decision": "FINDGRP-0005\tGROUPED: rows=29 problems=29 codes={'FINDGRP-0001': 29}.\tnum:rows=29\tnum:problems=29\tnum:dispositioned=29\tnum:refused=0",
+ "detail": "rows=29 problems=29 codes={'FINDGRP-0001': 29}",
+ "dispositions": [
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-GA21340::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 0
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-LM00136::zlib",
+   "reason": "APKINDEX origin zlib",
+   "row": 1
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-SG57018::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 2
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-RR24891::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 3
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-PB65072::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 4
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-YG17501::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 5
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-IJ81067::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 6
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-UX73211::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 7
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-QQ48436::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 8
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-TS06586::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 9
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-DQ98526::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 10
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-RY65656::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 11
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-PK57587::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 12
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-JX96764::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 13
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-FW58112::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 14
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-QD31381::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 15
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-UI56190::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 16
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-BR96791::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 17
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-WU42973::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 18
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-OD67067::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 19
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-XI25681::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 20
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-SD33674::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 21
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-AB36718::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 22
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-HY63053::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 23
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-VW95551::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 24
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-XB05745::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 25
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-SC80240::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 26
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-JG12021::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 27
+  },
+  {
+   "code": "FINDGRP-0001",
+   "problem_id": "CLEANSTART-2026-VZ69239::glibc-cleanstart",
+   "reason": "APKINDEX origin glibc-cleanstart",
+   "row": 28
+  }
+ ],
+ "name": "GROUPED",
+ "summary": {
+  "codes": {
+   "FINDGRP-0001": 29
+  },
+  "dispositioned": 29,
+  "fan_out": [
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-AB36718::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-BR96791::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-DQ98526::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-FW58112::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-GA21340::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-HY63053::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-IJ81067::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-JG12021::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-JX96764::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-LM00136::zlib",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-OD67067::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-PB65072::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-PK57587::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-QD31381::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-QQ48436::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-RR24891::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-RY65656::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-SC80240::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-SD33674::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-SG57018::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-TS06586::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-UI56190::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-UX73211::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-VW95551::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-VZ69239::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-WU42973::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-XB05745::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-XI25681::glibc-cleanstart",
+    "rows": 1
+   },
+   {
+    "codes": [
+     "FINDGRP-0001"
+    ],
+    "problem_id": "CLEANSTART-2026-YG17501::glibc-cleanstart",
+    "rows": 1
+   }
+  ],
+  "problems": 29,
+  "refused": 0,
+  "rows": 29
+ }
+}
