@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-6791 in CleanStart images (CLEANSTART-2026-SD33674)",
     "tracking": {
-      "current_release_date": "2026-12-25T11:12:58Z",
+      "current_release_date": "2026-12-26T10:51:33Z",
       "id": "CLEANSTART-2026-SD33674",
       "initial_release_date": "2026-12-25T11:09:43Z",
       "revision_history": [
@@ -39,47 +39,67 @@
           "date": "2026-12-25T11:12:58Z",
           "number": "4",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T10:50:40Z",
+          "number": "5",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T10:50:54Z",
+          "number": "6",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T10:50:57Z",
+          "number": "7",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T10:51:33Z",
+          "number": "8",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "8"
     }
   },
   "product_tree": {
     "full_product_names": [
       {
-        "name": "pkg:oci/ct2-s2-rebuild@sha256%3Aadc660273bf20883f375481854c3255e4e5f158243a9fec1e31f623930319492",
-        "product_id": "CSAFPID-IMG-0bc897f1ffb1",
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3Aa1e826758192601a77fc3e63d49a80e8291efff0e1daa6abd931be0d02b5bd3e",
+        "product_id": "CSAFPID-IMG-31753379f32b",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3Aadc660273bf20883f375481854c3255e4e5f158243a9fec1e31f623930319492"
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3Aa1e826758192601a77fc3e63d49a80e8291efff0e1daa6abd931be0d02b5bd3e"
         }
       },
       {
-        "name": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
-        "product_id": "CSAFPID-IMG-1bb0c5dd6488",
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5",
+        "product_id": "CSAFPID-IMG-366c336d4655",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8"
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5"
         }
       },
       {
-        "name": "pkg:oci/ct2-s2-rebuild@sha256%3A9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30",
-        "product_id": "CSAFPID-IMG-affd5f6ef9ed",
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3A855b7b411a19864555cae65a004371366028b6d063dcc6dba4d065289b8b7a2d",
+        "product_id": "CSAFPID-IMG-493ada8a03b3",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3A9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30"
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3A855b7b411a19864555cae65a004371366028b6d063dcc6dba4d065289b8b7a2d"
         }
       },
       {
-        "name": "pkg:oci/ct2-s2-rebuild@sha256%3A6b1a55f975a077f07dd586619775cde9f0476fba89bbd071224605557973b2ed",
-        "product_id": "CSAFPID-IMG-edc2bb0b5d0d",
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3A324811fd5ca1112ad80fb9040d1bcdd3f79d524d1e2c2664ed2ea7e815701e8a",
+        "product_id": "CSAFPID-IMG-eae33eb423ff",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3A6b1a55f975a077f07dd586619775cde9f0476fba89bbd071224605557973b2ed"
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3A324811fd5ca1112ad80fb9040d1bcdd3f79d524d1e2c2664ed2ea7e815701e8a"
         }
       },
       {
-        "name": "glibc-cleanstart 2.43-r5",
-        "product_id": "CSAFPID-PKG-93618b2c205c",
+        "name": "glibc-cleanstart 2.43-r6",
+        "product_id": "CSAFPID-PKG-51d7ab9f29fa",
         "product_identification_helper": {
-          "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r5"
+          "purl": "pkg:apk/cleanstart/glibc-cleanstart@2.43-r6"
         }
       }
     ],
@@ -87,38 +107,38 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "glibc-cleanstart 2.43-r5 in pkg:oci/ct2-s2-rebuild@sha256%3Aadc660273bf20883f375481854c3255e4e5f158243a9fec1e31f623930319492",
-          "product_id": "CSAFPID-REL-5664fbee40e9"
+          "name": "glibc-cleanstart 2.43-r6 in pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5",
+          "product_id": "CSAFPID-REL-46c9f56ba889"
         },
-        "product_reference": "CSAFPID-PKG-93618b2c205c",
-        "relates_to_product_reference": "CSAFPID-IMG-0bc897f1ffb1"
+        "product_reference": "CSAFPID-PKG-51d7ab9f29fa",
+        "relates_to_product_reference": "CSAFPID-IMG-366c336d4655"
       },
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "glibc-cleanstart 2.43-r5 in pkg:oci/ct2-s2-rebuild@sha256%3A9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30",
-          "product_id": "CSAFPID-REL-7fc4e91f00b4"
+          "name": "glibc-cleanstart 2.43-r6 in pkg:oci/ct2-s2-rebuild@sha256%3A324811fd5ca1112ad80fb9040d1bcdd3f79d524d1e2c2664ed2ea7e815701e8a",
+          "product_id": "CSAFPID-REL-74ba3d14c8f6"
         },
-        "product_reference": "CSAFPID-PKG-93618b2c205c",
-        "relates_to_product_reference": "CSAFPID-IMG-affd5f6ef9ed"
+        "product_reference": "CSAFPID-PKG-51d7ab9f29fa",
+        "relates_to_product_reference": "CSAFPID-IMG-eae33eb423ff"
       },
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "glibc-cleanstart 2.43-r5 in pkg:oci/ct2-s2-rebuild@sha256%3A6b1a55f975a077f07dd586619775cde9f0476fba89bbd071224605557973b2ed",
-          "product_id": "CSAFPID-REL-87d8b4cd2abf"
+          "name": "glibc-cleanstart 2.43-r6 in pkg:oci/ct2-s2-rebuild@sha256%3Aa1e826758192601a77fc3e63d49a80e8291efff0e1daa6abd931be0d02b5bd3e",
+          "product_id": "CSAFPID-REL-9434df76a1db"
         },
-        "product_reference": "CSAFPID-PKG-93618b2c205c",
-        "relates_to_product_reference": "CSAFPID-IMG-edc2bb0b5d0d"
+        "product_reference": "CSAFPID-PKG-51d7ab9f29fa",
+        "relates_to_product_reference": "CSAFPID-IMG-31753379f32b"
       },
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "glibc-cleanstart 2.43-r5 in pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
-          "product_id": "CSAFPID-REL-ca59ab51e78d"
+          "name": "glibc-cleanstart 2.43-r6 in pkg:oci/ct2-s2-rebuild@sha256%3A855b7b411a19864555cae65a004371366028b6d063dcc6dba4d065289b8b7a2d",
+          "product_id": "CSAFPID-REL-aca7b9c9bb93"
         },
-        "product_reference": "CSAFPID-PKG-93618b2c205c",
-        "relates_to_product_reference": "CSAFPID-IMG-1bb0c5dd6488"
+        "product_reference": "CSAFPID-PKG-51d7ab9f29fa",
+        "relates_to_product_reference": "CSAFPID-IMG-493ada8a03b3"
       }
     ]
   },
@@ -140,10 +160,10 @@
       ],
       "product_status": {
         "known_affected": [
-          "CSAFPID-REL-5664fbee40e9",
-          "CSAFPID-REL-7fc4e91f00b4",
-          "CSAFPID-REL-87d8b4cd2abf",
-          "CSAFPID-REL-ca59ab51e78d"
+          "CSAFPID-REL-46c9f56ba889",
+          "CSAFPID-REL-74ba3d14c8f6",
+          "CSAFPID-REL-9434df76a1db",
+          "CSAFPID-REL-aca7b9c9bb93"
         ]
       },
       "remediations": [
@@ -151,10 +171,10 @@
           "category": "vendor_fix",
           "details": "rebuild glibc-cleanstart at 2.44 or later",
           "product_ids": [
-            "CSAFPID-REL-5664fbee40e9",
-            "CSAFPID-REL-7fc4e91f00b4",
-            "CSAFPID-REL-87d8b4cd2abf",
-            "CSAFPID-REL-ca59ab51e78d"
+            "CSAFPID-REL-46c9f56ba889",
+            "CSAFPID-REL-74ba3d14c8f6",
+            "CSAFPID-REL-9434df76a1db",
+            "CSAFPID-REL-aca7b9c9bb93"
           ]
         }
       ],
@@ -164,10 +184,10 @@
           "date": "2026-11-14T01:47:12Z",
           "details": "not in CISA KEV as of 2026-11-14T01:47:12Z; EPSS 0.0022 (percentile 0.12559) as of 2026-11-16; point in time; re-issued when it changes",
           "product_ids": [
-            "CSAFPID-REL-5664fbee40e9",
-            "CSAFPID-REL-7fc4e91f00b4",
-            "CSAFPID-REL-87d8b4cd2abf",
-            "CSAFPID-REL-ca59ab51e78d"
+            "CSAFPID-REL-46c9f56ba889",
+            "CSAFPID-REL-74ba3d14c8f6",
+            "CSAFPID-REL-9434df76a1db",
+            "CSAFPID-REL-aca7b9c9bb93"
           ]
         }
       ]

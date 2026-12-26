@@ -5,7 +5,7 @@
   "CVE-2026-121758"
  ],
  "summary": "CVE-2026-121758 in glibc-cleanstart \u2014 CleanStart position: affected",
- "details": "shipped 2.43-r5 falls inside NVD [>= 2.2, <= 2.44 || = 2.44.0] (NVD status: analyzing); neither upstream nor our recipe names a fix",
+ "details": "shipped 2.43-r6 falls inside NVD [>= 2.2, <= 2.44 || = 2.44.0] (NVD status: analyzing); neither upstream nor our recipe names a fix",
  "affected": [
   {
    "package": {
@@ -15,8 +15,8 @@
    },
    "database_specific": {
     "status": "affected",
-    "derivation": "shipped 2.43-r5 falls inside NVD [>= 2.2, <= 2.44 || = 2.44.0] (NVD status: analyzing); neither upstream nor our recipe names a fix",
-    "shipped_version": "2.43-r5",
+    "derivation": "shipped 2.43-r6 falls inside NVD [>= 2.2, <= 2.44 || = 2.44.0] (NVD status: analyzing); neither upstream nor our recipe names a fix",
+    "shipped_version": "2.43-r6",
     "severity": "MEDIUM",
     "source": "upstream-range",
     "component_location": {
@@ -86,7 +86,7 @@
       "latest_event_status": "true_positive_determination",
       "latest_event_timestamp": "2026-12-25T11:11:28Z",
       "component_name": "glibc-cleanstart",
-      "component_version": "2.43-r5",
+      "component_version": "2.43-r6",
       "component_type": "apk",
       "component_location": "/lib/apk/db/installed",
       "component_purl": "pkg:apk/glibc-cleanstart"
@@ -121,7 +121,7 @@
   ]
  },
  "published": "2026-12-25T11:11:28Z",
- "modified": "2026-12-25T12:03:03Z",
+ "modified": "2026-12-26T10:50:01Z",
  "references": [
   {
    "type": "ADVISORY",

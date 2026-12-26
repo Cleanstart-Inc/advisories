@@ -16,7 +16,7 @@
     },
     "title": "CVE-2019-5021 in CleanStart images (CLEANSTART-2026-SZ80622)",
     "tracking": {
-      "current_release_date": "2026-12-18T19:31:34Z",
+      "current_release_date": "2026-12-26T10:51:33Z",
       "id": "CLEANSTART-2026-SZ80622",
       "initial_release_date": "2026-11-10T16:11:31Z",
       "revision_history": [
@@ -194,26 +194,53 @@
           "date": "2026-12-18T19:31:34Z",
           "number": "35",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T10:50:40Z",
+          "number": "36",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T10:50:54Z",
+          "number": "37",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T10:50:57Z",
+          "number": "38",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-26T10:51:33Z",
+          "number": "39",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "35"
+      "version": "39"
     }
   },
   "product_tree": {
     "full_product_names": [
       {
-        "name": "pkg:oci/ct2-s2-rebuild@sha256%3Aadc660273bf20883f375481854c3255e4e5f158243a9fec1e31f623930319492",
-        "product_id": "CSAFPID-IMG-0bc897f1ffb1",
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3Aa1e826758192601a77fc3e63d49a80e8291efff0e1daa6abd931be0d02b5bd3e",
+        "product_id": "CSAFPID-IMG-31753379f32b",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3Aadc660273bf20883f375481854c3255e4e5f158243a9fec1e31f623930319492"
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3Aa1e826758192601a77fc3e63d49a80e8291efff0e1daa6abd931be0d02b5bd3e"
         }
       },
       {
-        "name": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
-        "product_id": "CSAFPID-IMG-1bb0c5dd6488",
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5",
+        "product_id": "CSAFPID-IMG-366c336d4655",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8"
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5"
+        }
+      },
+      {
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3A855b7b411a19864555cae65a004371366028b6d063dcc6dba4d065289b8b7a2d",
+        "product_id": "CSAFPID-IMG-493ada8a03b3",
+        "product_identification_helper": {
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3A855b7b411a19864555cae65a004371366028b6d063dcc6dba4d065289b8b7a2d"
         }
       },
       {
@@ -231,13 +258,6 @@
         }
       },
       {
-        "name": "pkg:oci/ct2-s2-rebuild@sha256%3A9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30",
-        "product_id": "CSAFPID-IMG-affd5f6ef9ed",
-        "product_identification_helper": {
-          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3A9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30"
-        }
-      },
-      {
         "name": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
         "product_id": "CSAFPID-IMG-c828f72c37e1",
         "product_identification_helper": {
@@ -245,10 +265,10 @@
         }
       },
       {
-        "name": "pkg:oci/ct2-s2-rebuild@sha256%3A6b1a55f975a077f07dd586619775cde9f0476fba89bbd071224605557973b2ed",
-        "product_id": "CSAFPID-IMG-edc2bb0b5d0d",
+        "name": "pkg:oci/ct2-s2-rebuild@sha256%3A324811fd5ca1112ad80fb9040d1bcdd3f79d524d1e2c2664ed2ea7e815701e8a",
+        "product_id": "CSAFPID-IMG-eae33eb423ff",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3A6b1a55f975a077f07dd586619775cde9f0476fba89bbd071224605557973b2ed"
+          "purl": "pkg:oci/ct2-s2-rebuild@sha256%3A324811fd5ca1112ad80fb9040d1bcdd3f79d524d1e2c2664ed2ea7e815701e8a"
         }
       },
       {
@@ -298,20 +318,20 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "cleanstart-baselayout-data 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3A6b1a55f975a077f07dd586619775cde9f0476fba89bbd071224605557973b2ed",
-          "product_id": "CSAFPID-REL-15cc8c761fbf"
+          "name": "cleanstart-baselayout 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3A855b7b411a19864555cae65a004371366028b6d063dcc6dba4d065289b8b7a2d",
+          "product_id": "CSAFPID-REL-0925fc0c16a8"
         },
-        "product_reference": "CSAFPID-PKG-d60cd4112677",
-        "relates_to_product_reference": "CSAFPID-IMG-edc2bb0b5d0d"
+        "product_reference": "CSAFPID-PKG-16ae5ebd9060",
+        "relates_to_product_reference": "CSAFPID-IMG-493ada8a03b3"
       },
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "cleanstart-baselayout-data 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
-          "product_id": "CSAFPID-REL-2bc5386fd597"
+          "name": "cleanstart-baselayout-data 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3Aa1e826758192601a77fc3e63d49a80e8291efff0e1daa6abd931be0d02b5bd3e",
+          "product_id": "CSAFPID-REL-399bdb116db1"
         },
         "product_reference": "CSAFPID-PKG-d60cd4112677",
-        "relates_to_product_reference": "CSAFPID-IMG-1bb0c5dd6488"
+        "relates_to_product_reference": "CSAFPID-IMG-31753379f32b"
       },
       {
         "category": "default_component_of",
@@ -325,20 +345,20 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "cleanstart-baselayout-data 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3Aadc660273bf20883f375481854c3255e4e5f158243a9fec1e31f623930319492",
-          "product_id": "CSAFPID-REL-58c52022ebca"
+          "name": "cleanstart-baselayout-data 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5",
+          "product_id": "CSAFPID-REL-5b0ba7ba4c1a"
         },
         "product_reference": "CSAFPID-PKG-d60cd4112677",
-        "relates_to_product_reference": "CSAFPID-IMG-0bc897f1ffb1"
+        "relates_to_product_reference": "CSAFPID-IMG-366c336d4655"
       },
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "cleanstart-baselayout 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3Aadc660273bf20883f375481854c3255e4e5f158243a9fec1e31f623930319492",
-          "product_id": "CSAFPID-REL-61749fb97307"
+          "name": "cleanstart-baselayout-data 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3A855b7b411a19864555cae65a004371366028b6d063dcc6dba4d065289b8b7a2d",
+          "product_id": "CSAFPID-REL-6a431a1bca2e"
         },
-        "product_reference": "CSAFPID-PKG-16ae5ebd9060",
-        "relates_to_product_reference": "CSAFPID-IMG-0bc897f1ffb1"
+        "product_reference": "CSAFPID-PKG-d60cd4112677",
+        "relates_to_product_reference": "CSAFPID-IMG-493ada8a03b3"
       },
       {
         "category": "default_component_of",
@@ -352,11 +372,11 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "cleanstart-baselayout-data 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3A9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30",
-          "product_id": "CSAFPID-REL-875d6807d1d6"
+          "name": "cleanstart-baselayout 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3Ab68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5",
+          "product_id": "CSAFPID-REL-7b7406488c95"
         },
-        "product_reference": "CSAFPID-PKG-d60cd4112677",
-        "relates_to_product_reference": "CSAFPID-IMG-affd5f6ef9ed"
+        "product_reference": "CSAFPID-PKG-16ae5ebd9060",
+        "relates_to_product_reference": "CSAFPID-IMG-366c336d4655"
       },
       {
         "category": "default_component_of",
@@ -370,20 +390,20 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "cleanstart-baselayout 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3A9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30",
-          "product_id": "CSAFPID-REL-9471a343d608"
+          "name": "cleanstart-baselayout 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3A324811fd5ca1112ad80fb9040d1bcdd3f79d524d1e2c2664ed2ea7e815701e8a",
+          "product_id": "CSAFPID-REL-9a87ae3a1e4b"
         },
         "product_reference": "CSAFPID-PKG-16ae5ebd9060",
-        "relates_to_product_reference": "CSAFPID-IMG-affd5f6ef9ed"
+        "relates_to_product_reference": "CSAFPID-IMG-eae33eb423ff"
       },
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "cleanstart-baselayout 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3Aacb2a527f73435714c54442849024ba5962e3d733fe2060eb440c908020e90f8",
-          "product_id": "CSAFPID-REL-b0eacac9cec6"
+          "name": "cleanstart-baselayout-data 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3A324811fd5ca1112ad80fb9040d1bcdd3f79d524d1e2c2664ed2ea7e815701e8a",
+          "product_id": "CSAFPID-REL-a9397332df21"
         },
-        "product_reference": "CSAFPID-PKG-16ae5ebd9060",
-        "relates_to_product_reference": "CSAFPID-IMG-1bb0c5dd6488"
+        "product_reference": "CSAFPID-PKG-d60cd4112677",
+        "relates_to_product_reference": "CSAFPID-IMG-eae33eb423ff"
       },
       {
         "category": "default_component_of",
@@ -406,20 +426,20 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "cleanstart-baselayout 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3Aa1e826758192601a77fc3e63d49a80e8291efff0e1daa6abd931be0d02b5bd3e",
+          "product_id": "CSAFPID-REL-f23ace4f7bcf"
+        },
+        "product_reference": "CSAFPID-PKG-16ae5ebd9060",
+        "relates_to_product_reference": "CSAFPID-IMG-31753379f32b"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "cleanstart-baselayout-data 3.6.5-r3 in us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1037-findgrp@sha256:e6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
           "product_id": "CSAFPID-REL-f53089357494"
         },
         "product_reference": "CSAFPID-PKG-18cf4326de62",
         "relates_to_product_reference": "CSAFPID-IMG-570812731bb7"
-      },
-      {
-        "category": "default_component_of",
-        "full_product_name": {
-          "name": "cleanstart-baselayout 20241216-r2 in pkg:oci/ct2-s2-rebuild@sha256%3A6b1a55f975a077f07dd586619775cde9f0476fba89bbd071224605557973b2ed",
-          "product_id": "CSAFPID-REL-f9286a8de880"
-        },
-        "product_reference": "CSAFPID-PKG-16ae5ebd9060",
-        "relates_to_product_reference": "CSAFPID-IMG-edc2bb0b5d0d"
       }
     ]
   },
@@ -441,20 +461,20 @@
       ],
       "product_status": {
         "fixed": [
-          "CSAFPID-REL-15cc8c761fbf",
-          "CSAFPID-REL-2bc5386fd597",
+          "CSAFPID-REL-0925fc0c16a8",
+          "CSAFPID-REL-399bdb116db1",
           "CSAFPID-REL-3c4f21e6ed7c",
-          "CSAFPID-REL-58c52022ebca",
-          "CSAFPID-REL-61749fb97307",
+          "CSAFPID-REL-5b0ba7ba4c1a",
+          "CSAFPID-REL-6a431a1bca2e",
           "CSAFPID-REL-6fbe3699a82f",
-          "CSAFPID-REL-875d6807d1d6",
+          "CSAFPID-REL-7b7406488c95",
           "CSAFPID-REL-8ebc2025c769",
-          "CSAFPID-REL-9471a343d608",
-          "CSAFPID-REL-b0eacac9cec6",
+          "CSAFPID-REL-9a87ae3a1e4b",
+          "CSAFPID-REL-a9397332df21",
           "CSAFPID-REL-c4dfa7db979a",
           "CSAFPID-REL-d9806719f6ce",
-          "CSAFPID-REL-f53089357494",
-          "CSAFPID-REL-f9286a8de880"
+          "CSAFPID-REL-f23ace4f7bcf",
+          "CSAFPID-REL-f53089357494"
         ]
       },
       "remediations": [
@@ -462,20 +482,20 @@
           "category": "vendor_fix",
           "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
           "product_ids": [
-            "CSAFPID-REL-15cc8c761fbf",
-            "CSAFPID-REL-2bc5386fd597",
+            "CSAFPID-REL-0925fc0c16a8",
+            "CSAFPID-REL-399bdb116db1",
             "CSAFPID-REL-3c4f21e6ed7c",
-            "CSAFPID-REL-58c52022ebca",
-            "CSAFPID-REL-61749fb97307",
+            "CSAFPID-REL-5b0ba7ba4c1a",
+            "CSAFPID-REL-6a431a1bca2e",
             "CSAFPID-REL-6fbe3699a82f",
-            "CSAFPID-REL-875d6807d1d6",
+            "CSAFPID-REL-7b7406488c95",
             "CSAFPID-REL-8ebc2025c769",
-            "CSAFPID-REL-9471a343d608",
-            "CSAFPID-REL-b0eacac9cec6",
+            "CSAFPID-REL-9a87ae3a1e4b",
+            "CSAFPID-REL-a9397332df21",
             "CSAFPID-REL-c4dfa7db979a",
             "CSAFPID-REL-d9806719f6ce",
-            "CSAFPID-REL-f53089357494",
-            "CSAFPID-REL-f9286a8de880"
+            "CSAFPID-REL-f23ace4f7bcf",
+            "CSAFPID-REL-f53089357494"
           ]
         }
       ],
@@ -485,14 +505,14 @@
           "date": "2026-11-09T19:04:17Z",
           "details": "not in CISA KEV as of 2026-11-10T01:47:11Z; EPSS 0.06263 (percentile 0.93615) as of 2026-11-09; point in time; re-issued when it changes",
           "product_ids": [
-            "CSAFPID-REL-15cc8c761fbf",
-            "CSAFPID-REL-2bc5386fd597",
-            "CSAFPID-REL-58c52022ebca",
-            "CSAFPID-REL-61749fb97307",
-            "CSAFPID-REL-875d6807d1d6",
-            "CSAFPID-REL-9471a343d608",
-            "CSAFPID-REL-b0eacac9cec6",
-            "CSAFPID-REL-f9286a8de880"
+            "CSAFPID-REL-0925fc0c16a8",
+            "CSAFPID-REL-399bdb116db1",
+            "CSAFPID-REL-5b0ba7ba4c1a",
+            "CSAFPID-REL-6a431a1bca2e",
+            "CSAFPID-REL-7b7406488c95",
+            "CSAFPID-REL-9a87ae3a1e4b",
+            "CSAFPID-REL-a9397332df21",
+            "CSAFPID-REL-f23ace4f7bcf"
           ]
         },
         {
