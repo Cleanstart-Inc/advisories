@@ -1,0 +1,207 @@
+{
+ "built_from": {
+  "image-ref.txt": "462377d194d013be8aa0baabd0ac5abe20c5e837d354713d630b3c6f6d195007",
+  "run-metadata.json": "f67297e1b8c38ebfd3f6c3d0101a09ce402ffa411d10bf87e665d3a57f36dc85",
+  "sbom.syft.json": "245386dd1383c4612fde2937a0a8ef7d21850a1230cfe0cd512d143933c0914f",
+  "scanner_outputs/grype.json": "0487b39369464ce5665fc3d41b13dce462477fa3efe22959d0ccf148ed29b7bc"
+ },
+ "db": {
+  "built": "2026-12-26T16:40:54Z",
+  "location": "gs://clnstrt-emulation-materials/grype-db/vulnerability-db_v6.1.9_2026-12-23T19:47:24Z_1798303254.tar.zst",
+  "schema": "v6.1.9",
+  "sha256": "sha256:15f4bf0cd6ba6ac972bc10aa4e90db3fd155020f8bcf5cba3fb502952106e920"
+ },
+ "findings": [
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-LM00136",
+   "installed_version": "1.3.2-r4",
+   "package": "zlib"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-100290",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-115819",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-121758",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-124024",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-126765",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-136270",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-145112",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-146837",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-146838",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-18374",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-19499",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-19542",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-4046",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-4437",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-4438",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-5435",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-5450",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-5928",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-6238",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-6791",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-77117",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-80489",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-84243",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-8674",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-86805",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-89092",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-95818",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CVE-2026-97399",
+   "installed_version": "2.43-r6",
+   "package": "glibc-cleanstart"
+  }
+ ],
+ "record": "scan-record/v1",
+ "release": "r20261226071741-e906d262",
+ "run_id": "ct2-s2-rebuild-20261226T180946Z-dev-arm64",
+ "sbom_sha256": "sha256:076808abf2fc676ec03c497482b6dd6f3866582734da34eea166ed6757926f89",
+ "scan_status": "ok",
+ "scan_status_detail": "grype.json status='ok'",
+ "scanner": {
+  "binary_sha256": "sha256:1fc5d92742a0b719ffae1c8fe98c5aa40c2beed2f78fc7f5f68314c0ff8c8c32",
+  "name": "grype",
+  "version": "cleanstart-33db5d8bc2d3"
+ },
+ "stream": {
+  "platform": "linux/arm64",
+  "repo": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild",
+  "variant": "dev-arm64"
+ },
+ "subject_digest": "sha256:b68a6db599a86cc85aebf0ccdce1d1ab044b348aed31d2186a41fab5a3ca6ca5"
+}
