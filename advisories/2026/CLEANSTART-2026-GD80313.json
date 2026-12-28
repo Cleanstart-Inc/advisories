@@ -5,8 +5,8 @@
   "GHSA-rx4g-qxm6-238r",
   "CVE-2026-147416"
  ],
- "summary": "GHSA-rx4g-qxm6-238r in a dependency vendored into solr \u2014 CleanStart position: under_investigation",
- "details": "GHSA-rx4g-qxm6-238r is reported against netty-buffer 4.2.17.Final, vendored inside the solr package we ship. Keyed on solr because that is the package a consumer can act on -- netty-buffer is not a package we ship independently.",
+ "summary": "Duplicate Advisory: GHSA-rx4g-qxm6-238r in a dependency vendored into solr \u2014 CleanStart position: under_investigation",
+ "details": "GHSA-rx4g-qxm6-238r is reported against netty-buffer 4.2.17.Final, vendored inside the solr package we ship. Keyed on solr because that is the package a consumer can act on -- netty-buffer is not a package we ship independently.\n\nThis advisory is withdrawn as a duplicate of CLEANSTART-2026-UM93249.",
  "affected": [
   {
    "package": {
@@ -141,9 +141,19 @@
     "type": "detection"
    }
   ],
-  "severity_status": "not_assigned"
+  "withdrawal": {
+   "kind": "duplicate-loser",
+   "winner": "CLEANSTART-2026-UM93249",
+   "ruling": "BD 2026-12-28, recorded on ADV-1723 comment 1034474: the language-layer GHSA record duplicates the recipe-builder CVE record for the same (solr, CVE); PR 2630 stops it being minted again",
+   "keys": [
+    "CleanStart:solr:CVE-2026-147416",
+    "CleanStart:solr:GHSA-rx4g-qxm6-238r",
+    "Maven:io.netty:netty-buffer:CVE-2026-147416",
+    "Maven:io.netty:netty-buffer:GHSA-rx4g-qxm6-238r"
+   ]
+  }
  },
- "modified": "2026-12-18T19:31:03Z",
+ "modified": "2026-12-28T11:40:32Z",
  "published": "2026-12-18T19:31:03Z",
  "references": [
   {
@@ -156,5 +166,6 @@
   }
  ],
  "related": [],
- "credits": []
+ "credits": [],
+ "withdrawn": "2026-12-28T11:40:14Z"
 }

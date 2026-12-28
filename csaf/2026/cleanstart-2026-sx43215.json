@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-38753 in CleanStart images (CLEANSTART-2026-SX43215)",
     "tracking": {
-      "current_release_date": "2026-12-18T19:31:34Z",
+      "current_release_date": "2026-12-28T11:41:02Z",
       "id": "CLEANSTART-2026-SX43215",
       "initial_release_date": "2026-11-10T16:11:31Z",
       "revision_history": [
@@ -119,10 +119,15 @@
           "date": "2026-12-18T19:31:34Z",
           "number": "20",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-28T11:41:02Z",
+          "number": "21",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "20"
+      "version": "21"
     }
   },
   "product_tree": {
@@ -253,7 +258,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-38753: upstream_fix=NONE-PUBLISHED; records=CLEANSTART-2026-SX43215; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+          "text": "CVE-2026-38753: upstream_fix=1.38.0-r5; records=CLEANSTART-2026-SX43215; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; records=CLEANSTART-2026-SX43215; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
           "title": "CleanStart position"
         }
       ],

@@ -2,7 +2,7 @@
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/biswajitde/advisories/blob/main/vex/solr-20261218T192232Z.openvex.json",
  "author": "CleanStart ADVISORY emulation pipeline",
- "timestamp": "2026-12-18T19:31:34Z",
+ "timestamp": "2026-12-28T11:41:02Z",
  "version": 1,
  "customer_context": "Internet reachability, likely exploitability and the PAIN N-rating are customer context, not asserted.",
  "statements": [
@@ -26,8 +26,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=9.9.0-r1; owner=solr@10.0.0-r16; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YO24241",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -35,14 +35,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.9.0-r1"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -75,8 +76,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r16,10.1.0-r2,9.10.1-r15,9.11.0-r4; owner=solr@10.0.0-r16; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RT13280",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -84,14 +85,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r15"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -120,8 +122,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r16,9.10.1-r15,9.11.0-r4; owner=solr@10.0.0-r16; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UV90475",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -129,14 +131,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r15"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -176,7 +179,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -227,7 +230,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -278,7 +281,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -329,7 +332,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -375,7 +378,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -411,8 +414,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r17,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; record_triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UH49631",
    "first_detected": "2026-12-18T18:08:04Z",
    "detection_source": {
@@ -420,14 +423,13 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -456,23 +458,21 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
-   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-LP09978",
-   "first_detected": "2026-12-18T19:31:03Z",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r18,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; scan_completeness=COMPLETE",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AT30041",
+   "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
-    "via": "language-layer"
+    "scan_time": "2026-12-28T11:40:24Z",
+    "via": "aports-secdb"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -501,8 +501,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r17,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; record_triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-OZ32941",
    "first_detected": "2026-12-18T18:08:04Z",
    "detection_source": {
@@ -510,14 +510,13 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -546,8 +545,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r16,9.10.1-r15,9.11.0-r4; owner=solr@10.0.0-r16; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-MW15428",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -555,14 +554,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r15"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -602,7 +602,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -653,7 +653,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -693,23 +693,21 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
-   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-EY84064",
-   "first_detected": "2026-12-18T19:31:03Z",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r18,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; scan_completeness=COMPLETE",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GB67295",
+   "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
-    "via": "language-layer"
+    "scan_time": "2026-12-28T11:40:24Z",
+    "via": "aports-secdb"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -749,7 +747,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -800,7 +798,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -851,7 +849,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -902,7 +900,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -953,7 +951,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1004,7 +1002,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1041,8 +1039,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r16,10.1.0-r2,9.10.1-r15,9.11.0-r4; owner=solr@10.0.0-r16; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-LM73693",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -1050,14 +1048,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r15"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1087,8 +1086,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r16,10.1.0-r2,9.10.1-r15,9.11.0-r4; owner=solr@10.0.0-r16; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JJ31351",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -1096,14 +1095,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r15"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1136,8 +1136,9 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "affected",
+   "status_notes": "upstream_fix=10.0.0-r17,10.1.0-r2; owner=solr@10.0.0-r16; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "action_statement": "rebuild solr at 10.0.0-r17 or later",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-OB06079",
    "first_detected": "2026-12-18T18:08:04Z",
    "detection_source": {
@@ -1145,15 +1146,17 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
+   "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
+   "triage_code": "TRIAGE-0004",
    "disposition": {
-    "status": "under_investigation"
+    "status": "affected",
+    "fix_version": "10.0.0-r17"
    },
+   "action_statement_timestamp": "2026-12-28T11:40:24Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
@@ -1182,8 +1185,8 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
-   "action_statement": "rebuild zlib at 1.4 or later",
+   "status_notes": "upstream_fix=1.3.2-r5; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "action_statement": "rebuild zlib at 1.3.2-r5 or later",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-LM00136",
    "first_detected": "2026-11-05T18:23:56Z",
    "detection_source": {
@@ -1191,16 +1194,17 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-17T13:10:32Z",
+   "evaluated_at": "2026-12-28T11:40:24Z",
    "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
    "triage_code": "TRIAGE-0004",
    "disposition": {
-    "status": "affected"
+    "status": "affected",
+    "fix_version": "1.3.2-r5"
    },
-   "action_statement_timestamp": "2026-12-17T13:10:32Z",
+   "action_statement_timestamp": "2026-12-28T11:40:24Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1243,7 +1247,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1294,7 +1298,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1345,7 +1349,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1396,7 +1400,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1433,8 +1437,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r16,10.1.0-r2,9.10.1-r15,9.11.0-r4; owner=solr@10.0.0-r16; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-EG59376",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -1442,14 +1446,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r15"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1488,7 +1493,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1524,8 +1529,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r17,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; record_triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JR13640",
    "first_detected": "2026-12-18T18:08:04Z",
    "detection_source": {
@@ -1533,14 +1538,13 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1569,23 +1573,21 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
-   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-PU42173",
-   "first_detected": "2026-12-18T19:31:03Z",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r18,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; scan_completeness=COMPLETE",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QA26025",
+   "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
-    "via": "language-layer"
+    "scan_time": "2026-12-28T11:40:24Z",
+    "via": "aports-secdb"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1625,7 +1627,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1676,7 +1678,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1727,7 +1729,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1778,7 +1780,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1815,8 +1817,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r16,10.1.0-r2,9.10.1-r15,9.11.0-r4; owner=solr@10.0.0-r16; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GU59517",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -1824,14 +1826,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r15"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1864,23 +1867,21 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
-   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GD80313",
-   "first_detected": "2026-12-18T19:31:03Z",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r18,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; scan_completeness=COMPLETE",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UM93249",
+   "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
-    "via": "language-layer"
+    "scan_time": "2026-12-28T11:40:24Z",
+    "via": "aports-secdb"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1915,7 +1916,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -1962,7 +1963,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2013,7 +2014,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2064,7 +2065,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2115,7 +2116,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2166,7 +2167,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2217,7 +2218,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2257,23 +2258,21 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
-   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UN87542",
-   "first_detected": "2026-12-18T19:31:03Z",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r18,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; scan_completeness=COMPLETE",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JM66625",
+   "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
-    "via": "language-layer"
+    "scan_time": "2026-12-28T11:40:24Z",
+    "via": "aports-secdb"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -2311,7 +2310,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2358,7 +2357,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2409,7 +2408,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2460,7 +2459,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2511,7 +2510,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2562,7 +2561,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2613,7 +2612,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2664,7 +2663,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2715,7 +2714,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2766,7 +2765,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2817,7 +2816,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2868,7 +2867,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2919,7 +2918,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -2970,7 +2969,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3021,7 +3020,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3058,8 +3057,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r16,10.1.0-r2,9.10.1-r15,9.11.0-r4; owner=solr@10.0.0-r16; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AR61846",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -3067,14 +3066,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
+   "triage": "FIXED_BY_OUR_PATCH",
+   "triage_code": "TRIAGE-0002",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r15"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -3118,7 +3118,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3169,7 +3169,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3210,7 +3210,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; records=CLEANSTART-2026-CH93892; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "status_notes": "upstream_fix=1.38.0-r5; records=CLEANSTART-2026-CH93892; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
    "action_statement": "rebuild busybox at 1.38.0-r5 or later",
    "cleanstart_records": [
     "CLEANSTART-2026-CH93892"
@@ -3221,14 +3221,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
    "triage_code": "TRIAGE-0004",
    "disposition": {
-    "status": "affected"
+    "status": "affected",
+    "fix_version": "1.38.0-r5"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3263,7 +3264,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; records=CLEANSTART-2026-CH93892; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "status_notes": "upstream_fix=1.38.0-r5; records=CLEANSTART-2026-CH93892; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
    "action_statement": "rebuild busybox at 1.38.0-r5 or later",
    "cleanstart_records": [
     "CLEANSTART-2026-CH93892"
@@ -3274,14 +3275,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
    "triage_code": "TRIAGE-0004",
    "disposition": {
-    "status": "affected"
+    "status": "affected",
+    "fix_version": "1.38.0-r5"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3326,7 +3328,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3377,7 +3379,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3428,7 +3430,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3479,7 +3481,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3520,7 +3522,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; records=CLEANSTART-2026-DA93784; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "status_notes": "upstream_fix=1.38.0-r5; records=CLEANSTART-2026-DA93784; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
    "action_statement": "rebuild busybox at 1.38.0-r5 or later",
    "cleanstart_records": [
     "CLEANSTART-2026-DA93784"
@@ -3531,14 +3533,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
    "triage_code": "TRIAGE-0004",
    "disposition": {
-    "status": "affected"
+    "status": "affected",
+    "fix_version": "1.38.0-r5"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3573,7 +3576,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; records=CLEANSTART-2026-DA93784; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "status_notes": "upstream_fix=1.38.0-r5; records=CLEANSTART-2026-DA93784; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
    "action_statement": "rebuild busybox at 1.38.0-r5 or later",
    "cleanstart_records": [
     "CLEANSTART-2026-DA93784"
@@ -3584,14 +3587,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
    "triage_code": "TRIAGE-0004",
    "disposition": {
-    "status": "affected"
+    "status": "affected",
+    "fix_version": "1.38.0-r5"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3636,7 +3640,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3687,7 +3691,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3738,7 +3742,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3789,7 +3793,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -3838,10 +3842,10 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
+   "evaluated_at": "2026-12-28T11:40:24Z",
    "triage": "REFUSED_RECIPE_ABSENT",
    "triage_code": "TRIAGE-0009",
    "disposition": {
@@ -3879,7 +3883,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; records=CLEANSTART-2026-SX43215; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "status_notes": "upstream_fix=1.38.0-r5; records=CLEANSTART-2026-SX43215; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
    "action_statement": "rebuild busybox at 1.38.0-r5 or later",
    "cleanstart_records": [
     "CLEANSTART-2026-SX43215"
@@ -3890,14 +3894,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
    "triage_code": "TRIAGE-0004",
    "disposition": {
-    "status": "affected"
+    "status": "affected",
+    "fix_version": "1.38.0-r5"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3932,7 +3937,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; records=CLEANSTART-2026-SX43215; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+   "status_notes": "upstream_fix=1.38.0-r5; records=CLEANSTART-2026-SX43215; id_withheld=duplicate-in-document; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
    "action_statement": "rebuild busybox at 1.38.0-r5 or later",
    "cleanstart_records": [
     "CLEANSTART-2026-SX43215"
@@ -3943,14 +3948,15 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
    "triage_code": "TRIAGE-0004",
    "disposition": {
-    "status": "affected"
+    "status": "affected",
+    "fix_version": "1.38.0-r5"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3991,7 +3997,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4039,7 +4045,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4092,7 +4098,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4145,7 +4151,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4193,7 +4199,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4245,7 +4251,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4296,7 +4302,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4347,7 +4353,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4398,7 +4404,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4445,7 +4451,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4498,7 +4504,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4551,7 +4557,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "scan"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4592,23 +4598,21 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
-   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-ZV81354",
-   "first_detected": "2026-12-18T19:31:03Z",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r18,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; scan_completeness=COMPLETE",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SP01146",
+   "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
-    "via": "language-layer"
+    "scan_time": "2026-12-28T11:40:24Z",
+    "via": "aports-secdb"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -4646,7 +4650,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -4682,8 +4686,8 @@
      ]
     }
    ],
-   "status": "under_investigation",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+   "status": "fixed",
+   "status_notes": "upstream_fix=10.0.0-r17,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; record_triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GJ68963",
    "first_detected": "2026-12-18T18:08:04Z",
    "detection_source": {
@@ -4691,14 +4695,13 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "language-layer"
    },
-   "evaluated_at": "2026-12-18T19:31:03Z",
-   "triage": "REFUSED_RANGE_ABSENT",
-   "triage_code": "TRIAGE-0010",
+   "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
-    "status": "under_investigation"
+    "status": "fixed",
+    "fixed_version": "9.10.1-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -4736,7 +4739,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -4783,7 +4786,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -4840,7 +4843,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -4889,7 +4892,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -4945,7 +4948,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5001,7 +5004,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5057,7 +5060,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5113,7 +5116,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5169,7 +5172,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5225,7 +5228,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5281,7 +5284,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5337,7 +5340,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5393,7 +5396,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5449,7 +5452,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5505,7 +5508,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5561,7 +5564,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5617,7 +5620,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5673,7 +5676,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5729,7 +5732,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5785,7 +5788,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5841,7 +5844,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5897,7 +5900,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -5953,7 +5956,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -6009,7 +6012,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -6065,7 +6068,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -6121,7 +6124,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -6177,7 +6180,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -6233,7 +6236,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -6283,7 +6286,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -6333,7 +6336,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -6389,7 +6392,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -6439,7 +6442,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6486,7 +6489,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6533,7 +6536,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6580,7 +6583,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6631,7 +6634,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6678,7 +6681,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6725,7 +6728,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6772,7 +6775,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6819,7 +6822,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6866,7 +6869,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6913,7 +6916,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -6960,7 +6963,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7007,7 +7010,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7054,7 +7057,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7101,7 +7104,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7148,7 +7151,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7195,7 +7198,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7242,7 +7245,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7289,7 +7292,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7336,7 +7339,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7383,7 +7386,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7430,7 +7433,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7477,7 +7480,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7524,7 +7527,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7571,7 +7574,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7618,7 +7621,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7665,7 +7668,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7712,7 +7715,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7759,7 +7762,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -7806,7 +7809,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -7856,7 +7859,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -7906,7 +7909,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -7956,7 +7959,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8006,7 +8009,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8056,7 +8059,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8106,7 +8109,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8156,7 +8159,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8206,7 +8209,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8256,7 +8259,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8306,7 +8309,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8356,7 +8359,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8406,7 +8409,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8456,7 +8459,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -8512,7 +8515,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -8565,7 +8568,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -8618,7 +8621,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -8667,7 +8670,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -8720,7 +8723,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -8773,7 +8776,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -8832,7 +8835,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -8891,7 +8894,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -8950,7 +8953,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9009,7 +9012,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9072,7 +9075,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9131,7 +9134,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9190,7 +9193,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9249,7 +9252,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9308,7 +9311,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9367,7 +9370,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9426,7 +9429,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9485,7 +9488,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9544,7 +9547,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9603,7 +9606,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9662,7 +9665,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9721,7 +9724,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9780,7 +9783,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9839,7 +9842,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9898,7 +9901,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -9957,7 +9960,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10016,7 +10019,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10075,7 +10078,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10134,7 +10137,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10193,7 +10196,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10252,7 +10255,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10311,7 +10314,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10370,7 +10373,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10429,7 +10432,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10488,7 +10491,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10547,7 +10550,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10606,7 +10609,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10665,7 +10668,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10724,7 +10727,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10783,7 +10786,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10842,7 +10845,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10901,7 +10904,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -10944,7 +10947,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -10994,7 +10997,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11044,7 +11047,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11094,7 +11097,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11144,7 +11147,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11194,7 +11197,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11244,7 +11247,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11294,7 +11297,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11344,7 +11347,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11394,7 +11397,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11444,7 +11447,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11494,7 +11497,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11544,7 +11547,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11594,7 +11597,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11644,7 +11647,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11694,7 +11697,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11744,7 +11747,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11794,7 +11797,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11844,7 +11847,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11894,7 +11897,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11944,7 +11947,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -11994,7 +11997,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12044,7 +12047,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12094,7 +12097,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12144,7 +12147,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12194,7 +12197,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12244,7 +12247,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12294,7 +12297,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12344,7 +12347,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12394,7 +12397,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12444,7 +12447,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12494,7 +12497,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12544,7 +12547,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12594,7 +12597,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12644,7 +12647,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12694,7 +12697,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12744,7 +12747,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12794,7 +12797,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12844,7 +12847,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12894,7 +12897,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12944,7 +12947,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -12994,7 +12997,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13044,7 +13047,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13094,7 +13097,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13144,7 +13147,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13194,7 +13197,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13244,7 +13247,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13294,7 +13297,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13344,7 +13347,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13394,7 +13397,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13444,7 +13447,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13494,7 +13497,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13544,7 +13547,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13594,7 +13597,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13644,7 +13647,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13694,7 +13697,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13738,16 +13741,16 @@
    "status": "fixed",
    "status_notes": "fixed in 3.6.0-r0; shipped 3.6.5-r1; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-KW00003",
-   "first_detected": "2026-11-10T19:38:25Z",
+   "first_detected": "2026-12-28T11:40:24Z",
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
-   "evaluated_at": "2026-11-10T19:38:25Z",
+   "evaluated_at": "2026-12-28T11:40:24Z",
    "triage": "FIXED_BY_OUR_PATCH",
    "triage_code": "TRIAGE-0002",
    "disposition": {
@@ -13794,7 +13797,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -13841,7 +13844,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -13888,7 +13891,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -13938,7 +13941,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -13985,7 +13988,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -14035,7 +14038,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -14085,7 +14088,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -14135,7 +14138,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14178,7 +14181,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14221,7 +14224,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14268,7 +14271,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14311,7 +14314,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14354,7 +14357,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14397,7 +14400,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14444,7 +14447,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -14494,7 +14497,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-10T19:38:25Z",
@@ -14544,7 +14547,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14587,7 +14590,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14630,7 +14633,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14673,7 +14676,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14720,7 +14723,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14767,7 +14770,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14814,7 +14817,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -14867,7 +14870,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -14923,7 +14926,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -14979,7 +14982,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
@@ -15035,7 +15038,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15088,7 +15091,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15141,7 +15144,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15194,7 +15197,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15239,7 +15242,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r7; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HI45032",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15247,12 +15250,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r7"
+    "fixed_version": "9.8.1-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15300,7 +15303,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15353,7 +15356,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15406,7 +15409,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15459,7 +15462,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15504,7 +15507,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GG23336",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15512,12 +15515,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r2"
+    "fixed_version": "9.8.1-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15565,7 +15568,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15610,7 +15613,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r3; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r8; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JX59357",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15618,12 +15621,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r3"
+    "fixed_version": "9.8.1-r8"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15663,7 +15666,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r8; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AU27226",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15671,12 +15674,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r0"
+    "fixed_version": "9.8.1-r8"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15716,7 +15719,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r8; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-WR49756",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15724,12 +15727,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r0"
+    "fixed_version": "9.8.1-r8"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15769,7 +15772,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r8; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HH73071",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15777,12 +15780,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r0"
+    "fixed_version": "9.8.1-r8"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15830,7 +15833,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15883,7 +15886,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15936,7 +15939,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -15981,7 +15984,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r8; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r3; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HK61477",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15989,12 +15992,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r8"
+    "fixed_version": "9.8.1-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16042,7 +16045,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16095,7 +16098,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16148,7 +16151,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16193,7 +16196,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r7; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SR21612",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16201,12 +16204,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r7"
+    "fixed_version": "9.8.1-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16254,7 +16257,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16307,7 +16310,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16360,7 +16363,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16413,7 +16416,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16466,7 +16469,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16519,7 +16522,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16564,7 +16567,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.9.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SP43439",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16572,12 +16575,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r2"
+    "fixed_version": "9.9.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16617,7 +16620,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.9.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UK73277",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16625,12 +16628,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r2"
+    "fixed_version": "9.9.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16670,7 +16673,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.9.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GT29239",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16678,12 +16681,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r2"
+    "fixed_version": "9.9.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16731,7 +16734,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16784,7 +16787,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16837,7 +16840,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16890,7 +16893,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16943,7 +16946,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -16996,7 +16999,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17049,7 +17052,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17102,7 +17105,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17155,7 +17158,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17208,7 +17211,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17261,7 +17264,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17306,7 +17309,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r7; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r1; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UY28809",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17314,12 +17317,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r7"
+    "fixed_version": "9.8.1-r1"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17359,7 +17362,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r4; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VI08270",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17367,12 +17370,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r2"
+    "fixed_version": "9.8.1-r4"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17420,7 +17423,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17473,7 +17476,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17518,7 +17521,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r4; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GJ81149",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17526,12 +17529,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r2"
+    "fixed_version": "9.8.1-r4"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17571,7 +17574,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r3; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-CA93967",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17579,12 +17582,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r0"
+    "fixed_version": "9.8.1-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17632,7 +17635,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17685,7 +17688,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17738,7 +17741,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17791,7 +17794,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17844,7 +17847,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17897,7 +17900,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -17942,7 +17945,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r3; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-II48640",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17950,12 +17953,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r0"
+    "fixed_version": "9.8.1-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18003,7 +18006,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -18048,7 +18051,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r4; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-FX68677",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18056,12 +18059,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r2"
+    "fixed_version": "9.8.1-r4"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18101,7 +18104,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r8; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r3; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-TE16517",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18109,12 +18112,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r8"
+    "fixed_version": "9.8.1-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18162,7 +18165,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -18207,7 +18210,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r4; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RP64544",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18215,12 +18218,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r2"
+    "fixed_version": "9.8.1-r4"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18260,7 +18263,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r4; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-WY65433",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18268,12 +18271,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r2"
+    "fixed_version": "9.8.1-r4"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18313,7 +18316,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r5; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-EZ45012",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18321,12 +18324,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r0"
+    "fixed_version": "9.8.1-r5"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18366,7 +18369,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r5; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QE38409",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18374,12 +18377,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r0"
+    "fixed_version": "9.8.1-r5"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18419,7 +18422,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r5; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YZ58774",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18427,12 +18430,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r0"
+    "fixed_version": "9.8.1-r5"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18472,7 +18475,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.11.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r5; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-CP16270",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18480,12 +18483,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.11.0-r0"
+    "fixed_version": "9.8.1-r5"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18533,7 +18536,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -18574,7 +18577,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.9.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-ID91904",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18582,12 +18585,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r2"
+    "fixed_version": "9.9.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18623,7 +18626,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r5; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RM35465",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18631,12 +18634,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r5"
+    "fixed_version": "9.8.1-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18680,7 +18683,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -18729,7 +18732,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -18770,7 +18773,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r1; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-KK58011",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18778,12 +18781,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r1"
+    "fixed_version": "9.8.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18827,7 +18830,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -18876,7 +18879,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -18925,7 +18928,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -18974,7 +18977,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -19023,7 +19026,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -19072,7 +19075,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -19121,7 +19124,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -19170,7 +19173,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -19219,7 +19222,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -19260,7 +19263,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.9.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RZ29780",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -19268,12 +19271,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r2"
+    "fixed_version": "9.9.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -19309,7 +19312,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r5; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HI92613",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -19317,12 +19320,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r5"
+    "fixed_version": "9.8.1-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -19366,7 +19369,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -19407,7 +19410,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r5; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.8.1-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HW29652",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -19415,12 +19418,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r5"
+    "fixed_version": "9.8.1-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -19464,7 +19467,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
@@ -19505,7 +19508,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 9.10.1-r6; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+   "status_notes": "fixed in 9.9.0-r1; shipped 10.0.0-r16; scan_completeness=COMPLETE",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-XT26354",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -19513,12 +19516,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "aports-secdb"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r6"
+    "fixed_version": "9.9.0-r1"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -19556,7 +19559,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
@@ -19606,7 +19609,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z",
+    "scan_time": "2026-12-28T11:40:24Z",
     "via": "secfixes-carry"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",

@@ -61,7 +61,7 @@
     "components": [
      {
       "latest_event_status": "fixed",
-      "latest_event_timestamp": "2026-11-10T19:38:25Z",
+      "latest_event_timestamp": "2026-12-28T11:40:24Z",
       "component_name": "openssl",
       "component_version": "3.6.5-r1",
       "component_type": "apk",
@@ -78,24 +78,17 @@
   "generated_via": "secfixes-carry",
   "triage": "FIXED_BY_OUR_PATCH",
   "triage_code": "TRIAGE-0002",
-  "evaluated_at": "2026-11-10T19:38:25Z",
+  "evaluated_at": "2026-12-28T11:40:24Z",
   "events": [
    {
-    "timestamp": "2026-11-10T19:38:25Z",
+    "timestamp": "2026-12-28T11:40:24Z",
     "type": "fixed"
    }
   ],
-  "withdrawal": {
-   "kind": "generator-defect",
-   "defect": "CVE-2025-66109 is a WooCommerce plugin vulnerability, not an OpenSSL one (NVD); the openssl recipe no longer lists it and lists CVE-2025-66199 at 3.6.1-r0",
-   "ruling": "BD 2026-12-26, ADV-1715",
-   "keys": [
-    "CleanStart:openssl:CVE-2025-66109"
-   ]
-  }
+  "severity_status": "not_assigned"
  },
- "published": "2026-11-10T19:38:25Z",
- "modified": "2026-12-25T19:19:46Z",
+ "modified": "2026-12-28T11:40:24Z",
+ "published": "2026-12-28T11:40:24Z",
  "references": [
   {
    "type": "ADVISORY",
@@ -111,6 +104,5 @@
   }
  ],
  "related": [],
- "credits": [],
- "withdrawn": "2026-12-25T18:58:53Z"
+ "credits": []
 }

@@ -4,8 +4,8 @@
  "upstream": [
   "CVE-2026-115448"
  ],
- "summary": "CVE-2026-115448 in a dependency vendored into solr \u2014 CleanStart position: under_investigation",
- "details": "CVE-2026-115448 is reported against zookeeper 3.9.6, vendored inside the solr package we ship. Keyed on solr because that is the package a consumer can act on -- zookeeper is not a package we ship independently.",
+ "summary": "CVE-2026-115448 in a dependency vendored into solr \u2014 CleanStart position: fixed",
+ "details": "shipped solr 10.0.0-r16 is fixed for CVE-2026-115448 under the release-line ranges our recipes give solr (the aports secdb union); the scan reported CVE-2026-115448 against the vendored zookeeper 3.9.6",
  "affected": [
   {
    "package": {
@@ -19,16 +19,52 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "9.10.1-r15"
+      }
+     ]
+    },
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "9.11_alpha"
+      },
+      {
+       "fixed": "9.11.0-r4"
+      }
+     ]
+    },
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "9.12_alpha"
+      },
+      {
+       "fixed": "10.0.0-r16"
+      }
+     ]
+    },
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "10.1_alpha"
+      },
+      {
+       "fixed": "10.1.0-r2"
       }
      ]
     }
    ],
    "database_specific": {
-    "status": "under_investigation",
-    "derivation": "language-layer finding, keyed on its shipping apk origin (ADV-465 Part B), never on the vendored module",
-    "shipped_version": "3.9.6",
+    "status": "fixed",
+    "derivation": "shipped solr 10.0.0-r16 is fixed for CVE-2026-115448 under the release-line ranges our recipes give solr (the aports secdb union); the scan reported CVE-2026-115448 against the vendored zookeeper 3.9.6",
+    "shipped_version": "10.0.0-r16",
     "vendored_component": "zookeeper 3.9.6",
-    "source": "language-layer",
+    "source": "aports-secdb",
     "component_location": {
      "paths": [
       "/usr/share/java/solr/server/solr-webapp/webapp/WEB-INF/lib/zookeeper-3.9.6.jar"
@@ -41,8 +77,8 @@
      "index_sha256": null,
      "is_public_surface": null,
      "unsupplied": {
-      "index_sha256": "not supplied: no row for solr@3.9.6 in the index observations",
-      "is_public_surface": "not supplied: no row for solr@3.9.6 in the index observations"
+      "index_sha256": "not supplied: no row for solr@10.0.0-r16 in the index observations",
+      "is_public_surface": "not supplied: no row for solr@10.0.0-r16 in the index observations"
      }
     },
     "cleanstart": {
@@ -58,10 +94,10 @@
    "ecosystem_specific": {
     "components": [
      {
-      "latest_event_status": "detection",
-      "latest_event_timestamp": "2026-12-18T19:31:03Z",
+      "latest_event_status": "fixed",
+      "latest_event_timestamp": "2026-12-28T11:40:24Z",
       "component_name": "solr",
-      "component_version": "3.9.6",
+      "component_version": "10.0.0-r16",
       "component_type": "apk",
       "component_location": "/usr/share/java/solr/server/solr-webapp/webapp/WEB-INF/lib/zookeeper-3.9.6.jar",
       "component_purl": "pkg:apk/solr"
@@ -115,8 +151,8 @@
    "ecosystem_specific": {
     "components": [
      {
-      "latest_event_status": "detection",
-      "latest_event_timestamp": "2026-12-18T19:31:03Z",
+      "latest_event_status": "fixed",
+      "latest_event_timestamp": "2026-12-28T11:40:24Z",
       "component_name": "org.apache.zookeeper:zookeeper",
       "component_version": "3.9.6",
       "component_type": "maven",
@@ -128,12 +164,32 @@
   }
  ],
  "database_specific": {
-  "cleanstart_status": "under_investigation",
+  "cleanstart_status": "fixed",
   "generated_by": "advisory-gen.py",
   "generated_via": "language-layer",
-  "triage": "REFUSED_RANGE_ABSENT",
-  "triage_code": "TRIAGE-0010",
-  "evaluated_at": "2026-12-18T19:31:03Z",
+  "language_evidence": [
+   {
+    "scan_id": "CVE-2026-115448",
+    "module": "zookeeper",
+    "module_version": "3.9.6"
+   }
+  ],
+  "scan_conflict": {
+   "secfix": "10.0.0-r16",
+   "shipped_version": "10.0.0-r16",
+   "cve": "CVE-2026-115448",
+   "scan_id": "CVE-2026-115448",
+   "module": "zookeeper",
+   "module_version": "3.9.6",
+   "scan_constraint": null,
+   "scan_fix_versions": [
+    "3.8.8"
+   ],
+   "note": "our secfixes say fixed; the scan still matched the vendored module inside its own advisory range -- review the secfix"
+  },
+  "triage": "FIXED_BY_OUR_PATCH",
+  "triage_code": "TRIAGE-0002",
+  "evaluated_at": "2026-12-28T11:40:24Z",
   "events": [
    {
     "timestamp": "2026-12-17T11:38:28Z",
@@ -142,12 +198,16 @@
    {
     "timestamp": "2026-12-18T19:31:03Z",
     "type": "detection"
+   },
+   {
+    "timestamp": "2026-12-28T11:40:24Z",
+    "type": "fixed"
    }
   ],
   "severity_status": "not_assigned"
  },
  "published": "2026-12-17T11:38:28Z",
- "modified": "2026-12-18T19:31:03Z",
+ "modified": "2026-12-28T11:40:24Z",
  "references": [
   {
    "type": "ADVISORY",

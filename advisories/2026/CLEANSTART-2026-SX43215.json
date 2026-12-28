@@ -27,6 +27,11 @@
     },
     "upstream_fixed_in": "1.38.0-r5",
     "remediation": "rebuild busybox at 1.38.0-r5 or later",
+    "fixed_version_published": [
+     "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
+     "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
+     "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz"
+    ],
     "provenance": {
      "determined_by": "scan",
      "generated_via": "scan",
@@ -53,6 +58,9 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "1.38.0-r5"
       }
      ]
     }
@@ -138,7 +146,7 @@
   ]
  },
  "published": "2026-11-05T18:23:56Z",
- "modified": "2026-12-18T19:31:03Z",
+ "modified": "2026-12-28T11:40:24Z",
  "references": [
   {
    "type": "ADVISORY",

@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-79993 in CleanStart images (CLEANSTART-2026-FX68677)",
     "tracking": {
-      "current_release_date": "2026-12-18T19:31:34Z",
+      "current_release_date": "2026-12-28T11:41:02Z",
       "id": "CLEANSTART-2026-FX68677",
       "initial_release_date": "2026-12-18T19:31:34Z",
       "revision_history": [
@@ -24,10 +24,15 @@
           "date": "2026-12-18T19:31:34Z",
           "number": "1",
           "summary": "Initial release."
+        },
+        {
+          "date": "2026-12-28T11:41:02Z",
+          "number": "2",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
@@ -87,7 +92,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-79993: fixed in 9.11.0-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+          "text": "CVE-2026-79993: fixed in 9.8.1-r4; shipped 10.0.0-r16; scan_completeness=COMPLETE",
           "title": "CleanStart position"
         }
       ],

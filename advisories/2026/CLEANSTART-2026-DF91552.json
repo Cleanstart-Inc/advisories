@@ -41,44 +41,11 @@
      "determined_by": "secfixes",
      "generated_via": "secfixes-carry",
      "index_sha256": null,
-     "is_public_surface": true,
+     "is_public_surface": null,
      "unsupplied": {
-      "index_sha256": "per-run: the sha256 of the index snapshot this run read is in the run provenance (provenance/<run>.json index.objects, keyed by index_uri)"
-     },
-     "index_observations": [
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
-       "arch": "aarch64",
-       "packages": [
-        "p11-kit",
-        "p11-kit-dev",
-        "p11-kit-doc",
-        "p11-kit-server",
-        "p11-kit-trust"
-       ]
-      },
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
-       "arch": "noarch",
-       "packages": [
-        "p11-kit-doc"
-       ]
-      },
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz",
-       "arch": "x86_64",
-       "packages": [
-        "p11-kit",
-        "p11-kit-dev",
-        "p11-kit-doc",
-        "p11-kit-server",
-        "p11-kit-trust"
-       ]
-      }
-     ]
+      "index_sha256": "not supplied: no row for p11-kit@0.25.3-r0 in the index observations",
+      "is_public_surface": "not supplied: no row for p11-kit@0.25.3-r0 in the index observations"
+     }
     },
     "cleanstart": {
      "applies_to_subpackages": true
@@ -101,8 +68,7 @@
       "component_location": "",
       "component_purl": "pkg:apk/p11-kit"
      }
-    ],
-    "origin": "p11-kit"
+    ]
    }
   }
  ],
@@ -122,7 +88,7 @@
   "severity_status": "not_assigned"
  },
  "published": "2026-12-17T11:38:28Z",
- "modified": "2026-12-18T19:31:03Z",
+ "modified": "2026-12-28T11:40:24Z",
  "references": [
   {
    "type": "ADVISORY",
