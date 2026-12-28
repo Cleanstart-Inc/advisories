@@ -4,53 +4,14 @@
  "upstream": [
   "CVE-2026-85091"
  ],
- "summary": "CVE-2026-85091 in zlib \u2014 CleanStart position: affected",
- "details": "shipped 1.3.2-r1 < fixed 1.3.2-r5 (our recipe)",
+ "summary": "Security fix for CVE-2026-85091 applied in: zlib 1.3.2-r5",
+ "details": "shipped 1.3.2-r5 >= fixed 1.3.2-r5 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
  "affected": [
   {
    "package": {
     "name": "zlib",
     "ecosystem": "CleanStart",
     "purl": "pkg:apk/cleanstart/zlib?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
-   },
-   "database_specific": {
-    "status": "affected",
-    "derivation": "shipped 1.3.2-r1 < fixed 1.3.2-r5 (our recipe)",
-    "shipped_version": "1.3.2-r1",
-    "severity": "HIGH",
-    "source": "recipe",
-    "component_location": {
-     "paths": [
-      "/lib/apk/db/installed"
-     ],
-     "source": "grype artifact.locations[].path"
-    },
-    "upstream_fixed_in": "1.3.2-r5",
-    "remediation": "rebuild zlib at 1.3.2-r5 or later",
-    "fixed_version_published": [
-     "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
-     "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
-     "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz"
-    ],
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "scan",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: no row for zlib@1.3.2-r1 in the index observations",
-      "is_public_surface": "not supplied: no row for zlib@1.3.2-r1 in the index observations"
-     }
-    },
-    "cleanstart": {
-     "applies_to_subpackages": true
-    },
-    "scan_completeness": {
-     "state": "COMPLETE",
-     "basis": "complete=true",
-     "skipped": null,
-     "accepted_by": null
-    }
    },
    "ranges": [
     {
@@ -65,31 +26,91 @@
      ]
     }
    ],
+   "database_specific": {
+    "status": "fixed",
+    "derivation": "shipped 1.3.2-r5 >= fixed 1.3.2-r5 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
+    "shipped_version": "1.3.2-r5",
+    "severity": null,
+    "source": "recipe",
+    "component_location": {
+     "paths": [],
+     "source": null,
+     "reason": "carried from secfixes: the scan reported no finding, so there is no path"
+    },
+    "provenance": {
+     "determined_by": "secfixes",
+     "generated_via": "secfixes-carry",
+     "index_sha256": null,
+     "is_public_surface": true,
+     "unsupplied": {
+      "index_sha256": "per-run: the sha256 of the index snapshot this run read is in the run provenance (provenance/<run>.json index.objects, keyed by index_uri)"
+     },
+     "index_observations": [
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
+       "arch": "aarch64",
+       "packages": [
+        "zlib",
+        "zlib-dev",
+        "zlib-doc",
+        "zlib-static"
+       ]
+      },
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
+       "arch": "noarch",
+       "packages": [
+        "zlib-doc"
+       ]
+      },
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz",
+       "arch": "x86_64",
+       "packages": [
+        "zlib",
+        "zlib-dev",
+        "zlib-doc",
+        "zlib-static"
+       ]
+      }
+     ]
+    },
+    "cleanstart": {
+     "applies_to_subpackages": true
+    },
+    "scan_completeness": {
+     "state": "COMPLETE",
+     "basis": "complete=true",
+     "skipped": null,
+     "accepted_by": null
+    }
+   },
    "ecosystem_specific": {
     "components": [
      {
-      "latest_event_status": "true_positive_determination",
-      "latest_event_timestamp": "2026-12-28T11:40:24Z",
+      "latest_event_status": "fixed",
+      "latest_event_timestamp": "2026-12-28T13:01:15Z",
       "component_name": "zlib",
-      "component_version": "1.3.2-r1",
+      "component_version": "1.3.2-r5",
       "component_type": "apk",
-      "component_location": "/lib/apk/db/installed",
+      "component_location": "",
       "component_purl": "pkg:apk/zlib"
      }
-    ]
+    ],
+    "origin": "zlib"
    }
   }
  ],
  "database_specific": {
-  "cleanstart_status": "affected",
+  "cleanstart_status": "fixed",
   "generated_by": "advisory-gen.py",
-  "generated_via": "scan",
-  "aliased_from": [
-   "CLEANSTART-2026-LM00136"
-  ],
-  "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
-  "triage_code": "TRIAGE-0004",
-  "evaluated_at": "2026-12-28T11:40:24Z",
+  "generated_via": "secfixes-carry",
+  "triage": "FIXED_BY_OUR_PATCH",
+  "triage_code": "TRIAGE-0002",
+  "evaluated_at": "2026-12-28T13:01:15Z",
   "events": [
    {
     "timestamp": "2026-11-05T18:23:56Z",
@@ -106,23 +127,16 @@
    {
     "timestamp": "2026-12-28T11:40:24Z",
     "type": "true-positive-determination"
-   }
-  ],
-  "severity_scorers": [
-   {
-    "type": "CVSS_V3",
-    "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
-    "scorer": "disclosure@vulncheck.com"
    },
    {
-    "type": "CVSS_V4",
-    "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "scorer": "disclosure@vulncheck.com"
+    "timestamp": "2026-12-28T13:01:15Z",
+    "type": "fixed"
    }
-  ]
+  ],
+  "severity_status": "not_assigned"
  },
  "published": "2026-11-05T18:23:56Z",
- "modified": "2026-12-28T11:40:24Z",
+ "modified": "2026-12-28T13:01:15Z",
  "references": [
   {
    "type": "ADVISORY",
@@ -138,15 +152,5 @@
   }
  ],
  "related": [],
- "credits": [],
- "severity": [
-  {
-   "type": "CVSS_V3",
-   "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H"
-  },
-  {
-   "type": "CVSS_V4",
-   "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-  }
- ]
+ "credits": []
 }

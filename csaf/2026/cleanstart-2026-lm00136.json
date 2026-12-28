@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-85091 in CleanStart images (CLEANSTART-2026-LM00136)",
     "tracking": {
-      "current_release_date": "2026-12-28T11:41:02Z",
+      "current_release_date": "2026-12-28T13:02:25Z",
       "id": "CLEANSTART-2026-LM00136",
       "initial_release_date": "2026-11-10T16:11:31Z",
       "revision_history": [
@@ -259,10 +259,20 @@
           "date": "2026-12-28T11:41:02Z",
           "number": "48",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-28T13:00:39Z",
+          "number": "49",
+          "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-28T13:02:25Z",
+          "number": "50",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "48"
+      "version": "50"
     }
   },
   "product_tree": {
@@ -416,7 +426,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-85091: upstream_fix=1.3.2-r5; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE | upstream_fix=1.3.2-r5; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+          "text": "CVE-2026-85091: fixed in 1.3.2-r5; shipped 1.3.2-r5; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE | upstream_fix=1.3.2-r5; triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
           "title": "CleanStart position"
         }
       ],

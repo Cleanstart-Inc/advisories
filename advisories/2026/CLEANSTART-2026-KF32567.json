@@ -5,7 +5,7 @@
   "CVE-2022-37434"
  ],
  "summary": "Security fix for CVE-2022-37434 applied in: zlib 1.2.12-r2",
- "details": "shipped 1.3.2-r1 >= fixed 1.2.12-r2 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
+ "details": "shipped 1.3.2-r5 >= fixed 1.2.12-r2 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
  "affected": [
   {
    "package": {
@@ -28,8 +28,8 @@
    ],
    "database_specific": {
     "status": "fixed",
-    "derivation": "shipped 1.3.2-r1 >= fixed 1.2.12-r2 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
-    "shipped_version": "1.3.2-r1",
+    "derivation": "shipped 1.3.2-r5 >= fixed 1.2.12-r2 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
+    "shipped_version": "1.3.2-r5",
     "severity": null,
     "source": "recipe",
     "component_location": {
@@ -41,11 +41,42 @@
      "determined_by": "secfixes",
      "generated_via": "secfixes-carry",
      "index_sha256": null,
-     "is_public_surface": null,
+     "is_public_surface": true,
      "unsupplied": {
-      "index_sha256": "not supplied: no row for zlib@1.3.2-r1 in the index observations",
-      "is_public_surface": "not supplied: no row for zlib@1.3.2-r1 in the index observations"
-     }
+      "index_sha256": "per-run: the sha256 of the index snapshot this run read is in the run provenance (provenance/<run>.json index.objects, keyed by index_uri)"
+     },
+     "index_observations": [
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
+       "arch": "aarch64",
+       "packages": [
+        "zlib",
+        "zlib-dev",
+        "zlib-doc",
+        "zlib-static"
+       ]
+      },
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
+       "arch": "noarch",
+       "packages": [
+        "zlib-doc"
+       ]
+      },
+      {
+       "is_public_surface": true,
+       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz",
+       "arch": "x86_64",
+       "packages": [
+        "zlib",
+        "zlib-dev",
+        "zlib-doc",
+        "zlib-static"
+       ]
+      }
+     ]
     },
     "cleanstart": {
      "applies_to_subpackages": true
@@ -63,12 +94,13 @@
       "latest_event_status": "fixed",
       "latest_event_timestamp": "2026-11-05T13:40:25Z",
       "component_name": "zlib",
-      "component_version": "1.3.2-r1",
+      "component_version": "1.3.2-r5",
       "component_type": "apk",
       "component_location": "",
       "component_purl": "pkg:apk/zlib"
      }
-    ]
+    ],
+    "origin": "zlib"
    }
   }
  ],
@@ -88,7 +120,7 @@
   "severity_status": "not_assigned"
  },
  "published": "2026-11-05T13:40:25Z",
- "modified": "2026-12-28T11:40:24Z",
+ "modified": "2026-12-28T13:00:09Z",
  "references": [
   {
    "type": "ADVISORY",
