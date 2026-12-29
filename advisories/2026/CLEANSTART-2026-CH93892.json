@@ -1,56 +1,29 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-CH93892",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-11-05T18:23:56Z",
  "upstream": [
   "CVE-2026-38754"
  ],
- "summary": "CVE-2026-38754 in busybox \u2014 CleanStart position: affected",
- "details": "shipped 1.38.0-r1 < fixed 1.38.0-r5 (our recipe)",
+ "summary": "CVE-2026-38754 affects busybox",
+ "details": "CVE-2026-38754 affects busybox. Upgrade busybox to 1.38.0-r5 or later. See the references for a description of the vulnerability.",
+ "severity": [
+  {
+   "type": "CVSS_V3",
+   "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  {
+   "type": "CVSS_V3",
+   "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L"
+  }
+ ],
  "affected": [
   {
    "package": {
-    "name": "busybox",
     "ecosystem": "CleanStart",
+    "name": "busybox",
     "purl": "pkg:apk/cleanstart/busybox?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
-   },
-   "database_specific": {
-    "status": "affected",
-    "derivation": "shipped 1.38.0-r1 < fixed 1.38.0-r5 (our recipe)",
-    "shipped_version": "1.38.0-r1",
-    "severity": "HIGH",
-    "source": "recipe",
-    "component_location": {
-     "paths": [
-      "/lib/apk/db/installed"
-     ],
-     "source": "grype artifact.locations[].path"
-    },
-    "upstream_fixed_in": "1.38.0-r5",
-    "remediation": "rebuild busybox at 1.38.0-r5 or later",
-    "fixed_version_published": [
-     "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
-     "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
-     "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz"
-    ],
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "scan",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: no row for busybox@1.38.0-r1 in the index observations",
-      "is_public_surface": "not supplied: no row for busybox@1.38.0-r1 in the index observations"
-     }
-    },
-    "cleanstart": {
-     "applies_to_subpackages": true
-    },
-    "scan_completeness": {
-     "state": "COMPLETE",
-     "basis": "complete=true",
-     "skipped": null,
-     "accepted_by": null
-    }
    },
    "ranges": [
     {
@@ -77,61 +50,29 @@
       "component_purl": "pkg:apk/busybox"
      }
     ]
+   },
+   "database_specific": {
+    "status": "affected",
+    "severity": "HIGH"
    }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-CH93892.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/CVE-2026-38754"
+  },
+  {
+   "type": "WEB",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-38754"
   }
  ],
  "database_specific": {
   "cleanstart_status": "affected",
-  "generated_by": "advisory-gen.py",
-  "generated_via": "scan",
-  "aliased_from": [
-   "CLEANSTART-2026-CH93892"
-  ],
-  "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
-  "triage_code": "TRIAGE-0004",
-  "evaluated_at": "2026-12-18T19:31:03Z",
-  "events": [
-   {
-    "timestamp": "2026-11-05T18:23:56Z",
-    "type": "detection"
-   },
-   {
-    "timestamp": "2026-11-09T19:26:01Z",
-    "type": "true-positive-determination"
-   },
-   {
-    "timestamp": "2026-11-10T07:03:31Z",
-    "type": "fixed"
-   },
-   {
-    "timestamp": "2026-11-10T16:11:24Z",
-    "type": "true-positive-determination"
-   },
-   {
-    "timestamp": "2026-11-10T16:16:50Z",
-    "type": "fixed"
-   },
-   {
-    "timestamp": "2026-11-10T17:36:34Z",
-    "type": "true-positive-determination"
-   },
-   {
-    "timestamp": "2026-11-10T17:49:11Z",
-    "type": "fixed"
-   },
-   {
-    "timestamp": "2026-11-11T06:56:21Z",
-    "type": "true-positive-determination"
-   },
-   {
-    "timestamp": "2026-11-11T07:19:43Z",
-    "type": "fixed"
-   },
-   {
-    "timestamp": "2026-12-18T19:31:03Z",
-    "type": "true-positive-determination"
-   }
-  ],
   "severity_scorers": [
    {
     "type": "CVSS_V3",
@@ -144,33 +85,5 @@
     "scorer": "cve@mitre.org"
    }
   ]
- },
- "published": "2026-11-05T18:23:56Z",
- "modified": "2026-12-29T15:40:41Z",
- "references": [
-  {
-   "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-CH93892.json"
-  },
-  {
-   "type": "WEB",
-   "url": "https://osv.dev/vulnerability/CVE-2026-38754"
-  },
-  {
-   "type": "WEB",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-38754"
-  }
- ],
- "related": [],
- "credits": [],
- "severity": [
-  {
-   "type": "CVSS_V3",
-   "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
-  },
-  {
-   "type": "CVSS_V3",
-   "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L"
-  }
- ]
+ }
 }

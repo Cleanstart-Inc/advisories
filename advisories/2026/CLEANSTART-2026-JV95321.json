@@ -1,29 +1,15 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-JV95321",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-17T11:38:28Z",
+ "upstream": [
+  "GHSA-hrxh-6v49-42gf"
+ ],
+ "summary": "GHSA-hrxh-6v49-42gf fixed in velero",
+ "details": "CleanStart has released a fix for GHSA-hrxh-6v49-42gf in velero. Upgrade velero to 1.15.2-r6 or later on the 1.15 line, 1.16.2-r8 or later on the 1.16 line, 1.17.2-r7 or later on the 1.17 line, or 1.18.2-r6 or later on the 1.18 line. See the references for a description of the vulnerability.",
  "affected": [
   {
-   "database_specific": {
-    "branch_split": true,
-    "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
-    },
-    "derivation": "shipped velero is covered by the aports secdb union (main/community/triam); fixed at 1.15.2-r6, 1.16.2-r8, 1.17.2-r7, 1.18.2-r6",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
    "package": {
     "ecosystem": "CleanStart",
     "name": "velero",
@@ -74,34 +60,23 @@
      ],
      "type": "ECOSYSTEM"
     }
-   ]
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
   }
  ],
- "credits": [],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
-  "severity_status": "not_assigned"
- },
- "details": "shipped velero is covered by the aports secdb union (main/community/triam); fixed at 1.15.2-r6, 1.16.2-r8, 1.17.2-r7, 1.18.2-r6",
- "id": "CLEANSTART-2026-JV95321",
- "modified": "2026-12-29T15:40:41Z",
- "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-JV95321.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-JV95321.json"
   },
   {
    "type": "WEB",
    "url": "https://osv.dev/vulnerability/GHSA-hrxh-6v49-42gf"
   }
  ],
- "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for GHSA-hrxh-6v49-42gf applied in: velero 1.15.2-r6",
- "upstream": [
-  "GHSA-hrxh-6v49-42gf"
- ]
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }

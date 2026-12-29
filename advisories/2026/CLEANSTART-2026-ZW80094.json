@@ -1,16 +1,18 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-ZW80094",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-11-05T13:40:25Z",
  "upstream": [
   "CVE-2018-25032"
  ],
- "summary": "Security fix for CVE-2018-25032 applied in: zlib 1.2.11-r4",
- "details": "shipped 1.3.2-r5 >= fixed 1.2.11-r4 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
+ "summary": "CVE-2018-25032 fixed in zlib",
+ "details": "CleanStart has released a fix for CVE-2018-25032 in zlib. Upgrade zlib to 1.2.11-r4 or later. See the references for a description of the vulnerability.",
  "affected": [
   {
    "package": {
-    "name": "zlib",
     "ecosystem": "CleanStart",
+    "name": "zlib",
     "purl": "pkg:apk/cleanstart/zlib?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
    },
    "ranges": [
@@ -26,68 +28,6 @@
      ]
     }
    ],
-   "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped 1.3.2-r5 >= fixed 1.2.11-r4 (our recipe); ADV-500: carried from secdb -- the scan reported no finding for this origin/CVE",
-    "shipped_version": "1.3.2-r5",
-    "severity": null,
-    "source": "recipe",
-    "component_location": {
-     "paths": [],
-     "source": null,
-     "reason": "carried from secfixes: the scan reported no finding, so there is no path"
-    },
-    "provenance": {
-     "determined_by": "secfixes",
-     "generated_via": "secfixes-carry",
-     "index_sha256": null,
-     "is_public_surface": true,
-     "unsupplied": {
-      "index_sha256": "per-run: the sha256 of the index snapshot this run read is in the run provenance (provenance/<run>.json index.objects, keyed by index_uri)"
-     },
-     "index_observations": [
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/aarch64/APKINDEX.tar.gz",
-       "arch": "aarch64",
-       "packages": [
-        "zlib",
-        "zlib-dev",
-        "zlib-doc",
-        "zlib-static"
-       ]
-      },
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/noarch/APKINDEX.tar.gz",
-       "arch": "noarch",
-       "packages": [
-        "zlib-doc"
-       ]
-      },
-      {
-       "is_public_surface": true,
-       "index_uri": "gs://cleanstart-emulation-public/clnpkgs/triam/x86_64/APKINDEX.tar.gz",
-       "arch": "x86_64",
-       "packages": [
-        "zlib",
-        "zlib-dev",
-        "zlib-doc",
-        "zlib-static"
-       ]
-      }
-     ]
-    },
-    "cleanstart": {
-     "applies_to_subpackages": true
-    },
-    "scan_completeness": {
-     "state": "COMPLETE",
-     "basis": "complete=true",
-     "skipped": null,
-     "accepted_by": null
-    }
-   },
    "ecosystem_specific": {
     "components": [
      {
@@ -96,35 +36,20 @@
       "component_name": "zlib",
       "component_version": "1.3.2-r5",
       "component_type": "apk",
-      "component_location": "",
       "component_purl": "pkg:apk/zlib"
      }
     ],
     "origin": "zlib"
+   },
+   "database_specific": {
+    "status": "fixed"
    }
   }
  ],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "advisory-gen.py",
-  "generated_via": "secfixes-carry",
-  "triage": "FIXED_BY_OUR_PATCH",
-  "triage_code": "TRIAGE-0002",
-  "evaluated_at": "2026-11-09T19:26:01Z",
-  "events": [
-   {
-    "timestamp": "2026-11-05T13:40:25Z",
-    "type": "fixed"
-   }
-  ],
-  "severity_status": "not_assigned"
- },
- "published": "2026-11-05T13:40:25Z",
- "modified": "2026-12-29T15:40:41Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-ZW80094.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-ZW80094.json"
   },
   {
    "type": "WEB",
@@ -135,6 +60,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-25032"
   }
  ],
- "related": [],
- "credits": []
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }

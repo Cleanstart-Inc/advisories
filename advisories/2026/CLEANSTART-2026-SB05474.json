@@ -1,29 +1,15 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-SB05474",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-17T11:38:28Z",
+ "upstream": [
+  "CVE-2026-39831"
+ ],
+ "summary": "CVE-2026-39831 fixed in vault",
+ "details": "CleanStart has released a fix for CVE-2026-39831 in vault. Upgrade vault to 1.19.5-r6 or later on the 1.19 line, 1.20.4-r5 or later on the 1.20 line, 1.21.4-r5 or later on the 1.21 line, or 2.0.0-r1 or later on the 2.0 line. See the references for a description of the vulnerability.",
  "affected": [
   {
-   "database_specific": {
-    "branch_split": true,
-    "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
-    },
-    "derivation": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.19.5-r6, 1.20.4-r5, 1.21.4-r5, 2.0.0-r1",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
    "package": {
     "ecosystem": "CleanStart",
     "name": "vault",
@@ -74,24 +60,16 @@
      ],
      "type": "ECOSYSTEM"
     }
-   ]
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
   }
  ],
- "credits": [],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
-  "severity_status": "not_assigned"
- },
- "details": "shipped vault is covered by the aports secdb union (main/community/triam); fixed at 1.19.5-r6, 1.20.4-r5, 1.21.4-r5, 2.0.0-r1",
- "id": "CLEANSTART-2026-SB05474",
- "modified": "2026-12-29T15:40:41Z",
- "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-SB05474.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-SB05474.json"
   },
   {
    "type": "WEB",
@@ -102,10 +80,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39831"
   }
  ],
- "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-39831 applied in: vault 1.19.5-r6",
- "upstream": [
-  "CVE-2026-39831"
- ]
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }

@@ -1,29 +1,15 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-JF46730",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-17T11:38:28Z",
+ "upstream": [
+  "CVE-2026-97045"
+ ],
+ "summary": "CVE-2026-97045 fixed in kedacore-http-add-on",
+ "details": "CleanStart has released a fix for CVE-2026-97045 in kedacore-http-add-on. Upgrade kedacore-http-add-on to 0.12.2-r1 or later on the 0.12 line, 0.13.0-r1 or later on the 0.13 line, 0.14.0-r1 or later on the 0.14 line, 0.15.0-r3 or later on the 0.15 line, or 0.16.0-r1 or later on the 0.16 line. See the references for a description of the vulnerability.",
  "affected": [
   {
-   "database_specific": {
-    "branch_split": true,
-    "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
-    },
-    "derivation": "shipped kedacore-http-add-on is covered by the aports secdb union (main/community/triam); fixed at 0.12.2-r1, 0.13.0-r1, 0.14.0-r1, 0.15.0-r3, 0.16.0-r1",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
    "package": {
     "ecosystem": "CleanStart",
     "name": "kedacore-http-add-on",
@@ -85,24 +71,16 @@
      ],
      "type": "ECOSYSTEM"
     }
-   ]
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
   }
  ],
- "credits": [],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
-  "severity_status": "not_assigned"
- },
- "details": "shipped kedacore-http-add-on is covered by the aports secdb union (main/community/triam); fixed at 0.12.2-r1, 0.13.0-r1, 0.14.0-r1, 0.15.0-r3, 0.16.0-r1",
- "id": "CLEANSTART-2026-JF46730",
- "modified": "2026-12-29T15:40:41Z",
- "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-JF46730.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-JF46730.json"
   },
   {
    "type": "WEB",
@@ -113,10 +91,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97045"
   }
  ],
- "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-97045 applied in: kedacore-http-add-on 0.12.2-r1",
- "upstream": [
-  "CVE-2026-97045"
- ]
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }

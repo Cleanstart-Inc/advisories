@@ -1,49 +1,29 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-IO60966",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-17T11:38:28Z",
  "upstream": [
   "CVE-2026-108106"
  ],
- "summary": "CVE-2026-108106 in solr \u2014 CleanStart position: under_investigation",
- "details": "no fix version in our recipes and the scan carries no usable range; the pinned DB holds no NVD range naming solr (it names snappy-java)",
+ "summary": "CVE-2026-108106 in solr is under investigation",
+ "details": "CleanStart is investigating whether solr is affected by CVE-2026-108106. See the references for a description of the vulnerability.",
+ "severity": [
+  {
+   "type": "CVSS_V3",
+   "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  },
+  {
+   "type": "CVSS_V4",
+   "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+  }
+ ],
  "affected": [
   {
    "package": {
-    "name": "solr",
     "ecosystem": "CleanStart",
+    "name": "solr",
     "purl": "pkg:apk/cleanstart/solr?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
-   },
-   "database_specific": {
-    "status": "under_investigation",
-    "derivation": "no fix version in our recipes and the scan carries no usable range; the pinned DB holds no NVD range naming solr (it names snappy-java)",
-    "shipped_version": "10.0.0-r16",
-    "severity": "HIGH",
-    "source": "none",
-    "component_location": {
-     "paths": [
-      "/lib/apk/db/installed"
-     ],
-     "source": "grype artifact.locations[].path"
-    },
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "scan",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: no row for solr@10.0.0-r16 in the index observations",
-      "is_public_surface": "not supplied: no row for solr@10.0.0-r16 in the index observations"
-     }
-    },
-    "cleanstart": {
-     "applies_to_subpackages": true
-    },
-    "scan_completeness": {
-     "state": "COMPLETE",
-     "basis": "complete=true",
-     "skipped": null,
-     "accepted_by": null
-    }
    },
    "ranges": [
     {
@@ -67,30 +47,29 @@
       "component_purl": "pkg:apk/solr"
      }
     ]
+   },
+   "database_specific": {
+    "status": "under_investigation",
+    "severity": "HIGH"
    }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-IO60966.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/CVE-2026-108106"
+  },
+  {
+   "type": "WEB",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108106"
   }
  ],
  "database_specific": {
   "cleanstart_status": "under_investigation",
-  "generated_by": "advisory-gen.py",
-  "generated_via": "scan",
-  "aliased_from": [
-   "CLEANSTART-2026-IO60966",
-   "CLEANSTART-2026-JM20439"
-  ],
-  "triage": "REFUSED_RANGE_ABSENT",
-  "triage_code": "TRIAGE-0010",
-  "evaluated_at": "2026-12-18T19:31:03Z",
-  "events": [
-   {
-    "timestamp": "2026-12-17T11:38:28Z",
-    "type": "fixed"
-   },
-   {
-    "timestamp": "2026-12-18T19:31:03Z",
-    "type": "detection"
-   }
-  ],
   "severity_scorers": [
    {
     "type": "CVSS_V3",
@@ -103,33 +82,5 @@
     "scorer": "disclosure@vulncheck.com"
    }
   ]
- },
- "published": "2026-12-17T11:38:28Z",
- "modified": "2026-12-29T15:40:41Z",
- "references": [
-  {
-   "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-IO60966.json"
-  },
-  {
-   "type": "WEB",
-   "url": "https://osv.dev/vulnerability/CVE-2026-108106"
-  },
-  {
-   "type": "WEB",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108106"
-  }
- ],
- "related": [],
- "credits": [],
- "severity": [
-  {
-   "type": "CVSS_V3",
-   "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
-  },
-  {
-   "type": "CVSS_V4",
-   "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-  }
- ]
+ }
 }

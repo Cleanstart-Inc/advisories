@@ -1,17 +1,19 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-MW15428",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-17T11:38:28Z",
  "upstream": [
   "GHSA-jp47-57pp-4qpp",
   "CVE-2026-142446"
  ],
- "summary": "GHSA-jp47-57pp-4qpp in a dependency vendored into solr \u2014 CleanStart position: fixed",
- "details": "shipped solr 10.0.0-r16 is fixed for CVE-2026-142446 under the release-line ranges our recipes give solr (the aports secdb union); the scan reported GHSA-jp47-57pp-4qpp against the vendored netty-handler 4.2.17.Final",
+ "summary": "GHSA-jp47-57pp-4qpp, CVE-2026-142446 fixed in solr and io.netty:netty-handler",
+ "details": "CleanStart has released a fix for GHSA-jp47-57pp-4qpp, CVE-2026-142446 in solr and io.netty:netty-handler. Upgrade solr to 9.10.1-r15 or later on the 9.10 line, 9.11.0-r4 or later on the 9.11 line, or 10.0.0-r16 or later on the 10.0 line. Upgrade io.netty:netty-handler to 4.2.19.Final or later. See the references for a description of the vulnerability.",
  "affected": [
   {
    "package": {
-    "name": "solr",
     "ecosystem": "CleanStart",
+    "name": "solr",
     "purl": "pkg:apk/cleanstart/solr?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
    },
    "ranges": [
@@ -49,38 +51,6 @@
      ]
     }
    ],
-   "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped solr 10.0.0-r16 is fixed for CVE-2026-142446 under the release-line ranges our recipes give solr (the aports secdb union); the scan reported GHSA-jp47-57pp-4qpp against the vendored netty-handler 4.2.17.Final",
-    "shipped_version": "10.0.0-r16",
-    "vendored_component": "netty-handler 4.2.17.Final",
-    "source": "aports-secdb",
-    "component_location": {
-     "paths": [
-      "/usr/share/java/solr/server/solr-webapp/webapp/WEB-INF/lib/netty-handler-4.2.17.Final.jar"
-     ],
-     "source": "grype artifact.locations[].path"
-    },
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "language-layer",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: no row for solr@10.0.0-r16 in the index observations",
-      "is_public_surface": "not supplied: no row for solr@10.0.0-r16 in the index observations"
-     }
-    },
-    "cleanstart": {
-     "applies_to_subpackages": true
-    },
-    "scan_completeness": {
-     "state": "COMPLETE",
-     "basis": "complete=true",
-     "skipped": null,
-     "accepted_by": null
-    }
-   },
    "ecosystem_specific": {
     "components": [
      {
@@ -93,12 +63,15 @@
       "component_purl": "pkg:apk/solr"
      }
     ]
+   },
+   "database_specific": {
+    "status": "fixed"
    }
   },
   {
    "package": {
-    "name": "io.netty:netty-handler",
     "ecosystem": "Maven",
+    "name": "io.netty:netty-handler",
     "purl": "pkg:maven/io.netty/netty-handler"
    },
    "ranges": [
@@ -114,30 +87,6 @@
      ]
     }
    ],
-   "database_specific": {
-    "status": "under_investigation",
-    "derivation": "ADV-723 companion entry: the VENDORED component in its own ecosystem. The record remains keyed on the apk owner (ADV-465 Part B); this entry exists so a scanner matching the bundled component can resolve the same advisory.",
-    "shipped_version": "4.2.17.Final",
-    "vendored_inside": "solr",
-    "source": "language-layer-companion",
-    "range_source": "scanner fix version 4.2.19.Final",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "language-layer",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "scan_completeness": {
-     "state": "COMPLETE",
-     "basis": "complete=true",
-     "skipped": null,
-     "accepted_by": null
-    }
-   },
    "ecosystem_specific": {
     "components": [
      {
@@ -146,72 +95,26 @@
       "component_name": "io.netty:netty-handler",
       "component_version": "4.2.17.Final",
       "component_type": "maven",
-      "component_location": "",
       "component_purl": "pkg:maven/io.netty/netty-handler"
      }
     ]
+   },
+   "database_specific": {
+    "status": "under_investigation"
    }
   }
  ],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "advisory-gen.py",
-  "generated_via": "language-layer",
-  "language_evidence": [
-   {
-    "scan_id": "GHSA-jp47-57pp-4qpp",
-    "module": "netty-handler",
-    "module_version": "4.2.17.Final"
-   }
-  ],
-  "scan_conflict": {
-   "secfix": "10.0.0-r16",
-   "shipped_version": "10.0.0-r16",
-   "cve": "CVE-2026-142446",
-   "scan_id": "GHSA-jp47-57pp-4qpp",
-   "module": "netty-handler",
-   "module_version": "4.2.17.Final",
-   "scan_constraint": null,
-   "scan_fix_versions": [
-    "4.2.19.Final"
-   ],
-   "note": "our secfixes say fixed; the scan still matched the vendored module inside its own advisory range -- review the secfix"
-  },
-  "registry": {
-   "reused_id": "CLEANSTART-2026-MW15428",
-   "minted_would_have_been": "CLEANSTART-2026-UR37242"
-  },
-  "triage": "FIXED_BY_OUR_PATCH",
-  "triage_code": "TRIAGE-0002",
-  "evaluated_at": "2026-12-28T11:40:24Z",
-  "events": [
-   {
-    "timestamp": "2026-12-17T11:38:28Z",
-    "type": "fixed"
-   },
-   {
-    "timestamp": "2026-12-18T19:31:03Z",
-    "type": "detection"
-   },
-   {
-    "timestamp": "2026-12-28T11:40:24Z",
-    "type": "fixed"
-   }
-  ],
-  "severity_status": "not_assigned"
- },
- "published": "2026-12-17T11:38:28Z",
- "modified": "2026-12-29T15:40:41Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-MW15428.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-MW15428.json"
   },
   {
    "type": "WEB",
    "url": "https://osv.dev/vulnerability/GHSA-jp47-57pp-4qpp"
   }
  ],
- "related": [],
- "credits": []
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }

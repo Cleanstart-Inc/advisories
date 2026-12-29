@@ -1,16 +1,18 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-PS28832",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-23T14:10:22Z",
  "upstream": [
   "CVE-2026-147431"
  ],
- "summary": "Security fix for CVE-2026-147431 applied in: wso2am 4.7.0-r10",
- "details": "shipped wso2am is covered by the aports secdb union (main/community/triam); fixed at 4.7.0-r10",
+ "summary": "CVE-2026-147431 fixed in wso2am",
+ "details": "CleanStart has released a fix for CVE-2026-147431 in wso2am. Upgrade wso2am to 4.7.0-r10 or later. See the references for a description of the vulnerability.",
  "affected": [
   {
    "package": {
-    "name": "wso2am",
     "ecosystem": "CleanStart",
+    "name": "wso2am",
     "purl": "pkg:apk/cleanstart/wso2am"
    },
    "ranges": [
@@ -27,42 +29,14 @@
     }
    ],
    "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped wso2am is covered by the aports secdb union (main/community/triam); fixed at 4.7.0-r10",
-    "shipped_version": null,
-    "severity": null,
-    "source": "aports-secdb",
-    "branch_split": false,
-    "component_location": {
-     "paths": [],
-     "source": null,
-     "reason": "carried from the aports secdb union, not a scan finding"
-    },
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    }
+    "status": "fixed"
    }
   }
  ],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
-  "severity_status": "not_assigned"
- },
- "modified": "2026-12-29T15:40:41Z",
- "published": "2026-12-23T14:10:22Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-PS28832.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-PS28832.json"
   },
   {
    "type": "WEB",
@@ -73,6 +47,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147431"
   }
  ],
- "related": [],
- "credits": []
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }

@@ -1,17 +1,19 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-UH49631",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-18T18:08:04Z",
  "upstream": [
   "GHSA-wvjw-39xc-4jxc",
   "CVE-2026-142546"
  ],
- "summary": "GHSA-wvjw-39xc-4jxc in a dependency vendored into solr \u2014 CleanStart position: affected",
- "details": "shipped solr 10.0.0-r16 is affected for CVE-2026-142546 under the release-line ranges our recipes give solr (the aports secdb union); the scan reported GHSA-wvjw-39xc-4jxc against the vendored jackson-databind 2.22.4",
+ "summary": "GHSA-wvjw-39xc-4jxc, CVE-2026-142546 affects solr and com.fasterxml.jackson.core:jackson-databind",
+ "details": "GHSA-wvjw-39xc-4jxc, CVE-2026-142546 affects solr and com.fasterxml.jackson.core:jackson-databind. Upgrade solr to 9.10.1-r16 or later on the 9.10 line, 9.11.0-r5 or later on the 9.11 line, 10.0.0-r17 or later on the 10.0 line, or 10.1.0-r2 or later on the 10.1 line. Upgrade com.fasterxml.jackson.core:jackson-databind to 2.23.1 or later. See the references for a description of the vulnerability.",
  "affected": [
   {
    "package": {
-    "name": "solr",
     "ecosystem": "CleanStart",
+    "name": "solr",
     "purl": "pkg:apk/cleanstart/solr?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
    },
    "ranges": [
@@ -60,39 +62,6 @@
      ]
     }
    ],
-   "database_specific": {
-    "status": "affected",
-    "derivation": "shipped solr 10.0.0-r16 is affected for CVE-2026-142546 under the release-line ranges our recipes give solr (the aports secdb union); the scan reported GHSA-wvjw-39xc-4jxc against the vendored jackson-databind 2.22.4",
-    "shipped_version": "10.0.0-r16",
-    "vendored_component": "jackson-databind 2.22.4",
-    "source": "aports-secdb",
-    "component_location": {
-     "paths": [
-      "/usr/share/java/solr/server/solr-webapp/webapp/WEB-INF/lib/jackson-databind-2.22.4.jar"
-     ],
-     "source": "grype artifact.locations[].path"
-    },
-    "remediation": "rebuild solr at 10.0.0-r17 or later",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "language-layer",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: no row for solr@10.0.0-r16 in the index observations",
-      "is_public_surface": "not supplied: no row for solr@10.0.0-r16 in the index observations"
-     }
-    },
-    "cleanstart": {
-     "applies_to_subpackages": true
-    },
-    "scan_completeness": {
-     "state": "COMPLETE",
-     "basis": "complete=true",
-     "skipped": null,
-     "accepted_by": null
-    }
-   },
    "ecosystem_specific": {
     "components": [
      {
@@ -105,12 +74,15 @@
       "component_purl": "pkg:apk/solr"
      }
     ]
+   },
+   "database_specific": {
+    "status": "affected"
    }
   },
   {
    "package": {
-    "name": "com.fasterxml.jackson.core:jackson-databind",
     "ecosystem": "Maven",
+    "name": "com.fasterxml.jackson.core:jackson-databind",
     "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
    },
    "ranges": [
@@ -126,49 +98,6 @@
      ]
     }
    ],
-   "database_specific": {
-    "status": "under_investigation",
-    "derivation": "ADV-723 companion entry: the VENDORED component in its own ecosystem. The record remains keyed on the apk owner (ADV-465 Part B); this entry exists so a scanner matching the bundled component can resolve the same advisory.",
-    "shipped_version": "2.22.4",
-    "vendored_inside": "solr",
-    "source": "language-layer-companion",
-    "range_source": "scanner fix version 2.23.1",
-    "lockstep_candidates": [
-     {
-      "package": "com.fasterxml.jackson.core:jackson-core",
-      "version": "2.22.4"
-     },
-     {
-      "package": "com.fasterxml.jackson.dataformat:jackson-dataformat-cbor",
-      "version": "2.22.4"
-     },
-     {
-      "package": "com.fasterxml.jackson.dataformat:jackson-dataformat-smile",
-      "version": "2.22.4"
-     },
-     {
-      "package": "com.fasterxml.jackson.module:jackson-module-jakarta-xmlbind-annotations",
-      "version": "2.22.4"
-     }
-    ],
-    "lockstep_note": "ADV-1642: other components from the same release train, currently at the SAME version as this one -- a version-consistency signal, never a claim that any of them is affected or that leaving one behind will cause a failure.",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "language-layer",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "scan_completeness": {
-     "state": "COMPLETE",
-     "basis": "complete=true",
-     "skipped": null,
-     "accepted_by": null
-    }
-   },
    "ecosystem_specific": {
     "components": [
      {
@@ -177,59 +106,26 @@
       "component_name": "com.fasterxml.jackson.core:jackson-databind",
       "component_version": "2.22.4",
       "component_type": "maven",
-      "component_location": "",
       "component_purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
      }
     ]
+   },
+   "database_specific": {
+    "status": "under_investigation"
    }
   }
  ],
- "database_specific": {
-  "cleanstart_status": "affected",
-  "generated_by": "advisory-gen.py",
-  "generated_via": "language-layer",
-  "language_evidence": [
-   {
-    "scan_id": "GHSA-wvjw-39xc-4jxc",
-    "module": "jackson-databind",
-    "module_version": "2.22.4"
-   }
-  ],
-  "registry": {
-   "reused_id": "CLEANSTART-2026-UH49631",
-   "minted_would_have_been": "CLEANSTART-2026-HD56484"
-  },
-  "triage": "STILL_AFFECTED_FIX_NOT_SHIPPED",
-  "triage_code": "TRIAGE-0004",
-  "evaluated_at": "2026-12-28T11:40:24Z",
-  "events": [
-   {
-    "timestamp": "2026-12-18T18:08:04Z",
-    "type": "fixed"
-   },
-   {
-    "timestamp": "2026-12-18T19:31:03Z",
-    "type": "detection"
-   },
-   {
-    "timestamp": "2026-12-28T11:40:24Z",
-    "type": "true-positive-determination"
-   }
-  ],
-  "severity_status": "not_assigned"
- },
- "published": "2026-12-18T18:08:04Z",
- "modified": "2026-12-29T15:40:41Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-UH49631.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-UH49631.json"
   },
   {
    "type": "WEB",
    "url": "https://osv.dev/vulnerability/GHSA-wvjw-39xc-4jxc"
   }
  ],
- "related": [],
- "credits": []
+ "database_specific": {
+  "cleanstart_status": "affected"
+ }
 }

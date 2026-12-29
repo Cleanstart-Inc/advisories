@@ -1,16 +1,18 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-NF30057",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-24T20:10:20Z",
  "upstream": [
   "CVE-2026-1229"
  ],
- "summary": "Security fix for CVE-2026-1229 applied in: actions-runner-controller-fips 0.13.0-r2",
- "details": "shipped actions-runner-controller-fips is covered by the aports secdb union (main/community/triam); fixed at 0.13.0-r2",
+ "summary": "CVE-2026-1229 fixed in actions-runner-controller-fips",
+ "details": "CleanStart has released a fix for CVE-2026-1229 in actions-runner-controller-fips. Upgrade actions-runner-controller-fips to 0.13.0-r2 or later. See the references for a description of the vulnerability.",
  "affected": [
   {
    "package": {
-    "name": "actions-runner-controller-fips",
     "ecosystem": "CleanStart",
+    "name": "actions-runner-controller-fips",
     "purl": "pkg:apk/cleanstart/actions-runner-controller-fips"
    },
    "ranges": [
@@ -27,42 +29,14 @@
     }
    ],
    "database_specific": {
-    "status": "fixed",
-    "derivation": "shipped actions-runner-controller-fips is covered by the aports secdb union (main/community/triam); fixed at 0.13.0-r2",
-    "shipped_version": null,
-    "severity": null,
-    "source": "aports-secdb",
-    "branch_split": false,
-    "component_location": {
-     "paths": [],
-     "source": null,
-     "reason": "carried from the aports secdb union, not a scan finding"
-    },
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    }
+    "status": "fixed"
    }
   }
  ],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
-  "severity_status": "not_assigned"
- },
- "modified": "2026-12-29T15:40:41Z",
- "published": "2026-12-24T20:10:20Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-NF30057.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-NF30057.json"
   },
   {
    "type": "WEB",
@@ -73,6 +47,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-1229"
   }
  ],
- "related": [],
- "credits": []
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }

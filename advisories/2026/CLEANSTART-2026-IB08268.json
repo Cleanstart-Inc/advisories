@@ -1,29 +1,15 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-IB08268",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-23T13:21:18Z",
+ "upstream": [
+  "CVE-2026-136121"
+ ],
+ "summary": "CVE-2026-136121 fixed in nexus",
+ "details": "CleanStart has released a fix for CVE-2026-136121 in nexus. Upgrade nexus to 3.96.7-r4 or later on the 3.96 line, 3.97.4-r5 or later on the 3.97 line, 3.98.5-r4 or later on the 3.98 line, or 3.99.2-r4 or later on the 3.99 line. See the references for a description of the vulnerability.",
  "affected": [
   {
-   "database_specific": {
-    "branch_split": true,
-    "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
-    },
-    "derivation": "shipped nexus is covered by the aports secdb union (main/community/triam); fixed at 3.96.7-r4, 3.97.4-r5, 3.98.5-r4, 3.99.2-r4",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
    "package": {
     "ecosystem": "CleanStart",
     "name": "nexus",
@@ -74,24 +60,16 @@
      ],
      "type": "ECOSYSTEM"
     }
-   ]
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
   }
  ],
- "credits": [],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
-  "severity_status": "not_assigned"
- },
- "details": "shipped nexus is covered by the aports secdb union (main/community/triam); fixed at 3.96.7-r4, 3.97.4-r5, 3.98.5-r4, 3.99.2-r4",
- "id": "CLEANSTART-2026-IB08268",
- "modified": "2026-12-29T15:40:41Z",
- "published": "2026-12-23T13:21:18Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-IB08268.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-IB08268.json"
   },
   {
    "type": "WEB",
@@ -102,10 +80,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136121"
   }
  ],
- "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-136121 applied in: nexus 3.96.7-r4",
- "upstream": [
-  "CVE-2026-136121"
- ]
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }

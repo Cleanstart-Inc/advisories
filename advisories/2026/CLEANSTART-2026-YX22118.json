@@ -1,29 +1,15 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-YX22118",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-17T11:38:28Z",
+ "upstream": [
+  "CVE-2026-56850"
+ ],
+ "summary": "CVE-2026-56850 fixed in azure-functions-host",
+ "details": "CleanStart has released a fix for CVE-2026-56850 in azure-functions-host. Upgrade azure-functions-host to 4.1052.200-r5 or later on the 4.1052 line, 4.1053.100-r3 or later on the 4.1053 line, or 4.1054.200-r4 or later on the 4.1054 line. See the references for a description of the vulnerability.",
  "affected": [
   {
-   "database_specific": {
-    "branch_split": true,
-    "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
-    },
-    "derivation": "shipped azure-functions-host is covered by the aports secdb union (main/community/triam); fixed at 4.1052.200-r5, 4.1053.100-r3, 4.1054.200-r4",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
    "package": {
     "ecosystem": "CleanStart",
     "name": "azure-functions-host",
@@ -63,24 +49,16 @@
      ],
      "type": "ECOSYSTEM"
     }
-   ]
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
   }
  ],
- "credits": [],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
-  "severity_status": "not_assigned"
- },
- "details": "shipped azure-functions-host is covered by the aports secdb union (main/community/triam); fixed at 4.1052.200-r5, 4.1053.100-r3, 4.1054.200-r4",
- "id": "CLEANSTART-2026-YX22118",
- "modified": "2026-12-29T15:40:41Z",
- "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-YX22118.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-YX22118.json"
   },
   {
    "type": "WEB",
@@ -91,10 +69,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56850"
   }
  ],
- "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2026-56850 applied in: azure-functions-host 4.1052.200-r5",
- "upstream": [
-  "CVE-2026-56850"
- ]
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }

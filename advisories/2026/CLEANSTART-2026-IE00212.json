@@ -1,29 +1,15 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-IE00212",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-17T11:38:28Z",
+ "upstream": [
+  "GO-2026-7051"
+ ],
+ "summary": "GO-2026-7051 fixed in rundeck",
+ "details": "CleanStart has released a fix for GO-2026-7051 in rundeck. Upgrade rundeck to 6.0.1-r14 or later on the 6.0 line, 6.1.0-r8 or later on the 6.1 line, or 6.3.0-r5 or later on the 6.3 line. See the references for a description of the vulnerability.",
  "affected": [
   {
-   "database_specific": {
-    "branch_split": true,
-    "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
-    },
-    "derivation": "shipped rundeck is covered by the aports secdb union (main/community/triam); fixed at 6.0.1-r14, 6.1.0-r8, 6.3.0-r5",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
    "package": {
     "ecosystem": "CleanStart",
     "name": "rundeck",
@@ -63,34 +49,23 @@
      ],
      "type": "ECOSYSTEM"
     }
-   ]
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
   }
  ],
- "credits": [],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
-  "severity_status": "not_assigned"
- },
- "details": "shipped rundeck is covered by the aports secdb union (main/community/triam); fixed at 6.0.1-r14, 6.1.0-r8, 6.3.0-r5",
- "id": "CLEANSTART-2026-IE00212",
- "modified": "2026-12-29T15:40:41Z",
- "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-IE00212.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-IE00212.json"
   },
   {
    "type": "WEB",
    "url": "https://osv.dev/vulnerability/GO-2026-7051"
   }
  ],
- "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for GO-2026-7051 applied in: rundeck 6.0.1-r14",
- "upstream": [
-  "GO-2026-7051"
- ]
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }

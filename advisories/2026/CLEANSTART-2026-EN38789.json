@@ -1,49 +1,25 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-EN38789",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-11-05T02:48:29Z",
  "upstream": [
   "CVE-2025-60876"
  ],
- "summary": "CVE-2025-60876 in busybox \u2014 CleanStart position: under_investigation",
- "details": "shipped 1.38.0-r1 is past upstream's fix (<= 1.37.0) per NVD [<= 1.37.0] (NVD status: active), but the recipe for busybox 1.38.0-r1 is not in our recipe corpus, so the version is not shown to be OUR build (R1)",
+ "summary": "CVE-2025-60876 in busybox is under investigation",
+ "details": "CleanStart is investigating whether busybox is affected by CVE-2025-60876. See the references for a description of the vulnerability.",
+ "severity": [
+  {
+   "type": "CVSS_V3",
+   "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+  }
+ ],
  "affected": [
   {
    "package": {
-    "name": "busybox",
     "ecosystem": "CleanStart",
+    "name": "busybox",
     "purl": "pkg:apk/cleanstart/busybox?repository_url=https://storage.googleapis.com/cleanstart-emulation-public/clnpkgs/triam"
-   },
-   "database_specific": {
-    "status": "under_investigation",
-    "derivation": "shipped 1.38.0-r1 is past upstream's fix (<= 1.37.0) per NVD [<= 1.37.0] (NVD status: active), but the recipe for busybox 1.38.0-r1 is not in our recipe corpus, so the version is not shown to be OUR build (R1)",
-    "shipped_version": "1.38.0-r1",
-    "severity": "MEDIUM",
-    "source": "upstream-range",
-    "component_location": {
-     "paths": [
-      "/lib/apk/db/installed"
-     ],
-     "source": "grype artifact.locations[].path"
-    },
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "scan",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: no row for busybox@1.38.0-r1 in the index observations",
-      "is_public_surface": "not supplied: no row for busybox@1.38.0-r1 in the index observations"
-     }
-    },
-    "cleanstart": {
-     "applies_to_subpackages": true
-    },
-    "scan_completeness": {
-     "state": "COMPLETE",
-     "basis": "complete=true",
-     "skipped": null,
-     "accepted_by": null
-    }
    },
    "ranges": [
     {
@@ -67,47 +43,17 @@
       "component_purl": "pkg:apk/busybox"
      }
     ]
+   },
+   "database_specific": {
+    "status": "under_investigation",
+    "severity": "MEDIUM"
    }
   }
  ],
- "database_specific": {
-  "cleanstart_status": "under_investigation",
-  "generated_by": "advisory-gen.py",
-  "generated_via": "scan",
-  "aliased_from": [
-   "CLEANSTART-2026-EN38789"
-  ],
-  "triage": "REFUSED_RECIPE_ABSENT",
-  "triage_code": "TRIAGE-0009",
-  "evaluated_at": "2026-12-18T19:31:03Z",
-  "events": [
-   {
-    "timestamp": "2026-11-05T02:48:29Z",
-    "type": "detection"
-   },
-   {
-    "timestamp": "2026-11-09T19:26:01Z",
-    "type": "fixed"
-   },
-   {
-    "timestamp": "2026-12-18T19:31:03Z",
-    "type": "detection"
-   }
-  ],
-  "severity_scorers": [
-   {
-    "type": "CVSS_V3",
-    "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-    "scorer": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-   }
-  ]
- },
- "published": "2026-11-05T02:48:29Z",
- "modified": "2026-12-29T15:40:41Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-EN38789.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-EN38789.json"
   },
   {
    "type": "WEB",
@@ -118,12 +64,14 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-60876"
   }
  ],
- "related": [],
- "credits": [],
- "severity": [
-  {
-   "type": "CVSS_V3",
-   "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
-  }
- ]
+ "database_specific": {
+  "cleanstart_status": "under_investigation",
+  "severity_scorers": [
+   {
+    "type": "CVSS_V3",
+    "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+    "scorer": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+   }
+  ]
+ }
 }

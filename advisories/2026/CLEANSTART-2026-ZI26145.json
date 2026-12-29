@@ -1,29 +1,15 @@
 {
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-ZI26145",
+ "modified": "2026-12-29T15:40:41Z",
+ "published": "2026-12-17T11:38:28Z",
+ "upstream": [
+  "CVE-2022-1471"
+ ],
+ "summary": "CVE-2022-1471 fixed in cassandra-reaper-fips",
+ "details": "CleanStart has released a fix for CVE-2022-1471 in cassandra-reaper-fips. Upgrade cassandra-reaper-fips to 3.6.1-r3 or later on the 3.6 line, 3.7.1-r4 or later on the 3.7 line, or 3.8.0-r9 or later on the 3.8 line. See the references for a description of the vulnerability.",
  "affected": [
   {
-   "database_specific": {
-    "branch_split": true,
-    "component_location": {
-     "paths": [],
-     "reason": "carried from the aports secdb union, not a scan finding",
-     "source": null
-    },
-    "derivation": "shipped cassandra-reaper-fips is covered by the aports secdb union (main/community/triam); fixed at 3.6.1-r3, 3.7.1-r4, 3.8.0-r9",
-    "provenance": {
-     "determined_by": "scan",
-     "generated_via": "aports-secdb",
-     "index_sha256": null,
-     "is_public_surface": null,
-     "unsupplied": {
-      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
-      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
-     }
-    },
-    "severity": null,
-    "shipped_version": null,
-    "source": "aports-secdb",
-    "status": "fixed"
-   },
    "package": {
     "ecosystem": "CleanStart",
     "name": "cassandra-reaper-fips",
@@ -63,24 +49,16 @@
      ],
      "type": "ECOSYSTEM"
     }
-   ]
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
   }
  ],
- "credits": [],
- "database_specific": {
-  "cleanstart_status": "fixed",
-  "generated_by": "legacy-secdb-to-osv.py",
-  "generated_via": "aports-secdb",
-  "severity_status": "not_assigned"
- },
- "details": "shipped cassandra-reaper-fips is covered by the aports secdb union (main/community/triam); fixed at 3.6.1-r3, 3.7.1-r4, 3.8.0-r9",
- "id": "CLEANSTART-2026-ZI26145",
- "modified": "2026-12-29T15:40:41Z",
- "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-ZI26145.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-ZI26145.json"
   },
   {
    "type": "WEB",
@@ -91,10 +69,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1471"
   }
  ],
- "related": [],
- "schema_version": "1.9.2",
- "summary": "Security fix for CVE-2022-1471 applied in: cassandra-reaper-fips 3.6.1-r3",
- "upstream": [
-  "CVE-2022-1471"
- ]
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
 }
