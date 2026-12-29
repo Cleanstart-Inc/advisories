@@ -1,9 +1,10 @@
 {
  "@context": "https://openvex.dev/ns/v0.2.0",
- "@id": "https://github.com/biswajitde/advisories/blob/main/vex/ct2-s2-rebuild-20261201T100027Z-dev-arm64.openvex.json",
+ "@id": "https://github.com/Cleanstart-Inc/advisories/blob/main/vex/ct2-s2-rebuild-20261201T100027Z-dev-arm64.openvex.json",
  "author": "CleanStart ADVISORY emulation pipeline",
  "timestamp": "2026-12-01T10:07:50Z",
- "version": 1,
+ "last_updated": "2026-12-29T18:19:01Z",
+ "version": 2,
  "customer_context": "Internet reachability, likely exploitability and the PAIN N-rating are customer context, not asserted.",
  "statements": [
   {
