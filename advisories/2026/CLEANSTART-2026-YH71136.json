@@ -67,12 +67,12 @@
  },
  "details": "shipped curl is covered by the aports secdb union (main/community/triam); fixed at 8.15.0-r0; our recipe also claims 8.14.1-r1, which NVD does not support and no patch shows, so that line stays reported (ADV-1721)",
  "id": "CLEANSTART-2026-YH71136",
- "modified": "2026-12-26T20:08:33Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-YH71136.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-YH71136.json"
   },
   {
    "type": "WEB",

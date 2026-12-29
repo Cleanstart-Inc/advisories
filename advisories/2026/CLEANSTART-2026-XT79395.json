@@ -75,12 +75,12 @@
  },
  "details": "shipped sealed-secrets is covered by the aports secdb union (main/community/triam); fixed at 0.35.0-r6, 0.36.6-r4, 0.37.0-r2",
  "id": "CLEANSTART-2026-XT79395",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-XT79395.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-XT79395.json"
   },
   {
    "type": "WEB",

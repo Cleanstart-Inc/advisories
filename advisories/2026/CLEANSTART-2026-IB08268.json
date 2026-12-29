@@ -86,12 +86,12 @@
  },
  "details": "shipped nexus is covered by the aports secdb union (main/community/triam); fixed at 3.96.7-r4, 3.97.4-r5, 3.98.5-r4, 3.99.2-r4",
  "id": "CLEANSTART-2026-IB08268",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-23T13:21:18Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-IB08268.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-IB08268.json"
   },
   {
    "type": "WEB",

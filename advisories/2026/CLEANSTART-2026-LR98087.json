@@ -86,12 +86,12 @@
  },
  "details": "shipped sonarqube is covered by the aports secdb union (main/community/triam); fixed at 26.3.0.120487-r9, 26.7.0.124771-r11, 26.8.0.126808-r6, 26.11.0.134175-r1",
  "id": "CLEANSTART-2026-LR98087",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-LR98087.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-LR98087.json"
   },
   {
    "type": "WEB",

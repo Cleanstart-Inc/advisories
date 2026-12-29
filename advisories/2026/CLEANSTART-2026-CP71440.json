@@ -86,12 +86,12 @@
  },
  "details": "shipped kyverno-policy-reporter-fips is covered by the aports secdb union (main/community/triam); fixed at 3.3.3-r5, 3.4.2-r5, 3.5.0-r5, 3.7.3-r2",
  "id": "CLEANSTART-2026-CP71440",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-CP71440.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-CP71440.json"
   },
   {
    "type": "WEB",

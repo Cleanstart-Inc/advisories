@@ -64,12 +64,12 @@
  },
  "details": "shipped airflow-3 is covered by the aports secdb union (main/community/triam); fixed at 3.1.8-r0, 3.2.0-r0",
  "id": "CLEANSTART-2026-WE67170",
- "modified": "2026-12-24T10:21:15Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-WE67170.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-WE67170.json"
   },
   {
    "type": "WEB",

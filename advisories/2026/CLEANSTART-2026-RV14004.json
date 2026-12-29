@@ -154,11 +154,11 @@
   }
  },
  "published": "2026-11-05T13:40:25Z",
- "modified": "2026-11-05T18:16:19Z",
+ "modified": "2026-12-29T15:40:41Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/biswajitde/advisories/tree/main/advisories/2026/CLEANSTART-2026-RV14004.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-RV14004.json"
   },
   {
    "type": "WEB",

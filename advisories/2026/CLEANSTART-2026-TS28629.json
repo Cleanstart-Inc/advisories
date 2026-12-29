@@ -57,12 +57,12 @@
   "generated_via": "aports-secdb",
   "severity_status": "not_assigned"
  },
- "modified": "2026-12-27T11:20:40Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-27T11:20:40Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-TS28629.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-TS28629.json"
   },
   {
    "type": "WEB",

@@ -146,11 +146,11 @@
   "severity_status": "not_assigned"
  },
  "published": "2026-11-10T16:11:24Z",
- "modified": "2026-11-21T18:45:30Z",
+ "modified": "2026-12-29T15:40:41Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/biswajitde/advisories/tree/main/advisories/2026/CLEANSTART-2026-AR52728.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-AR52728.json"
   },
   {
    "type": "WEB",

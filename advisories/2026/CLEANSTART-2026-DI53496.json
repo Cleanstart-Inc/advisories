@@ -97,12 +97,12 @@
  },
  "details": "shipped prometheus-operator is covered by the aports secdb union (main/community/triam); fixed at 0.69.1-r3, 0.88.1-r1, 0.89.0-r2, 0.90.1-r1, 0.91.0-r1",
  "id": "CLEANSTART-2026-DI53496",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-DI53496.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-DI53496.json"
   },
   {
    "type": "WEB",

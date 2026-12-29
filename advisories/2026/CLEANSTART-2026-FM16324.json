@@ -53,12 +53,12 @@
  },
  "details": "shipped gitlab-ce is covered by the aports secdb union (main/community/triam); fixed at 19.3.4-r4",
  "id": "CLEANSTART-2026-FM16324",
- "modified": "2026-12-25T08:09:22Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-18T12:50:05Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-FM16324.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-FM16324.json"
   },
   {
    "type": "WEB",

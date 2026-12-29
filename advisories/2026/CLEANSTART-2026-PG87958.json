@@ -108,12 +108,12 @@
  },
  "details": "shipped terragrunt-fips is covered by the aports secdb union (main/community/triam); fixed at 0.95.1-r4, 0.96.1-r4, 0.97.2-r6, 0.98.0-r6, 0.99.5-r1, 1.0.1-r1",
  "id": "CLEANSTART-2026-PG87958",
- "modified": "2026-12-25T08:09:22Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-PG87958.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-PG87958.json"
   },
   {
    "type": "WEB",

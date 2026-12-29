@@ -64,12 +64,12 @@
  },
  "details": "shipped rabbitmq-messaging-topology-operator is covered by the aports secdb union (main/community/triam); fixed at 1.17.4-r5, 1.18.3-r8",
  "id": "CLEANSTART-2026-AU67196",
- "modified": "2026-12-25T08:09:22Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-17T19:03:41Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-AU67196.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-AU67196.json"
   },
   {
    "type": "WEB",

@@ -86,12 +86,12 @@
  },
  "details": "shipped elasticsearch is covered by the aports secdb union (main/community/triam); fixed at 9.2.8-r13, 9.3.8-r19, 9.4.10-r1, 9.5.7-r1",
  "id": "CLEANSTART-2026-CR93543",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-17T15:03:51Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-CR93543.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-CR93543.json"
   },
   {
    "type": "WEB",

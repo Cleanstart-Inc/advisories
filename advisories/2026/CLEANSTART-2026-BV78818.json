@@ -86,12 +86,12 @@
  },
  "details": "shipped kafka is covered by the aports secdb union (main/community/triam); fixed at 4.0.2-r7, 4.1.2-r6, 4.2.0-r5, 4.3.1-r6",
  "id": "CLEANSTART-2026-BV78818",
- "modified": "2026-12-24T06:18:00Z",
+ "modified": "2026-12-29T15:40:41Z",
  "published": "2026-12-17T11:38:28Z",
  "references": [
   {
    "type": "ADVISORY",
-   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-BV78818.json"
+   "url": "https://github.com/Cleanstart-Inc/advisories/tree/main/advisories/2026/CLEANSTART-2026-BV78818.json"
   },
   {
    "type": "WEB",
