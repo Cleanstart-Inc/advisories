@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-RR00584",
+ "modified": "2026-12-30T05:41:16Z",
+ "published": "2026-12-30T05:41:16Z",
+ "upstream": [
+  "GHSA-g3pw-h497-xqr9"
+ ],
+ "summary": "GHSA-g3pw-h497-xqr9 fixed in gitlab-shell",
+ "details": "CleanStart has released a fix for GHSA-g3pw-h497-xqr9 in gitlab-shell. Upgrade gitlab-shell to 14.56.1-r2 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "gitlab-shell",
+    "purl": "pkg:apk/cleanstart/gitlab-shell"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "14.56.1-r2"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-RR00584.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/GHSA-g3pw-h497-xqr9"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}

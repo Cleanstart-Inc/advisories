@@ -1,0 +1,60 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-QP07468",
+ "modified": "2026-12-30T05:41:16Z",
+ "published": "2026-12-30T05:41:16Z",
+ "upstream": [
+  "GHSA-c8wq-grc8-qgrw"
+ ],
+ "summary": "GHSA-c8wq-grc8-qgrw fixed in gitlab-shell",
+ "details": "CleanStart has released a fix for GHSA-c8wq-grc8-qgrw in gitlab-shell. Upgrade gitlab-shell to 14.56.1-r2 or later on the 14.56 line, or 14.58.0-r1 or later on the 14.58 line. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "gitlab-shell",
+    "purl": "pkg:apk/cleanstart/gitlab-shell"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "14.56.1-r2"
+      }
+     ]
+    },
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "14.57_alpha"
+      },
+      {
+       "fixed": "14.58.0-r1"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-QP07468.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/GHSA-c8wq-grc8-qgrw"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}

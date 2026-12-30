@@ -1,0 +1,53 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-HF18606",
+ "modified": "2026-12-30T05:41:16Z",
+ "published": "2026-12-30T05:41:16Z",
+ "upstream": [
+  "CVE-2026-55766"
+ ],
+ "summary": "CVE-2026-55766 fixed in moodle",
+ "details": "CleanStart has released a fix for CVE-2026-55766 in moodle. Upgrade moodle to 5.3.2-r1 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "moodle",
+    "purl": "pkg:apk/cleanstart/moodle"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "5.3.2-r1"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-HF18606.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/CVE-2026-55766"
+  },
+  {
+   "type": "WEB",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55766"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}
