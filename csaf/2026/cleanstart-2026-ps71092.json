@@ -103,17 +103,17 @@
   "product_tree": {
     "full_product_names": [
       {
-        "name": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1044-jar@sha256:5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6",
+        "name": "pkg:oci/ct2-adv1044-jar@sha256%3A5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6",
         "product_id": "CSAFPID-IMG-520d1c20edb7",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-adv1044-jar@sha256%3A5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6?repository_url=us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation"
+          "purl": "pkg:oci/ct2-adv1044-jar@sha256%3A5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6"
         }
       },
       {
-        "name": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1037-findgrp@sha256:e6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
+        "name": "pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
         "product_id": "CSAFPID-IMG-570812731bb7",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a?repository_url=us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation"
+          "purl": "pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a"
         }
       },
       {
@@ -181,7 +181,7 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "ssl_client 1.38.0-r4 in us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1037-findgrp@sha256:e6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
+          "name": "ssl_client 1.38.0-r4 in pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
           "product_id": "CSAFPID-REL-23028d615d11"
         },
         "product_reference": "CSAFPID-PKG-0f1b8cea1eba",
@@ -190,7 +190,7 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "busybox 1.38.0-r4 in us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1037-findgrp@sha256:e6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
+          "name": "busybox 1.38.0-r4 in pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
           "product_id": "CSAFPID-REL-9eb0d72f94f8"
         },
         "product_reference": "CSAFPID-PKG-37ab9c69390a",
@@ -199,7 +199,7 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "busybox 1.38.0-r4 in us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1044-jar@sha256:5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6",
+          "name": "busybox 1.38.0-r4 in pkg:oci/ct2-adv1044-jar@sha256%3A5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6",
           "product_id": "CSAFPID-REL-bb8ce4f8bf05"
         },
         "product_reference": "CSAFPID-PKG-37ab9c69390a",
@@ -208,7 +208,7 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "busybox-extras 1.38.0-r4 in us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1037-findgrp@sha256:e6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
+          "name": "busybox-extras 1.38.0-r4 in pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
           "product_id": "CSAFPID-REL-da748cfa1498"
         },
         "product_reference": "CSAFPID-PKG-cda33c1c7894",
@@ -228,7 +228,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2021-42386: fixed in 1.34.0-r0; shipped 1.38.0-r1; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE | fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+          "text": "CVE-2021-42386: Fixed in 1.34.0-r0; this image ships 1.38.0-r1. Fixed by a CleanStart patch. Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
           "title": "CleanStart position"
         }
       ],
@@ -245,7 +245,7 @@
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
+          "details": "Fixed in the build shipped in this image.",
           "product_ids": [
             "CSAFPID-REL-0743443d83f3",
             "CSAFPID-REL-21408cb3420c",

@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-147416: upstream_fix=10.0.0-r18,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; scan_completeness=COMPLETE",
+          "text": "CVE-2026-147416: Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
           "title": "CleanStart position"
         }
       ],

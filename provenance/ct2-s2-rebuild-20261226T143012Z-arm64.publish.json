@@ -1,6 +1,4 @@
 {
- "current": "ct2-s2-rebuild-arm64",
- "latest": "latest-arm64.openvex.json",
  "records": [
   "CLEANSTART-2026-AB36718",
   "CLEANSTART-2026-BR96791",
@@ -35,7 +33,6 @@
   "CLEANSTART-2026-YG17501",
   "CLEANSTART-2026-ZW80094"
  ],
- "run": "ct2-s2-rebuild-20261226T143012Z-arm64",
  "scan_recorded_at": "2026-12-26T14:30:21Z",
  "schema": "cleanstart-publish-claim/1"
 }

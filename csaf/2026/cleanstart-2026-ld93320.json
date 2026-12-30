@@ -38,10 +38,10 @@
   "product_tree": {
     "full_product_names": [
       {
-        "name": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1037-findgrp@sha256:e6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
+        "name": "pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
         "product_id": "CSAFPID-IMG-570812731bb7",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a?repository_url=us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation"
+          "purl": "pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a"
         }
       },
       {
@@ -86,7 +86,7 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "libcrypto3 3.6.5-r5 in us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1037-findgrp@sha256:e6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
+          "name": "libcrypto3 3.6.5-r5 in pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
           "product_id": "CSAFPID-REL-49f1c3e97843"
         },
         "product_reference": "CSAFPID-PKG-7c315725302e",
@@ -95,7 +95,7 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "libssl3 3.6.5-r5 in us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1037-findgrp@sha256:e6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
+          "name": "libssl3 3.6.5-r5 in pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
           "product_id": "CSAFPID-REL-519c31804c50"
         },
         "product_reference": "CSAFPID-PKG-23f6c8a79954",
@@ -115,7 +115,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2021-23839: fixed in 1.1.1j-r0; shipped 3.6.5-r1; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE | fixed in 1.1.1j-r0; shipped 3.6.5-r5; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+          "text": "CVE-2021-23839: Fixed in 1.1.1j-r0; this image ships 3.6.5-r1. Fixed by a CleanStart patch. Fixed in 1.1.1j-r0; this image ships 3.6.5-r5. Fixed by a CleanStart patch.",
           "title": "CleanStart position"
         }
       ],
@@ -129,7 +129,7 @@
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
+          "details": "Fixed in the build shipped in this image.",
           "product_ids": [
             "CSAFPID-REL-10836e6c85f9",
             "CSAFPID-REL-49f1c3e97843",

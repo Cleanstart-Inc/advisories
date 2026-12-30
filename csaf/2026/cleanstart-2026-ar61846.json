@@ -76,7 +76,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-100235: upstream_fix=10.0.0-r16,10.1.0-r2,9.10.1-r15,9.11.0-r4; owner=solr@10.0.0-r16; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+          "text": "CVE-2026-100235: Fixed upstream in 10.0.0-r16, 10.1.0-r2, 9.10.1-r15, 9.11.0-r4. Fixed by a CleanStart patch.",
           "title": "CleanStart position"
         }
       ],
@@ -88,7 +88,7 @@
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
+          "details": "Fixed in the build shipped in this image.",
           "product_ids": [
             "CSAFPID-REL-612e1ee788a6"
           ]

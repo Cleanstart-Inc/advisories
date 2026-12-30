@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2023-43785: fixed in 1.8.7-r0; shipped 1.8.9-r1; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+          "text": "CVE-2023-43785: Fixed in 1.8.7-r0; this image ships 1.8.9-r1. Fixed by a CleanStart patch.",
           "title": "CleanStart position"
         }
       ],
@@ -83,7 +83,7 @@
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
+          "details": "Fixed in the build shipped in this image.",
           "product_ids": [
             "CSAFPID-REL-595b7f321d3e"
           ]

@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2018-16435: fixed in 2.9-r1; shipped 2.19-r0; scan_completeness=COMPLETE",
+          "text": "CVE-2018-16435: Fixed in 2.9-r1; this image ships 2.19-r0.",
           "title": "CleanStart position"
         }
       ],

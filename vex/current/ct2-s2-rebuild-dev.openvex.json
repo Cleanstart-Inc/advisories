@@ -1,18 +1,16 @@
 {
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/Cleanstart-Inc/advisories/blob/main/vex/current/ct2-s2-rebuild-dev.openvex.json",
- "author": "CleanStart ADVISORY emulation pipeline",
+ "author": "CleanStart",
  "timestamp": "2026-12-28T14:33:45Z",
  "last_updated": "2026-12-29T18:19:01Z",
  "version": 34,
- "customer_context": "Internet reachability, likely exploitability and the PAIN N-rating are customer context, not asserted.",
+ "customer_context": "Internet reachability and likely exploitability depend on your deployment and are not asserted here.",
  "exploitation_source": {
   "epss": {
-   "snapshot_generation": "1794838138970129",
    "collected_at": "2026-11-16T14:09:00Z"
   },
   "kev": {
-   "snapshot_generation": "1794620830534944",
    "collected_at": "2026-11-14T01:47:12Z"
   }
  },
@@ -38,7 +36,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "upstream_fix=1.3.2-r5; triage=FIXED_BY_UPSTREAM_VERSION; scan_completeness=COMPLETE",
+   "status_notes": "Fixed upstream in 1.3.2-r5. Fixed by the upstream version this image ships.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-FI72020",
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
@@ -46,12 +44,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-28T12:58:02Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T14:33:08Z",
-    "via": "scan"
+    "scan_time": "2026-12-28T14:33:08Z"
    },
    "evaluated_at": "2026-12-28T13:01:15Z",
-   "triage": "FIXED_BY_UPSTREAM_VERSION",
-   "triage_code": "TRIAGE-0001",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.3.2-r5"
@@ -96,7 +91,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 3.6.5-r1; shipped 20241216-r2; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 3.6.5-r1; this image ships 20241216-r2. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SZ80622",
    "first_detected": "2026-11-08T04:16:22Z",
    "detection_source": {
@@ -104,12 +99,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "3.6.5-r1"
@@ -148,7 +140,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-XI25681",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -156,12 +148,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -200,7 +189,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-WU42973",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -208,12 +197,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -252,7 +238,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VK12890",
    "first_detected": "2026-12-26T15:05:30Z",
    "detection_source": {
@@ -260,12 +246,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -300,7 +283,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UX73211",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -308,12 +291,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -348,7 +328,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-IJ81067",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -356,12 +336,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -396,7 +373,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-BR96791",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -404,12 +381,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -444,7 +418,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-FW58112",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -452,12 +426,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -492,7 +463,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-OD67067",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -500,12 +471,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -540,7 +508,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YG17501",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -548,12 +516,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -588,7 +553,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UI56190",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -596,12 +561,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -636,7 +598,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VR50487",
    "first_detected": "2026-12-26T15:05:30Z",
    "detection_source": {
@@ -644,12 +606,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -684,7 +643,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SC80240",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -692,12 +651,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -736,7 +692,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-TS06586",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -744,12 +700,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -788,7 +741,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AB36718",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -796,12 +749,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -840,7 +790,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SG57018",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -848,12 +798,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -892,7 +839,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-PB65072",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -900,12 +847,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -944,7 +888,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VW95551",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -952,12 +896,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -996,7 +937,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RY65656",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1004,12 +945,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1048,7 +986,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GA21340",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1056,12 +994,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1100,7 +1035,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RR24891",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1108,12 +1043,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1152,7 +1084,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QQ48436",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1160,12 +1092,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1204,7 +1133,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YO35651",
    "first_detected": "2026-12-26T15:05:30Z",
    "detection_source": {
@@ -1212,12 +1141,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1256,7 +1182,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SD33674",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1264,12 +1190,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1308,7 +1231,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-PK57587",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1316,12 +1239,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1360,7 +1280,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JX96764",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1368,12 +1288,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1412,7 +1329,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-DQ98526",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1420,12 +1337,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1464,7 +1378,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QD31381",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1472,12 +1386,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1516,7 +1427,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JG12021",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1524,12 +1435,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1568,7 +1476,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HY63053",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1576,12 +1484,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1620,7 +1525,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VZ69239",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1628,12 +1533,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1672,7 +1574,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 2.43-r6; shipped 2.43-r6; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 2.43-r6; this image ships 2.43-r6. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-XB05745",
    "first_detected": "2026-12-25T11:11:28Z",
    "detection_source": {
@@ -1680,12 +1582,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "2.43-r6"
@@ -1724,7 +1623,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.2.11-r4; shipped 1.3.2-r5; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.2.11-r4; this image ships 1.3.2-r5. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-ZW80094",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -1732,12 +1631,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.2.11-r4"
@@ -1776,7 +1672,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.2.12-r2; shipped 1.3.2-r5; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.2.12-r2; this image ships 1.3.2-r5. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-KF32567",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -1784,12 +1680,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-27T05:55:38Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-27T07:05:11Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-27T07:05:11Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.2.12-r2"
@@ -1828,7 +1721,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.3.2-r5; shipped 1.3.2-r5; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.3.2-r5; this image ships 1.3.2-r5. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-LM00136",
    "first_detected": "2026-11-05T18:23:56Z",
    "detection_source": {
@@ -1836,12 +1729,9 @@
     "scanner_version": "cleanstart-33db5d8bc2d3",
     "db_built": "2026-12-28T12:58:02Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T14:33:08Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-12-28T14:33:08Z"
    },
    "evaluated_at": "2026-12-28T13:01:15Z",
-   "triage": "FIXED_BY_OUR_PATCH",
-   "triage_code": "TRIAGE-0002",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.3.2-r5"

@@ -87,7 +87,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2017-16879: fixed in 6.0_p20171125-r0; shipped 6.5_p20241109-r2; scan_completeness=COMPLETE",
+          "text": "CVE-2017-16879: Fixed in 6.0_p20171125-r0; this image ships 6.5_p20241109-r2.",
           "title": "CleanStart position"
         }
       ],

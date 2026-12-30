@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2021-40633: fixed in 5.2.2-r0; shipped 5.2.2-r0; scan_completeness=COMPLETE",
+          "text": "CVE-2021-40633: Fixed in 5.2.2-r0; this image ships 5.2.2-r0.",
           "title": "CleanStart position"
         }
       ],

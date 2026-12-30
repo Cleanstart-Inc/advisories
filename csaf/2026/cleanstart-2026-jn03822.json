@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2020-15999: fixed in 2.10.4-r0; shipped 2.13.3-r1; scan_completeness=COMPLETE",
+          "text": "CVE-2020-15999: Fixed in 2.10.4-r0; this image ships 2.13.3-r1.",
           "title": "CleanStart position"
         }
       ],

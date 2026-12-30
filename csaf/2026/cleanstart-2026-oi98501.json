@@ -90,7 +90,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "GHSA-J288-Q9X7-2F5V: fixed in 9.8.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+          "text": "GHSA-J288-Q9X7-2F5V: Fixed in 9.8.0-r0; this image ships 10.0.0-r16.",
           "title": "CleanStart position"
         }
       ],

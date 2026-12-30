@@ -87,7 +87,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2020-29361: fixed in 0.23.22-r0; shipped 0.25.3-r0; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+          "text": "CVE-2020-29361: Fixed in 0.23.22-r0; this image ships 0.25.3-r0. Fixed by a CleanStart patch.",
           "title": "CleanStart position"
         }
       ],
@@ -100,7 +100,7 @@
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Fixed in the build shipped in this image (FIXED_BY_OUR_PATCH).",
+          "details": "Fixed in the build shipped in this image.",
           "product_ids": [
             "CSAFPID-REL-0c92bfdeb95c",
             "CSAFPID-REL-acd9d579e099"

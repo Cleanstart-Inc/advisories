@@ -1,6 +1,4 @@
 {
- "current": "solr",
- "latest": "latest.openvex.json",
  "records": [
   "CLEANSTART-2026-AA64849",
   "CLEANSTART-2026-AA76091",
@@ -163,7 +161,6 @@
   "CLEANSTART-2026-ZV81354",
   "CLEANSTART-2026-ZW80094"
  ],
- "run": "solr-20261218T192232Z",
  "scan_recorded_at": "2026-12-18T19:23:00Z",
  "schema": "cleanstart-publish-claim/1"
 }

@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2018-11813: fixed in 1.5.3-r3; shipped 3.0.3-r0; scan_completeness=COMPLETE",
+          "text": "CVE-2018-11813: Fixed in 1.5.3-r3; this image ships 3.0.3-r0.",
           "title": "CleanStart position"
         }
       ],

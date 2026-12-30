@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2022-27405: fixed in 2.12.1-r0; shipped 2.13.3-r1; scan_completeness=COMPLETE",
+          "text": "CVE-2022-27405: Fixed in 2.12.1-r0; this image ships 2.13.3-r1.",
           "title": "CleanStart position"
         }
       ],

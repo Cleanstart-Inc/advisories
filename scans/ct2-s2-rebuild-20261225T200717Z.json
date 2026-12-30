@@ -1,13 +1,6 @@
 {
- "built_from": {
-  "image-ref.txt": "4c6de3780a361e7d5e192f5f7b689228a78e98a63330a78be93fa851cd09e1d1",
-  "run-metadata.json": "ee184e1d7a5f044b08a1e592c393aa112777fe41d4d4e683bce2a7e226f98e33",
-  "sbom.syft.json": "94ab3c2aa13f012b7ffb123030718dd42a4a27127d37a5615856c46308a50c00",
-  "scanner_outputs/grype.json": "8754be32d4825d40caec404a04a5be9f55039fc7444c10f96e1289504094ab67"
- },
  "db": {
   "built": "2026-12-25T19:28:05Z",
-  "location": "gs://clnstrt-emulation-materials/grype-db/vulnerability-db_v6.1.9_2026-12-23T19:47:24Z_1798226885.tar.zst",
   "schema": "v6.1.9",
   "sha256": "sha256:df9e54da79a6df141def5a0de87b1c56a60235c05182c0c5a56525f49647d5b6"
  },
@@ -188,11 +181,8 @@
   }
  ],
  "record": "scan-record/v1",
- "release": "r20261225082157-976c9688",
- "run_id": "ct2-s2-rebuild-20261225T200717Z",
  "sbom_sha256": "sha256:dd65eb421d97b0242a6bd3619f4e764b0a2b744bdc1227c91465bf0de7d0abec",
  "scan_status": "ok",
- "scan_status_detail": "grype.json status='ok'",
  "scanner": {
   "binary_sha256": "sha256:04801d2a4c7961ca467f343b721096f199c41f67d764406fed858ac30dabfa4d",
   "name": "grype",
@@ -200,7 +190,7 @@
  },
  "stream": {
   "platform": "linux/amd64",
-  "repo": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild",
+  "repo": "ct2-s2-rebuild",
   "variant": "prod"
  },
  "subject_digest": "sha256:9ae4cecdf8adc9ce8e7604b5b7ae1568ae0e910a9d347f5dc508277742103b30"

@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2018-19664: fixed in 2.0.2-r0; shipped 3.0.3-r0; scan_completeness=COMPLETE",
+          "text": "CVE-2018-19664: Fixed in 2.0.2-r0; this image ships 3.0.3-r0.",
           "title": "CleanStart position"
         }
       ],

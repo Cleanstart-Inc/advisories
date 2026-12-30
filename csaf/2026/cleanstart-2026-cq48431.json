@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-53672: upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RANGE_ABSENT; scan_completeness=COMPLETE",
+          "text": "CVE-2026-53672: No upstream fix has been published. Under investigation.",
           "title": "CleanStart position"
         }
       ],

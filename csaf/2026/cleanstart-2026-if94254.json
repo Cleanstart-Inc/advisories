@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2016-10165: fixed in 2.8-r1; shipped 2.19-r0; scan_completeness=COMPLETE",
+          "text": "CVE-2016-10165: Fixed in 2.8-r1; this image ships 2.19-r0.",
           "title": "CleanStart position"
         }
       ],

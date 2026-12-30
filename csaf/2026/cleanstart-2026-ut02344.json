@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-96674: upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
+          "text": "CVE-2026-96674: No upstream fix has been published. No fixed build is available yet.",
           "title": "CleanStart position"
         }
       ],
@@ -83,7 +83,7 @@
       "remediations": [
         {
           "category": "none_available",
-          "details": "No fixed build yet; upgrade to the first alsa-lib -rN that carries the fix.",
+          "details": "No fixed build yet; upgrade to the first alsa-lib build that carries the fix.",
           "product_ids": [
             "CSAFPID-REL-403eba3ee69f"
           ]

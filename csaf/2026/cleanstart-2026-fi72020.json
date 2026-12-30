@@ -312,17 +312,17 @@
         }
       },
       {
-        "name": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1044-jar@sha256:5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6",
+        "name": "pkg:oci/ct2-adv1044-jar@sha256%3A5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6",
         "product_id": "CSAFPID-IMG-520d1c20edb7",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-adv1044-jar@sha256%3A5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6?repository_url=us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation"
+          "purl": "pkg:oci/ct2-adv1044-jar@sha256%3A5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6"
         }
       },
       {
-        "name": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1037-findgrp@sha256:e6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
+        "name": "pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
         "product_id": "CSAFPID-IMG-570812731bb7",
         "product_identification_helper": {
-          "purl": "pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a?repository_url=us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation"
+          "purl": "pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a"
         }
       },
       {
@@ -399,7 +399,7 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "zlib 1.3.2-r4 in us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1037-findgrp@sha256:e6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
+          "name": "zlib 1.3.2-r4 in pkg:oci/ct2-adv1037-findgrp@sha256%3Ae6ec3037b780e9339b28d3f9ad014273a156a30189498cc00d4a58d6fcdd545a",
           "product_id": "CSAFPID-REL-89297288f6b9"
         },
         "product_reference": "CSAFPID-PKG-ef759febda75",
@@ -426,7 +426,7 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "zlib 1.3.2-r4 in us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-adv1044-jar@sha256:5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6",
+          "name": "zlib 1.3.2-r4 in pkg:oci/ct2-adv1044-jar@sha256%3A5113680e15993021720f504d474dedbacec8765d8882e9fac215f83d7bd451f6",
           "product_id": "CSAFPID-REL-e57bcc860675"
         },
         "product_reference": "CSAFPID-PKG-ef759febda75",
@@ -446,7 +446,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-27171: fixed in 1.3.2-r4; shipped 1.3.2-r4; triage=FIXED_BY_UPSTREAM_VERSION; scan_completeness=COMPLETE | upstream_fix=1.3.2-r5; triage=FIXED_BY_UPSTREAM_VERSION; scan_completeness=COMPLETE | upstream_fix=NONE-PUBLISHED; cleanstart_status=under_investigation; triage=REFUSED_RECIPE_ABSENT; scan_completeness=COMPLETE",
+          "text": "CVE-2026-27171: Fixed in 1.3.2-r4; this image ships 1.3.2-r4. Fixed by the upstream version this image ships. Fixed upstream in 1.3.2-r5. Fixed by the upstream version this image ships. No upstream fix has been published. Under investigation.",
           "title": "CleanStart position"
         }
       ],
@@ -466,7 +466,7 @@
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Fixed in the build shipped in this image (FIXED_BY_UPSTREAM_VERSION).",
+          "details": "Fixed in the build shipped in this image.",
           "product_ids": [
             "CSAFPID-REL-405232ef3303",
             "CSAFPID-REL-4c82e8b6c35f",

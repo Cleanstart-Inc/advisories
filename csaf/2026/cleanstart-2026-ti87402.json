@@ -87,7 +87,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2022-29458: fixed in 6.3_p20220416-r0; shipped 6.5_p20241109-r2; scan_completeness=COMPLETE",
+          "text": "CVE-2022-29458: Fixed in 6.3_p20220416-r0; this image ships 6.5_p20241109-r2.",
           "title": "CleanStart position"
         }
       ],

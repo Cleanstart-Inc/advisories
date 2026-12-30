@@ -90,7 +90,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "GHSA-XXH7-FCF3-RJ7F: fixed in 10.0.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+          "text": "GHSA-XXH7-FCF3-RJ7F: Fixed in 10.0.0-r0; this image ships 10.0.0-r16.",
           "title": "CleanStart position"
         }
       ],

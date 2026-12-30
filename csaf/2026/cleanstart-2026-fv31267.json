@@ -87,7 +87,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-23868: fixed in 9.10.1-r2; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+          "text": "CVE-2026-23868: Fixed in 9.10.1-r2; this image ships 10.0.0-r16.",
           "title": "CleanStart position"
         }
       ],

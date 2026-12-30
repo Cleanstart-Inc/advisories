@@ -1,11 +1,11 @@
 {
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/Cleanstart-Inc/advisories/blob/main/vex/ct2-s2-rebuild-20261110T062620Z.openvex.json",
- "author": "CleanStart ADVISORY emulation pipeline",
+ "author": "CleanStart",
  "timestamp": "2026-11-10T06:29:22Z",
  "last_updated": "2026-12-29T18:19:01Z",
  "version": 2,
- "customer_context": "Internet reachability, likely exploitability and the PAIN N-rating are customer context, not asserted.",
+ "customer_context": "Internet reachability and likely exploitability depend on your deployment and are not asserted here.",
  "statements": [
   {
    "vulnerability": {
@@ -16,7 +16,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -28,8 +28,8 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first busybox -rN that carries the fix.",
+   "status_notes": "No upstream fix has been published. No fixed build is available yet.",
+   "action_statement": "No fixed build yet; upgrade to the first busybox build that carries the fix.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-CH93892",
    "first_detected": "2026-11-05T18:23:56Z",
    "detection_source": {
@@ -37,11 +37,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "scan"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "STILL_AFFECTED_NO_FIX",
    "disposition": {
     "status": "affected"
    },
@@ -66,7 +64,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -78,8 +76,8 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first busybox -rN that carries the fix.",
+   "status_notes": "No upstream fix has been published. No fixed build is available yet.",
+   "action_statement": "No fixed build yet; upgrade to the first busybox build that carries the fix.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-DA93784",
    "first_detected": "2026-11-05T18:23:56Z",
    "detection_source": {
@@ -87,11 +85,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "scan"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "STILL_AFFECTED_NO_FIX",
    "disposition": {
     "status": "affected"
    },
@@ -116,7 +112,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -128,8 +124,8 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first busybox -rN that carries the fix.",
+   "status_notes": "No upstream fix has been published. No fixed build is available yet.",
+   "action_statement": "No fixed build yet; upgrade to the first busybox build that carries the fix.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SX43215",
    "first_detected": "2026-11-05T18:23:56Z",
    "detection_source": {
@@ -137,11 +133,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "scan"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "STILL_AFFECTED_NO_FIX",
    "disposition": {
     "status": "affected"
    },
@@ -166,7 +160,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/zlib@1.3.2-r4",
@@ -178,8 +172,8 @@
     }
    ],
    "status": "affected",
-   "status_notes": "upstream_fix=NONE-PUBLISHED; triage=STILL_AFFECTED_NO_FIX; scan_completeness=COMPLETE",
-   "action_statement": "No fixed build yet; upgrade to the first zlib -rN that carries the fix.",
+   "status_notes": "No upstream fix has been published. No fixed build is available yet.",
+   "action_statement": "No fixed build yet; upgrade to the first zlib build that carries the fix.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-LM00136",
    "first_detected": "2026-11-05T18:23:56Z",
    "detection_source": {
@@ -187,11 +181,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "scan"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "STILL_AFFECTED_NO_FIX",
    "disposition": {
     "status": "affected"
    },
@@ -216,7 +208,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -228,7 +220,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.27.2-r4; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.27.2-r4; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GB80544",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -236,11 +228,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.27.2-r4"
@@ -265,7 +255,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -277,7 +267,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.27.2-r4; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.27.2-r4; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-NY90315",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -285,11 +275,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.27.2-r4"
@@ -314,7 +302,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -326,7 +314,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.27.2-r4; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.27.2-r4; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AU29709",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -334,11 +322,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.27.2-r4"
@@ -363,7 +349,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -375,7 +361,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.28.3-r2; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.28.3-r2; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GP30831",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -383,11 +369,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.28.3-r2"
@@ -412,7 +396,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -424,7 +408,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.29.3-r10; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.29.3-r10; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AK20429",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -432,11 +416,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.29.3-r10"
@@ -461,7 +443,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -473,7 +455,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.30.1-r2; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.30.1-r2; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YQ44145",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -481,11 +463,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.30.1-r2"
@@ -510,7 +490,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -522,7 +502,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.33.0-r5; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.33.0-r5; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-PN55020",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -530,11 +510,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.33.0-r5"
@@ -559,7 +537,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -571,7 +549,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QU27098",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -579,11 +557,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -608,7 +584,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -620,7 +596,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HT01001",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -628,11 +604,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -657,7 +631,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -669,7 +643,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GK55859",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -677,11 +651,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -706,7 +678,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -718,7 +690,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-ET96856",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -726,11 +698,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -755,7 +725,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -767,7 +737,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-KL87781",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -775,11 +745,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -804,7 +772,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -816,7 +784,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-ZG51108",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -824,11 +792,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -853,7 +819,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -865,7 +831,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HL27963",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -873,11 +839,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -902,7 +866,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -914,7 +878,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UW04086",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -922,11 +886,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -951,7 +913,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -963,7 +925,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-CV10347",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -971,11 +933,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -1000,7 +960,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1012,7 +972,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-WJ23440",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -1020,11 +980,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -1049,7 +1007,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1061,7 +1019,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.34.0-r0; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.34.0-r0; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-PS71092",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -1069,11 +1027,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.34.0-r0"
@@ -1098,7 +1054,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1110,7 +1066,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.35.0-r7; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.35.0-r7; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QX41317",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -1118,11 +1074,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.35.0-r7"
@@ -1147,7 +1101,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1159,7 +1113,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.35.0-r17; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.35.0-r17; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-BW88632",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -1167,11 +1121,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.35.0-r17"
@@ -1196,7 +1148,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1208,7 +1160,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.36.1-r2; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.36.1-r2; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GI74229",
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
@@ -1216,11 +1168,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.36.1-r2"
@@ -1245,7 +1195,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1257,7 +1207,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.36.1-r27; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.36.1-r27; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YP40563",
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
@@ -1265,11 +1215,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.36.1-r27"
@@ -1294,7 +1242,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1306,7 +1254,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.36.1-r29; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.36.1-r29; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-MG43567",
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
@@ -1314,11 +1262,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.36.1-r29"
@@ -1343,7 +1289,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1355,7 +1301,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.36.1-r29; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.36.1-r29; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YM47990",
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
@@ -1363,11 +1309,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.36.1-r29"
@@ -1392,7 +1336,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1404,7 +1348,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.36.1-r25; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.36.1-r25; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VB50061",
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
@@ -1412,11 +1356,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.36.1-r25"
@@ -1441,7 +1383,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1453,7 +1395,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.38.0-r2; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.38.0-r2; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VJ43191",
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
@@ -1461,11 +1403,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.38.0-r2"
@@ -1490,7 +1430,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1502,7 +1442,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.38.0-r2; shipped 1.38.0-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.38.0-r2; this image ships 1.38.0-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-OU02245",
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
@@ -1510,11 +1450,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.38.0-r2"
@@ -1539,7 +1477,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/busybox@1.38.0-r4",
@@ -1551,7 +1489,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.38.0-r4; shipped 1.38.0-r4; triage=FIXED_BY_UPSTREAM_VERSION; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.38.0-r4; this image ships 1.38.0-r4. Fixed by the upstream version this image ships.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-EN38789",
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
@@ -1559,11 +1497,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "scan"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_UPSTREAM_VERSION",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.38.0-r4"
@@ -1588,7 +1524,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/cleanstart-baselayout@3.6.5-r3",
@@ -1606,7 +1542,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 3.6.5-r1; shipped 3.6.5-r3; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 3.6.5-r1; this image ships 3.6.5-r3. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SZ80622",
    "first_detected": "2026-11-08T04:16:22Z",
    "detection_source": {
@@ -1614,11 +1550,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "3.6.5-r1"
@@ -1643,7 +1577,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/zlib@1.3.2-r4",
@@ -1655,7 +1589,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.2.11-r4; shipped 1.3.2-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.2.11-r4; this image ships 1.3.2-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-ZW80094",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -1663,11 +1597,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.2.11-r4"
@@ -1692,7 +1624,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/zlib@1.3.2-r4",
@@ -1704,7 +1636,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.2.12-r2; shipped 1.3.2-r4; triage=FIXED_BY_OUR_PATCH; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.2.12-r2; this image ships 1.3.2-r4. Fixed by a CleanStart patch.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-KF32567",
    "first_detected": "2026-11-05T13:40:25Z",
    "detection_source": {
@@ -1712,11 +1644,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "secfixes-carry"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
-   "triage_code": "FIXED_BY_OUR_PATCH",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.2.12-r2"
@@ -1741,7 +1671,7 @@
    },
    "products": [
     {
-     "@id": "us-central1-docker.pkg.dev/clnstrt-emulation/ct2-image-repo-emulation/ct2-s2-rebuild@sha256:0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A0f838417e582e68d38a347a96f5250ea801ea71b9929c33211d9c5902d990224",
      "subcomponents": [
       {
        "@id": "pkg:apk/cleanstart/zlib@1.3.2-r4",
@@ -1753,7 +1683,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "fixed in 1.3.2-r4; shipped 1.3.2-r4; triage=FIXED_BY_UPSTREAM_VERSION; scan_completeness=COMPLETE",
+   "status_notes": "Fixed in 1.3.2-r4; this image ships 1.3.2-r4. Fixed by the upstream version this image ships.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-FI72020",
    "first_detected": "2026-11-05T02:48:29Z",
    "detection_source": {
@@ -1761,11 +1691,9 @@
     "scanner_version": "cleanstart-bcb7f7176651",
     "db_built": "2026-11-10T05:33:14Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-11-10T06:29:15Z",
-    "via": "scan"
+    "scan_time": "2026-11-10T06:29:15Z"
    },
    "evaluated_at": "2026-11-10T04:00:10Z",
-   "triage_code": "FIXED_BY_UPSTREAM_VERSION",
    "disposition": {
     "status": "fixed",
     "fixed_version": "1.3.2-r4"
@@ -1784,11 +1712,9 @@
  ],
  "exploitation_source": {
   "epss": {
-   "snapshot_generation": "1794251056540884",
    "collected_at": "2026-11-09T19:04:17Z"
   },
   "kev": {
-   "snapshot_generation": "1794275230478465",
    "collected_at": "2026-11-10T01:47:11Z"
   }
  }

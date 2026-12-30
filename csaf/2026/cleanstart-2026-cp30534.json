@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2018-1152: fixed in 1.5.3-r2; shipped 3.0.3-r0; scan_completeness=COMPLETE",
+          "text": "CVE-2018-1152: Fixed in 1.5.3-r2; this image ships 3.0.3-r0.",
           "title": "CleanStart position"
         }
       ],

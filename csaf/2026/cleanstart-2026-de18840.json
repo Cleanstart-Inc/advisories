@@ -90,7 +90,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "GHSA-RWM7-X88C-3G2P: fixed in 9.10.1-r5; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+          "text": "GHSA-RWM7-X88C-3G2P: Fixed in 9.10.1-r5; this image ships 10.0.0-r16.",
           "title": "CleanStart position"
         }
       ],

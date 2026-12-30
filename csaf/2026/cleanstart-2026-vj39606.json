@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-33416: fixed in 1.6.56-r0; shipped 1.6.57-r0; scan_completeness=COMPLETE",
+          "text": "CVE-2026-33416: Fixed in 1.6.56-r0; this image ships 1.6.57-r0.",
           "title": "CleanStart position"
         }
       ],

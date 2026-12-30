@@ -86,7 +86,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "ALPINE-13661: fixed in 1.35.0-r7; shipped 1.38.0-r1; scan_completeness=COMPLETE",
+          "text": "ALPINE-13661: Fixed in 1.35.0-r7; this image ships 1.38.0-r1.",
           "title": "CleanStart position"
         }
       ],

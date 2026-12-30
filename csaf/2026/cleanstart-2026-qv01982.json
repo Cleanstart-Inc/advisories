@@ -90,7 +90,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "GHSA-QR3P-2XJ2-Q7HQ: fixed in 9.9.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+          "text": "GHSA-QR3P-2XJ2-Q7HQ: Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
           "title": "CleanStart position"
         }
       ],

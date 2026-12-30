@@ -95,7 +95,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "GHSA-X4GW-5CX5-PGMH: fixed in 9.8.1-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+          "text": "GHSA-X4GW-5CX5-PGMH: Fixed in 9.8.1-r0; this image ships 10.0.0-r16.",
           "title": "CleanStart position"
         }
       ],

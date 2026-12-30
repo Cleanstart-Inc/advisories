@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2018-6942: fixed in 2.9-r1; shipped 2.13.3-r1; scan_completeness=COMPLETE",
+          "text": "CVE-2018-6942: Fixed in 2.9-r1; this image ships 2.13.3-r1.",
           "title": "CleanStart position"
         }
       ],

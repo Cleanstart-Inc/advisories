@@ -90,7 +90,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "GHSA-VC5P-V9HR-52MJ: fixed in 9.9.0-r0; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+          "text": "GHSA-VC5P-V9HR-52MJ: Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
           "title": "CleanStart position"
         }
       ],

@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-111497: fixed in 1.2.1-r0; shipped 1.2.1-r0; scan_completeness=COMPLETE",
+          "text": "CVE-2026-111497: Fixed in 1.2.1-r0; this image ships 1.2.1-r0.",
           "title": "CleanStart position"
         }
       ],

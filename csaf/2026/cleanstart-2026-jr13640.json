@@ -76,7 +76,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-150521: upstream_fix=10.0.0-r17,10.1.0-r2,9.10.1-r16,9.11.0-r5; owner=solr@10.0.0-r16; record_triage=STILL_AFFECTED_FIX_NOT_SHIPPED; scan_completeness=COMPLETE",
+          "text": "CVE-2026-150521: Fixed upstream in 10.0.0-r17, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
           "title": "CleanStart position"
         }
       ],

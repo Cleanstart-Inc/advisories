@@ -87,7 +87,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2023-4016: fixed in 4.0.4-r0; shipped 4.0.4-r0; scan_completeness=COMPLETE",
+          "text": "CVE-2023-4016: Fixed in 4.0.4-r0; this image ships 4.0.4-r0.",
           "title": "CleanStart position"
         }
       ],

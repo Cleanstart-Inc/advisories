@@ -103,7 +103,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2024-21235: fixed in 21.0.5_p11-r0; shipped 21.0.13.1_p2-r0; scan_completeness=COMPLETE",
+          "text": "CVE-2024-21235: Fixed in 21.0.5_p11-r0; this image ships 21.0.13.1_p2-r0.",
           "title": "CleanStart position"
         }
       ],

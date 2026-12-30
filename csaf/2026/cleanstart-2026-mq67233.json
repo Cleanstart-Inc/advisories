@@ -87,7 +87,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-42583: fixed in 9.8.0-r1; shipped 10.0.0-r16; scan_completeness=COMPLETE",
+          "text": "CVE-2026-42583: Fixed in 9.8.0-r1; this image ships 10.0.0-r16.",
           "title": "CleanStart position"
         }
       ],

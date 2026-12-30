@@ -71,7 +71,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-95692: fixed in 3.5.10-r0; shipped 3.6.5-r1; scan_completeness=COMPLETE",
+          "text": "CVE-2026-95692: Fixed in 3.5.10-r0; this image ships 3.6.5-r1.",
           "title": "CleanStart position"
         }
       ],
