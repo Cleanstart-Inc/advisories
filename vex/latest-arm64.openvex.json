@@ -2,7 +2,7 @@
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/Cleanstart-Inc/advisories/blob/main/vex/latest-arm64.openvex.json",
  "author": "CleanStart",
- "timestamp": "2026-12-30T13:38:23Z",
+ "timestamp": "2026-12-30T20:02:14Z",
  "version": 1,
  "customer_context": "Internet reachability and likely exploitability depend on your deployment and are not asserted here.",
  "statements": [
@@ -39,9 +39,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
    "disposition": {
@@ -86,9 +86,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -133,9 +133,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -180,9 +180,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -223,9 +223,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -266,9 +266,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -309,9 +309,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -352,9 +352,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -395,9 +395,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -438,9 +438,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -481,9 +481,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -524,9 +524,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -567,9 +567,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -614,9 +614,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -661,9 +661,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -708,9 +708,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -755,9 +755,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -802,9 +802,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -849,9 +849,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -896,9 +896,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -943,9 +943,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -990,9 +990,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1037,9 +1037,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1084,9 +1084,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1131,9 +1131,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1178,9 +1178,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1225,9 +1225,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1272,9 +1272,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1319,9 +1319,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1366,9 +1366,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1413,9 +1413,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1460,9 +1460,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1507,9 +1507,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
    "disposition": {
@@ -1554,9 +1554,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
    "disposition": {
@@ -1601,9 +1601,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-28T13:01:15Z",
    "disposition": {
@@ -1648,9 +1648,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-30T12:21:15Z",
+    "db_built": "2026-12-30T18:24:36Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-30T13:37:18Z"
+    "scan_time": "2026-12-30T20:01:34Z"
    },
    "evaluated_at": "2026-12-28T13:01:15Z",
    "disposition": {

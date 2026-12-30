@@ -1,13 +1,14 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-CA67292",
- "modified": "2026-12-29T15:40:41Z",
+ "modified": "2026-12-30T20:00:37Z",
  "published": "2026-12-17T11:38:28Z",
+ "withdrawn": "2026-12-30T19:20:01Z",
  "upstream": [
   "ALPINE-14094"
  ],
- "summary": "ALPINE-14094 fixed in ffmpeg",
- "details": "CleanStart has released a fix for ALPINE-14094 in ffmpeg. Upgrade ffmpeg to 5.1-r1 or later. See the references for a description of the vulnerability.",
+ "summary": "Withdrawn: ALPINE-14094 advisory for ffmpeg",
+ "details": "This advisory has been withdrawn and no longer applies to ffmpeg. No action is needed for ALPINE-14094.",
  "affected": [
   {
    "package": {
