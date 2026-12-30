@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-HE79518",
+ "modified": "2026-12-30T13:11:10Z",
+ "published": "2026-12-30T13:11:10Z",
+ "upstream": [
+  "GHSA-j45f-28x4-x885"
+ ],
+ "summary": "GHSA-j45f-28x4-x885 fixed in npm",
+ "details": "CleanStart has released a fix for GHSA-j45f-28x4-x885 in npm. Upgrade npm to 12.2.3-r9 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "npm",
+    "purl": "pkg:apk/cleanstart/npm"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "12.2.3-r9"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-HE79518.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/GHSA-j45f-28x4-x885"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}

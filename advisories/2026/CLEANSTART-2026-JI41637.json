@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-JI41637",
+ "modified": "2026-12-30T13:11:10Z",
+ "published": "2026-12-30T13:11:10Z",
+ "upstream": [
+  "GHSA-c239-qjhw-c3qg"
+ ],
+ "summary": "GHSA-c239-qjhw-c3qg fixed in npm",
+ "details": "CleanStart has released a fix for GHSA-c239-qjhw-c3qg in npm. Upgrade npm to 12.2.3-r9 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "npm",
+    "purl": "pkg:apk/cleanstart/npm"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "12.2.3-r9"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-JI41637.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/GHSA-c239-qjhw-c3qg"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}
