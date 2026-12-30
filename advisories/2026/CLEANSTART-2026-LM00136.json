@@ -1,7 +1,7 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-LM00136",
- "modified": "2026-12-29T15:40:41Z",
+ "modified": "2026-12-30T13:37:20Z",
  "published": "2026-11-05T18:23:56Z",
  "upstream": [
   "CVE-2026-85091"
@@ -34,7 +34,7 @@
       "latest_event_status": "fixed",
       "latest_event_timestamp": "2026-12-28T13:01:15Z",
       "component_name": "zlib",
-      "component_version": "1.3.2-r5",
+      "component_version": "1.3.2-r6",
       "component_type": "apk",
       "component_purl": "pkg:apk/zlib"
      }

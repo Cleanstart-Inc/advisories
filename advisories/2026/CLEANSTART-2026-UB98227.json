@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-UB98227",
+ "modified": "2026-12-30T13:29:50Z",
+ "published": "2026-12-30T13:29:50Z",
+ "upstream": [
+  "GHSA-xh24-9qpg-8w28"
+ ],
+ "summary": "GHSA-xh24-9qpg-8w28 fixed in loki-fips",
+ "details": "CleanStart has released a fix for GHSA-xh24-9qpg-8w28 in loki-fips. Upgrade loki-fips to 3.6.24-r1 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "loki-fips",
+    "purl": "pkg:apk/cleanstart/loki-fips"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "3.6.24-r1"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-UB98227.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/GHSA-xh24-9qpg-8w28"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}

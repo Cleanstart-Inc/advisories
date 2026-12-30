@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-ZA59339",
+ "modified": "2026-12-30T13:29:50Z",
+ "published": "2026-12-30T13:29:50Z",
+ "upstream": [
+  "GHSA-v686-6w7x-q9xf"
+ ],
+ "summary": "GHSA-v686-6w7x-q9xf fixed in rclone",
+ "details": "CleanStart has released a fix for GHSA-v686-6w7x-q9xf in rclone. Upgrade rclone to 1.74.4-r8 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "rclone",
+    "purl": "pkg:apk/cleanstart/rclone"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "1.74.4-r8"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-ZA59339.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/GHSA-v686-6w7x-q9xf"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}

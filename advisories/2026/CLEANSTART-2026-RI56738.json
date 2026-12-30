@@ -1,0 +1,53 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-RI56738",
+ "modified": "2026-12-30T13:29:50Z",
+ "published": "2026-12-30T13:29:50Z",
+ "upstream": [
+  "CVE-2026-85280"
+ ],
+ "summary": "CVE-2026-85280 fixed in loki-fips",
+ "details": "CleanStart has released a fix for CVE-2026-85280 in loki-fips. Upgrade loki-fips to 3.6.24-r1 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "loki-fips",
+    "purl": "pkg:apk/cleanstart/loki-fips"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "3.6.24-r1"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-RI56738.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/CVE-2026-85280"
+  },
+  {
+   "type": "WEB",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85280"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}

@@ -1,7 +1,7 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-AB36718",
- "modified": "2026-12-29T15:40:41Z",
+ "modified": "2026-12-30T13:37:20Z",
  "published": "2026-12-25T11:11:28Z",
  "upstream": [
   "CVE-2026-19542"
@@ -34,7 +34,7 @@
       "latest_event_status": "fixed",
       "latest_event_timestamp": "2026-12-26T15:05:30Z",
       "component_name": "glibc-cleanstart",
-      "component_version": "2.43-r6",
+      "component_version": "2.43-r8",
       "component_type": "apk",
       "component_purl": "pkg:apk/glibc-cleanstart"
      }
