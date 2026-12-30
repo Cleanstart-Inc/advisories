@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-ZF04532",
+ "modified": "2026-12-30T12:18:24Z",
+ "published": "2026-12-30T12:18:24Z",
+ "upstream": [
+  "GHSA-frc4-6h9q-39fq"
+ ],
+ "summary": "GHSA-frc4-6h9q-39fq fixed in gitaly",
+ "details": "CleanStart has released a fix for GHSA-frc4-6h9q-39fq in gitaly. Upgrade gitaly to 19.2.9-r1 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "gitaly",
+    "purl": "pkg:apk/cleanstart/gitaly"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "19.2.9-r1"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-ZF04532.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/GHSA-frc4-6h9q-39fq"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}
