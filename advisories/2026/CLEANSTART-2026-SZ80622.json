@@ -1,7 +1,7 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-SZ80622",
- "modified": "2026-12-31T09:49:59Z",
+ "modified": "2026-12-31T11:15:35Z",
  "published": "2026-11-08T04:16:22Z",
  "upstream": [
   "CVE-2019-5021"
@@ -34,11 +34,12 @@
       "latest_event_status": "fixed",
       "latest_event_timestamp": "2026-11-08T04:16:22Z",
       "component_name": "cleanstart-baselayout",
-      "component_version": "20241216-r1",
+      "component_version": "20241216-r2",
       "component_type": "apk",
       "component_purl": "pkg:apk/cleanstart-baselayout"
      }
-    ]
+    ],
+    "origin": "cleanstart-baselayout"
    },
    "database_specific": {
     "status": "fixed"

@@ -1,0 +1,35 @@
+{
+ "db": {
+  "built": "2026-12-31T10:00:02Z",
+  "schema": "v6.1.9",
+  "sha256": "sha256:68a5f10187cc8ac05329c75351114112820de69bd61c81933cb0f9989512e957"
+ },
+ "findings": [
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-FI72020",
+   "installed_version": "1.3.2-r6",
+   "package": "zlib"
+  },
+  {
+   "fixed_version": "Not Fixed",
+   "id": "CLEANSTART-2026-LM00136",
+   "installed_version": "1.3.2-r6",
+   "package": "zlib"
+  }
+ ],
+ "record": "scan-record/v1",
+ "sbom_sha256": "sha256:37b8636c2a26614419ca8c353f8ff91431902ae2217e2e79d4190aa90c1e8e2d",
+ "scan_status": "ok",
+ "scanner": {
+  "binary_sha256": "sha256:1fc5d92742a0b719ffae1c8fe98c5aa40c2beed2f78fc7f5f68314c0ff8c8c32",
+  "name": "grype",
+  "version": "cleanstart-33db5d8bc2d3"
+ },
+ "stream": {
+  "platform": "linux/arm64",
+  "repo": "ct2-s2-rebuild",
+  "variant": "dev-arm64"
+ },
+ "subject_digest": "sha256:981beb372fb83833484a9e3ba9f958ece217b26dd188a6a242d63ad975feea4e"
+}

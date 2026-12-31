@@ -1,13 +1,13 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-FI72020",
- "modified": "2026-12-31T09:49:59Z",
+ "modified": "2026-12-31T11:17:17Z",
  "published": "2026-11-05T02:48:29Z",
  "upstream": [
   "CVE-2026-27171"
  ],
- "summary": "CVE-2026-27171 in zlib is under investigation",
- "details": "CleanStart is investigating whether zlib is affected by CVE-2026-27171. See the references for a description of the vulnerability.",
+ "summary": "CVE-2026-27171 fixed in zlib",
+ "details": "CleanStart has released a fix for CVE-2026-27171 in zlib. Upgrade zlib to 1.3.2-r6 or later. See the references for a description of the vulnerability.",
  "severity": [
   {
    "type": "CVSS_V3",
@@ -32,6 +32,9 @@
      "events": [
       {
        "introduced": "0"
+      },
+      {
+       "fixed": "1.3.2-r6"
       }
      ]
     }
@@ -39,18 +42,19 @@
    "ecosystem_specific": {
     "components": [
      {
-      "latest_event_status": "detection",
-      "latest_event_timestamp": "2026-12-31T09:49:59Z",
+      "latest_event_status": "fixed",
+      "latest_event_timestamp": "2026-12-31T11:17:17Z",
       "component_name": "zlib",
-      "component_version": "1.3.2-r1",
+      "component_version": "1.3.2-r6",
       "component_type": "apk",
       "component_location": "/lib/apk/db/installed",
       "component_purl": "pkg:apk/zlib"
      }
-    ]
+    ],
+    "origin": "zlib"
    },
    "database_specific": {
-    "status": "under_investigation",
+    "status": "fixed",
     "severity": "MEDIUM"
    }
   }
@@ -70,7 +74,7 @@
   }
  ],
  "database_specific": {
-  "cleanstart_status": "under_investigation",
+  "cleanstart_status": "fixed",
   "severity_scorers": [
    {
     "type": "CVSS_V3",
