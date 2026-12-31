@@ -1,0 +1,53 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-EL50819",
+ "modified": "2026-12-31T16:04:57Z",
+ "published": "2026-12-31T16:04:57Z",
+ "upstream": [
+  "CVE-2026-56851"
+ ],
+ "summary": "CVE-2026-56851 fixed in etcd-fips",
+ "details": "CleanStart has released a fix for CVE-2026-56851 in etcd-fips. Upgrade etcd-fips to 3.7.5-r1 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "etcd-fips",
+    "purl": "pkg:apk/cleanstart/etcd-fips"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "3.7.5-r1"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-EL50819.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/CVE-2026-56851"
+  },
+  {
+   "type": "WEB",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56851"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-ML76845",
+ "modified": "2026-12-31T16:04:57Z",
+ "published": "2026-12-31T16:04:57Z",
+ "upstream": [
+  "GHSA-4q2v-9p7v-3v22"
+ ],
+ "summary": "GHSA-4q2v-9p7v-3v22 fixed in nessie",
+ "details": "CleanStart has released a fix for GHSA-4q2v-9p7v-3v22 in nessie. Upgrade nessie to 0.110.2-r1 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "nessie",
+    "purl": "pkg:apk/cleanstart/nessie"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "0.110.2-r1"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-ML76845.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/GHSA-4q2v-9p7v-3v22"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}

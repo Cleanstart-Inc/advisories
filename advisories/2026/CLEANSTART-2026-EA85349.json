@@ -1,0 +1,53 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-EA85349",
+ "modified": "2026-12-31T14:50:15Z",
+ "published": "2026-12-31T14:50:15Z",
+ "upstream": [
+  "CVE-2026-136270"
+ ],
+ "summary": "CVE-2026-136270 fixed in glibc-clnstrt",
+ "details": "CleanStart has released a fix for CVE-2026-136270 in glibc-clnstrt. Upgrade glibc-clnstrt to 2.44-r2 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "glibc-clnstrt",
+    "purl": "pkg:apk/cleanstart/glibc-clnstrt"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "2.44-r2"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-EA85349.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/CVE-2026-136270"
+  },
+  {
+   "type": "WEB",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136270"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}

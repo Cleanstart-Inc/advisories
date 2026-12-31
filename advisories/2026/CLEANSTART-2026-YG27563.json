@@ -1,0 +1,49 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-YG27563",
+ "modified": "2026-12-31T16:04:57Z",
+ "published": "2026-12-31T16:04:57Z",
+ "upstream": [
+  "GHSA-j55g-3m92-v8rx"
+ ],
+ "summary": "GHSA-j55g-3m92-v8rx fixed in nessie",
+ "details": "CleanStart has released a fix for GHSA-j55g-3m92-v8rx in nessie. Upgrade nessie to 0.110.2-r1 or later. See the references for a description of the vulnerability.",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "CleanStart",
+    "name": "nessie",
+    "purl": "pkg:apk/cleanstart/nessie"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "0.110.2-r1"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed"
+   }
+  }
+ ],
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/Cleanstart-Inc/advisories/blob/main/advisories/2026/CLEANSTART-2026-YG27563.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/GHSA-j55g-3m92-v8rx"
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed"
+ }
+}
