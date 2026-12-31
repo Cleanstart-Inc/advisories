@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-38753 in CleanStart images (CLEANSTART-2026-SX43215)",
     "tracking": {
-      "current_release_date": "2026-12-28T11:41:02Z",
+      "current_release_date": "2026-12-31T09:50:40Z",
       "id": "CLEANSTART-2026-SX43215",
       "initial_release_date": "2026-11-10T16:11:31Z",
       "revision_history": [
@@ -124,10 +124,15 @@
           "date": "2026-12-28T11:41:02Z",
           "number": "21",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-31T09:50:40Z",
+          "number": "22",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "21"
+      "version": "22"
     }
   },
   "product_tree": {
@@ -258,7 +263,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-38753: Fixed upstream in 1.38.0-r5. A fix exists but is not yet in this image. No upstream fix has been published. A fix exists but is not yet in this image.",
+          "text": "CVE-2026-38753: No upstream fix has been published. A fix exists but is not yet in this image. No upstream fix has been published. A fix exists but is not yet in this image.",
           "title": "CleanStart position"
         }
       ],

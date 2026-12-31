@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-106554 in CleanStart images (CLEANSTART-2026-JX59357)",
     "tracking": {
-      "current_release_date": "2026-12-28T11:41:02Z",
+      "current_release_date": "2026-12-31T09:50:40Z",
       "id": "CLEANSTART-2026-JX59357",
       "initial_release_date": "2026-12-18T19:31:34Z",
       "revision_history": [
@@ -29,10 +29,15 @@
           "date": "2026-12-28T11:41:02Z",
           "number": "2",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-31T09:50:40Z",
+          "number": "3",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -92,7 +97,7 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-106554: Fixed in 9.8.1-r8; this image ships 10.0.0-r16.",
+          "text": "CVE-2026-106554: Fixed in 10.0.0-r15; this image ships 10.0.0-r16.",
           "title": "CleanStart position"
         }
       ],

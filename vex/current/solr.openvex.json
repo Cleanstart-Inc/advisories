@@ -2,9 +2,8 @@
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/Cleanstart-Inc/advisories/blob/main/vex/current/solr.openvex.json",
  "author": "CleanStart",
- "timestamp": "2026-12-28T11:41:02Z",
- "last_updated": "2026-12-29T18:19:01Z",
- "version": 3,
+ "timestamp": "2026-12-31T09:50:40Z",
+ "version": 4,
  "customer_context": "Internet reachability and likely exploitability depend on your deployment and are not asserted here.",
  "exploitation_source": {
   "epss": {
@@ -93,12 +92,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r15"
+    "fixed_version": "10.0.0-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -106,8 +105,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -138,12 +137,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r15"
+    "fixed_version": "10.0.0-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -151,8 +150,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -185,7 +184,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -201,8 +200,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -284,7 +283,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -300,8 +299,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -412,8 +411,9 @@
      ]
     }
    ],
-   "status": "fixed",
+   "status": "affected",
    "status_notes": "Fixed upstream in 10.0.0-r17, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade to solr 10.0.0-r17 or later.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UH49631",
    "first_detected": "2026-12-18T18:08:04Z",
    "detection_source": {
@@ -421,21 +421,22 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.10.1-r16"
+    "status": "affected",
+    "fix_version": "10.0.0-r17"
    },
+   "action_statement_timestamp": "2026-12-28T11:40:24Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -457,8 +458,9 @@
      ]
     }
    ],
-   "status": "fixed",
-   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
+   "status": "affected",
+   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade solr to 10.0.0-r18 or later. Fixed upstream in: 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AT30041",
    "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
@@ -466,20 +468,21 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.10.1-r16"
+    "status": "affected",
+    "fix_version": "10.0.0-r18"
    },
+   "action_statement_timestamp": "2026-12-29T15:40:41Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -501,8 +504,9 @@
      ]
     }
    ],
-   "status": "fixed",
+   "status": "affected",
    "status_notes": "Fixed upstream in 10.0.0-r17, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade to solr 10.0.0-r17 or later.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-OZ32941",
    "first_detected": "2026-12-18T18:08:04Z",
    "detection_source": {
@@ -510,21 +514,22 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.10.1-r16"
+    "status": "affected",
+    "fix_version": "10.0.0-r17"
    },
+   "action_statement_timestamp": "2026-12-28T11:40:24Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -555,12 +560,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r15"
+    "fixed_version": "10.0.0-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -568,8 +573,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -602,7 +607,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -618,8 +623,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -652,7 +657,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -668,8 +673,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -691,8 +696,9 @@
      ]
     }
    ],
-   "status": "fixed",
-   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
+   "status": "affected",
+   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade solr to 10.0.0-r18 or later. Fixed upstream in: 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GB67295",
    "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
@@ -700,20 +706,21 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.10.1-r16"
+    "status": "affected",
+    "fix_version": "10.0.0-r18"
    },
+   "action_statement_timestamp": "2026-12-29T15:40:41Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -746,7 +753,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -762,8 +769,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -845,7 +852,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -861,8 +868,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1037,12 +1044,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r15"
+    "fixed_version": "10.0.0-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1054,8 +1061,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1083,12 +1090,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r15"
+    "fixed_version": "10.0.0-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1100,8 +1107,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1171,7 +1178,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "Fixed upstream in 1.3.2-r5. A fix exists but is not yet in this image.",
+   "status_notes": "No upstream fix has been published. A fix exists but is not yet in this image.",
    "action_statement": "Upgrade to zlib 1.3.2-r5 or later.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-LM00136",
    "first_detected": "2026-11-05T18:23:56Z",
@@ -1180,14 +1187,13 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
-   "evaluated_at": "2026-12-28T11:40:24Z",
+   "evaluated_at": "2026-12-31T09:49:59Z",
    "disposition": {
-    "status": "affected",
-    "fix_version": "1.3.2-r5"
+    "status": "affected"
    },
-   "action_statement_timestamp": "2026-12-28T11:40:24Z",
+   "action_statement_timestamp": "2026-12-31T09:49:59Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -1198,8 +1204,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1232,7 +1238,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -1248,8 +1254,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1331,7 +1337,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -1347,8 +1353,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1425,12 +1431,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r15"
+    "fixed_version": "10.0.0-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1442,8 +1448,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1505,8 +1511,9 @@
      ]
     }
    ],
-   "status": "fixed",
+   "status": "affected",
    "status_notes": "Fixed upstream in 10.0.0-r17, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade to solr 10.0.0-r17 or later.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JR13640",
    "first_detected": "2026-12-18T18:08:04Z",
    "detection_source": {
@@ -1514,21 +1521,22 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.10.1-r16"
+    "status": "affected",
+    "fix_version": "10.0.0-r17"
    },
+   "action_statement_timestamp": "2026-12-28T11:40:24Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1550,8 +1558,9 @@
      ]
     }
    ],
-   "status": "fixed",
-   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
+   "status": "affected",
+   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade solr to 10.0.0-r18 or later. Fixed upstream in: 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QA26025",
    "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
@@ -1559,20 +1568,21 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.10.1-r16"
+    "status": "affected",
+    "fix_version": "10.0.0-r18"
    },
+   "action_statement_timestamp": "2026-12-29T15:40:41Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1605,7 +1615,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -1621,8 +1631,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1704,7 +1714,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -1720,8 +1730,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1798,12 +1808,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r15"
+    "fixed_version": "10.0.0-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -1815,8 +1825,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1838,8 +1848,9 @@
      ]
     }
    ],
-   "status": "fixed",
-   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
+   "status": "affected",
+   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade solr to 10.0.0-r18 or later. Fixed upstream in: 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UM93249",
    "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
@@ -1847,20 +1858,21 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.10.1-r16"
+    "status": "affected",
+    "fix_version": "10.0.0-r18"
    },
+   "action_statement_timestamp": "2026-12-29T15:40:41Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -1933,7 +1945,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -1949,8 +1961,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -2032,7 +2044,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -2048,8 +2060,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -2131,7 +2143,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -2147,8 +2159,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -2181,7 +2193,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -2197,8 +2209,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -2220,8 +2232,9 @@
      ]
     }
    ],
-   "status": "fixed",
-   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
+   "status": "affected",
+   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade solr to 10.0.0-r18 or later. Fixed upstream in: 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JM66625",
    "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
@@ -2229,20 +2242,21 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.10.1-r16"
+    "status": "affected",
+    "fix_version": "10.0.0-r18"
    },
+   "action_statement_timestamp": "2026-12-29T15:40:41Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -2416,7 +2430,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -2432,8 +2446,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -2515,7 +2529,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -2531,8 +2545,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -2614,7 +2628,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -2630,8 +2644,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -2664,7 +2678,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -2680,8 +2694,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -2812,7 +2826,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -2828,8 +2842,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -2911,7 +2925,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -2927,8 +2941,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3005,12 +3019,12 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r15"
+    "fixed_version": "10.0.0-r16"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -3022,8 +3036,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3144,7 +3158,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "Fixed upstream in 1.38.0-r5. A fix exists but is not yet in this image.",
+   "status_notes": "No upstream fix has been published. A fix exists but is not yet in this image.",
    "action_statement": "Upgrade to busybox 1.38.0-r5 or later.",
    "cleanstart_records": [
     "CLEANSTART-2026-CH93892"
@@ -3155,12 +3169,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
-    "status": "affected",
-    "fix_version": "1.38.0-r5"
+    "status": "affected"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3173,8 +3186,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3197,7 +3210,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "Fixed upstream in 1.38.0-r5. A fix exists but is not yet in this image.",
+   "status_notes": "No upstream fix has been published. A fix exists but is not yet in this image.",
    "action_statement": "Upgrade to busybox 1.38.0-r5 or later.",
    "cleanstart_records": [
     "CLEANSTART-2026-CH93892"
@@ -3208,12 +3221,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
-    "status": "affected",
-    "fix_version": "1.38.0-r5"
+    "status": "affected"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3226,8 +3238,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3260,7 +3272,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -3276,8 +3288,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3310,7 +3322,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -3326,8 +3338,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3448,7 +3460,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "Fixed upstream in 1.38.0-r5. A fix exists but is not yet in this image.",
+   "status_notes": "No upstream fix has been published. A fix exists but is not yet in this image.",
    "action_statement": "Upgrade to busybox 1.38.0-r5 or later.",
    "cleanstart_records": [
     "CLEANSTART-2026-DA93784"
@@ -3459,12 +3471,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
-    "status": "affected",
-    "fix_version": "1.38.0-r5"
+    "status": "affected"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3477,8 +3488,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3501,7 +3512,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "Fixed upstream in 1.38.0-r5. A fix exists but is not yet in this image.",
+   "status_notes": "No upstream fix has been published. A fix exists but is not yet in this image.",
    "action_statement": "Upgrade to busybox 1.38.0-r5 or later.",
    "cleanstart_records": [
     "CLEANSTART-2026-DA93784"
@@ -3512,12 +3523,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
-    "status": "affected",
-    "fix_version": "1.38.0-r5"
+    "status": "affected"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3530,8 +3540,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3564,7 +3574,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -3580,8 +3590,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3614,7 +3624,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -3630,8 +3640,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3760,9 +3770,9 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
-   "evaluated_at": "2026-12-28T11:40:24Z",
+   "evaluated_at": "2026-12-31T09:49:59Z",
    "disposition": {
     "status": "under_investigation"
    },
@@ -3776,8 +3786,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3800,7 +3810,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "Fixed upstream in 1.38.0-r5. A fix exists but is not yet in this image.",
+   "status_notes": "No upstream fix has been published. A fix exists but is not yet in this image.",
    "action_statement": "Upgrade to busybox 1.38.0-r5 or later.",
    "cleanstart_records": [
     "CLEANSTART-2026-SX43215"
@@ -3811,12 +3821,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
-    "status": "affected",
-    "fix_version": "1.38.0-r5"
+    "status": "affected"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3829,8 +3838,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -3853,7 +3862,7 @@
     }
    ],
    "status": "affected",
-   "status_notes": "Fixed upstream in 1.38.0-r5. A fix exists but is not yet in this image.",
+   "status_notes": "No upstream fix has been published. A fix exists but is not yet in this image.",
    "action_statement": "Upgrade to busybox 1.38.0-r5 or later.",
    "cleanstart_records": [
     "CLEANSTART-2026-SX43215"
@@ -3864,12 +3873,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
-    "status": "affected",
-    "fix_version": "1.38.0-r5"
+    "status": "affected"
    },
    "action_statement_timestamp": "2026-12-18T19:31:03Z",
    "exploitation": {
@@ -3882,8 +3890,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -4156,7 +4164,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -4172,8 +4180,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -4255,7 +4263,7 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-18T19:31:03Z",
    "disposition": {
@@ -4271,8 +4279,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -4491,8 +4499,9 @@
      ]
     }
    ],
-   "status": "fixed",
-   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
+   "status": "affected",
+   "status_notes": "Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade solr to 10.0.0-r18 or later. Fixed upstream in: 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SP01146",
    "first_detected": "2026-12-21T12:35:15Z",
    "detection_source": {
@@ -4500,20 +4509,21 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.10.1-r16"
+    "status": "affected",
+    "fix_version": "10.0.0-r18"
    },
+   "action_statement_timestamp": "2026-12-29T15:40:41Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -4578,8 +4588,9 @@
      ]
     }
    ],
-   "status": "fixed",
+   "status": "affected",
    "status_notes": "Fixed upstream in 10.0.0-r17, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade to solr 10.0.0-r17 or later.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GJ68963",
    "first_detected": "2026-12-18T18:08:04Z",
    "detection_source": {
@@ -4587,21 +4598,22 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "evaluated_at": "2026-12-28T11:40:24Z",
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.10.1-r16"
+    "status": "affected",
+    "fix_version": "10.0.0-r17"
    },
+   "action_statement_timestamp": "2026-12-28T11:40:24Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -4696,55 +4708,6 @@
      "percentile": 0.99673,
      "score_date": "2026-11-16"
     },
-    "as_of": "2026-11-14T01:47:12Z",
-    "note": "point in time; re-issued when it changes"
-   },
-   "timestamp": "2026-12-18T19:31:34Z"
-  },
-  {
-   "vulnerability": {
-    "name": "ALPINE-13661",
-    "aliases": [
-     "CLEANSTART-2026-MO55792"
-    ]
-   },
-   "products": [
-    {
-     "@id": "pkg:oci/solr@sha256%3A38545905fdade76db16c03fbb0163d4fa2c2289c5123f8311c2a392f742555a3",
-     "subcomponents": [
-      {
-       "@id": "pkg:apk/cleanstart/busybox@1.38.0-r1",
-       "identifiers": {
-        "purl": "pkg:apk/cleanstart/busybox@1.38.0-r1"
-       }
-      },
-      {
-       "@id": "pkg:apk/cleanstart/busybox-binsh@1.38.0-r1",
-       "identifiers": {
-        "purl": "pkg:apk/cleanstart/busybox-binsh@1.38.0-r1"
-       }
-      }
-     ]
-    }
-   ],
-   "status": "fixed",
-   "status_notes": "Fixed in 1.35.0-r7; this image ships 1.38.0-r1.",
-   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-MO55792",
-   "first_detected": "2026-12-17T11:38:28Z",
-   "detection_source": {
-    "scanner": "grype",
-    "scanner_version": "cleanstart-df02647c2f1c",
-    "db_built": "2026-12-18T18:10:49Z",
-    "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
-   },
-   "disposition": {
-    "status": "fixed",
-    "fixed_version": "1.35.0-r7"
-   },
-   "exploitation": {
-    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
-    "epss_absence": "no EPSS score as of 2026-11-16T14:09:00Z",
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
@@ -14761,7 +14724,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r2; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.10.1-r7; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UV28402",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -14769,11 +14732,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r2"
+    "fixed_version": "9.10.1-r7"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -14785,7 +14748,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -14920,7 +14884,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r2; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r0; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HI45032",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -14928,11 +14892,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r2"
+    "fixed_version": "10.0.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -14944,8 +14908,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -14974,7 +14938,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AS71552",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -14982,11 +14946,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.0-r0"
+    "fixed_version": "9.9.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -14998,7 +14962,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -15186,7 +15151,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r2; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r6; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GG23336",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15194,11 +15159,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r2"
+    "fixed_version": "10.0.0-r6"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15210,8 +15175,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -15293,7 +15258,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r8; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r15; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JX59357",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15301,11 +15266,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r8"
+    "fixed_version": "10.0.0-r15"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15317,8 +15282,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -15347,7 +15312,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r8; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r12; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AU27226",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15355,11 +15320,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r8"
+    "fixed_version": "10.0.0-r12"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15371,8 +15336,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -15401,7 +15366,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r8; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r12; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-WR49756",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15409,11 +15374,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r8"
+    "fixed_version": "10.0.0-r12"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15425,8 +15390,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -15455,7 +15420,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r8; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r12; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HH73071",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15463,11 +15428,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r8"
+    "fixed_version": "10.0.0-r12"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15479,8 +15444,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -15561,8 +15526,9 @@
      ]
     }
    ],
-   "status": "fixed",
-   "status_notes": "Fixed in 9.11.0-r3; this image ships 10.0.0-r16.",
+   "status": "affected",
+   "status_notes": "This image ships 10.0.0-r16. Fixed upstream in 10.1.0-r2, 9.11.0-r3. A fix exists but is not yet in this image.",
+   "action_statement": "Upgrade solr to 10.1.0-r2 or later.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-OF85383",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15570,12 +15536,13 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
-    "status": "fixed",
-    "fixed_version": "9.11.0-r3"
+    "status": "affected",
+    "fix_version": "10.1.0-r2"
    },
+   "action_statement_timestamp": "2026-12-29T15:40:41Z",
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
     "epss": {
@@ -15586,7 +15553,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -15668,7 +15636,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r3; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r8; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HK61477",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15676,11 +15644,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r3"
+    "fixed_version": "10.0.0-r8"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15692,8 +15660,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -15881,7 +15849,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r2; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r2; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SR21612",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -15889,11 +15857,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r2"
+    "fixed_version": "10.0.0-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -15905,8 +15873,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16147,7 +16115,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.10.1-r2; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HW19688",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16155,11 +16123,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r0"
+    "fixed_version": "9.10.1-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16171,7 +16139,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16200,7 +16169,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.10.1-r2; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-XT88848",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16208,11 +16177,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r0"
+    "fixed_version": "9.10.1-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16224,7 +16193,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16253,7 +16223,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r1; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SP43439",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16261,11 +16231,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r0"
+    "fixed_version": "10.0.0-r1"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16277,8 +16247,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16307,7 +16277,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r0; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UK73277",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16315,11 +16285,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r0"
+    "fixed_version": "10.0.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16331,8 +16301,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16361,7 +16331,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r0; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GT29239",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16369,11 +16339,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r0"
+    "fixed_version": "10.0.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16385,8 +16355,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16415,7 +16385,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.10.1-r6; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r4; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-DK11087",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16423,11 +16393,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r6"
+    "fixed_version": "10.0.0-r4"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16439,7 +16409,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16521,7 +16492,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.10.1-r5; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r3; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-KK49068",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16529,11 +16500,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r5"
+    "fixed_version": "10.0.0-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16545,7 +16516,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16627,7 +16599,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.10.1-r5; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r3; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-WC96253",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16635,11 +16607,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r5"
+    "fixed_version": "10.0.0-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16651,7 +16623,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16680,7 +16653,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.10.1-r6; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r4; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VK12411",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16688,11 +16661,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r6"
+    "fixed_version": "10.0.0-r4"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16704,7 +16677,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16786,7 +16760,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.10.1-r5; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r3; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HQ58751",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16794,11 +16768,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r5"
+    "fixed_version": "10.0.0-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16810,7 +16784,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16839,7 +16814,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r1; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.10.1-r7; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-DA43440",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16847,11 +16822,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r1"
+    "fixed_version": "9.10.1-r7"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16863,7 +16838,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16892,7 +16868,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r1; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.10.1-r7; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-LQ30257",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16900,11 +16876,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r1"
+    "fixed_version": "9.10.1-r7"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16916,7 +16892,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16945,7 +16922,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r1; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.10.1-r7; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-IT54000",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -16953,11 +16930,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r1"
+    "fixed_version": "9.10.1-r7"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -16969,7 +16946,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -16998,7 +16976,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r1; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r5; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-UY28809",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17006,11 +16984,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r1"
+    "fixed_version": "10.0.0-r5"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17022,8 +17000,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17052,7 +17030,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r4; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r10; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-VI08270",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17060,11 +17038,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r4"
+    "fixed_version": "10.0.0-r10"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17076,8 +17054,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17212,7 +17190,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r4; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r10; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GJ81149",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17220,11 +17198,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r4"
+    "fixed_version": "10.0.0-r10"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17236,8 +17214,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17266,7 +17244,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r3; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r8; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-CA93967",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17274,11 +17252,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r3"
+    "fixed_version": "10.0.0-r8"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17290,8 +17268,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17426,7 +17404,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r2; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r12; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-LA63192",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17434,11 +17412,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r2"
+    "fixed_version": "10.0.0-r12"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17450,7 +17428,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17479,7 +17458,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r2; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r12; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-SU88170",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17487,11 +17466,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r2"
+    "fixed_version": "10.0.0-r12"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17503,7 +17482,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17638,7 +17618,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r3; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r8; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-II48640",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17646,11 +17626,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r3"
+    "fixed_version": "10.0.0-r8"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17662,8 +17642,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17692,7 +17672,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r3; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.11.0-r0; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-AV11699",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17700,11 +17680,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r3"
+    "fixed_version": "9.11.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17716,7 +17696,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17745,7 +17726,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r4; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r10; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-FX68677",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17753,11 +17734,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r4"
+    "fixed_version": "10.0.0-r10"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17769,8 +17750,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17799,7 +17780,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r3; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r8; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-TE16517",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17807,11 +17788,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r3"
+    "fixed_version": "10.0.0-r8"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17823,8 +17804,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17906,7 +17887,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r4; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r10; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RP64544",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17914,11 +17895,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r4"
+    "fixed_version": "10.0.0-r10"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17930,8 +17911,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -17960,7 +17941,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r4; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r10; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-WY65433",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -17968,11 +17949,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r4"
+    "fixed_version": "10.0.0-r10"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -17984,8 +17965,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18014,7 +17995,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r5; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r11; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-EZ45012",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18022,11 +18003,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r5"
+    "fixed_version": "10.0.0-r11"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18038,8 +18019,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18068,7 +18049,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r5; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r11; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QE38409",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18076,11 +18057,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r5"
+    "fixed_version": "10.0.0-r11"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18092,8 +18073,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18122,7 +18103,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r5; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r11; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YZ58774",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18130,11 +18111,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r5"
+    "fixed_version": "10.0.0-r11"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18146,8 +18127,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18176,7 +18157,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r5; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r11; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-CP16270",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18184,11 +18165,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r5"
+    "fixed_version": "10.0.0-r11"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18200,8 +18181,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18230,7 +18211,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.10.1-r2; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r2; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-BJ48115",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18238,11 +18219,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r2"
+    "fixed_version": "10.0.0-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18250,7 +18231,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18279,7 +18261,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r0; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-ID91904",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18287,11 +18269,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r0"
+    "fixed_version": "10.0.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18299,8 +18281,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18329,7 +18311,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r3; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RM35465",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18337,11 +18319,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r0"
+    "fixed_version": "10.0.0-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18349,8 +18331,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18379,7 +18361,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.10.1-r2; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HK22516",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18387,11 +18369,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r0"
+    "fixed_version": "9.10.1-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18399,7 +18381,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18428,7 +18411,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.10.1-r2; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-GU80847",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18436,11 +18419,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r0"
+    "fixed_version": "9.10.1-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18448,7 +18431,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18477,7 +18461,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r0; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-KK58011",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18485,11 +18469,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.0-r0"
+    "fixed_version": "10.0.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18497,8 +18481,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18527,7 +18511,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-QV51207",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18535,11 +18519,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.0-r0"
+    "fixed_version": "9.9.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18547,7 +18531,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18576,7 +18561,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.10.1-r5; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r3; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-JT71875",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18584,11 +18569,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r5"
+    "fixed_version": "10.0.0-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18596,7 +18581,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18625,7 +18611,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 9.10.1-r2; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-YU37456",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18633,11 +18619,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r0"
+    "fixed_version": "9.10.1-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18645,7 +18631,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18821,7 +18808,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.10.1-r5; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r2; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-DE18840",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18829,11 +18816,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-18T19:31:03Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.10.1-r5"
+    "fixed_version": "10.0.0-r2"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18841,7 +18828,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-18T19:31:34Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -18968,7 +18956,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r0; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-RZ29780",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -18976,11 +18964,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r0"
+    "fixed_version": "10.0.0-r0"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -18988,8 +18976,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -19018,7 +19006,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r3; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HI92613",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -19026,11 +19014,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r0"
+    "fixed_version": "10.0.0-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -19038,8 +19026,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -19117,7 +19105,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.8.1-r0; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r3; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-HW29652",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -19125,11 +19113,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.8.1-r0"
+    "fixed_version": "10.0.0-r3"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -19137,8 +19125,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {
@@ -19216,7 +19204,7 @@
     }
    ],
    "status": "fixed",
-   "status_notes": "Fixed in 9.9.0-r1; this image ships 10.0.0-r16.",
+   "status_notes": "Fixed in 10.0.0-r5; this image ships 10.0.0-r16.",
    "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-XT26354",
    "first_detected": "2026-12-17T11:38:28Z",
    "detection_source": {
@@ -19224,11 +19212,11 @@
     "scanner_version": "cleanstart-df02647c2f1c",
     "db_built": "2026-12-18T18:10:49Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-28T11:40:24Z"
+    "scan_time": "2026-12-31T09:49:59Z"
    },
    "disposition": {
     "status": "fixed",
-    "fixed_version": "9.9.0-r1"
+    "fixed_version": "10.0.0-r5"
    },
    "exploitation": {
     "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
@@ -19236,8 +19224,8 @@
     "as_of": "2026-11-14T01:47:12Z",
     "note": "point in time; re-issued when it changes"
    },
-   "timestamp": "2026-12-28T11:41:02Z",
-   "last_updated": "2026-12-28T11:41:02Z"
+   "timestamp": "2026-12-31T09:50:40Z",
+   "last_updated": "2026-12-31T09:50:40Z"
   },
   {
    "vulnerability": {

@@ -1,0 +1,21 @@
+{
+ "db": {
+  "built": "2026-12-31T01:59:39Z",
+  "schema": "v6.1.9",
+  "sha256": "sha256:5d1dad145bc4d11911f15442cbe7dfc87f46089b2d971e4bab6bd08203e875e8"
+ },
+ "record": "scan-record/v1",
+ "sbom_sha256": "sha256:f75e889ab26b94bb2610f49874705d0a724f0dea42a63165a27dcdaa8d8f4c6f",
+ "scan_status": "ok",
+ "scanner": {
+  "binary_sha256": "sha256:1fc5d92742a0b719ffae1c8fe98c5aa40c2beed2f78fc7f5f68314c0ff8c8c32",
+  "name": "grype",
+  "version": "cleanstart-33db5d8bc2d3"
+ },
+ "stream": {
+  "platform": "linux/arm64",
+  "repo": "ct2-s2-rebuild",
+  "variant": "dev-arm64"
+ },
+ "subject_digest": "sha256:981beb372fb83833484a9e3ba9f958ece217b26dd188a6a242d63ad975feea4e"
+}

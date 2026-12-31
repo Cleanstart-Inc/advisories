@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-147404 in CleanStart images (CLEANSTART-2026-SP01146)",
     "tracking": {
-      "current_release_date": "2026-12-28T11:41:02Z",
+      "current_release_date": "2026-12-31T09:50:40Z",
       "id": "CLEANSTART-2026-SP01146",
       "initial_release_date": "2026-12-28T11:41:02Z",
       "revision_history": [
@@ -24,10 +24,15 @@
           "date": "2026-12-28T11:41:02Z",
           "number": "1",
           "summary": "Initial release."
+        },
+        {
+          "date": "2026-12-31T09:50:40Z",
+          "number": "2",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
@@ -71,19 +76,19 @@
       "notes": [
         {
           "category": "description",
-          "text": "CVE-2026-147404: Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
+          "text": "CVE-2026-147404: Fixed upstream in 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5. A fix exists but is not yet in this image.",
           "title": "CleanStart position"
         }
       ],
       "product_status": {
-        "fixed": [
+        "known_affected": [
           "CSAFPID-REL-c6cfa7917e7f"
         ]
       },
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Fixed in the build shipped in this image.",
+          "details": "Upgrade solr to 10.0.0-r18 or later. Fixed upstream in: 10.0.0-r18, 10.1.0-r2, 9.10.1-r16, 9.11.0-r5.",
           "product_ids": [
             "CSAFPID-REL-c6cfa7917e7f"
           ]

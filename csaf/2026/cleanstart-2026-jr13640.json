@@ -16,7 +16,7 @@
     },
     "title": "CVE-2026-150521 in CleanStart images (CLEANSTART-2026-JR13640)",
     "tracking": {
-      "current_release_date": "2026-12-28T11:41:02Z",
+      "current_release_date": "2026-12-31T09:50:40Z",
       "id": "CLEANSTART-2026-JR13640",
       "initial_release_date": "2026-12-18T19:31:34Z",
       "revision_history": [
@@ -29,10 +29,15 @@
           "date": "2026-12-28T11:41:02Z",
           "number": "2",
           "summary": "Status or product set changed."
+        },
+        {
+          "date": "2026-12-31T09:50:40Z",
+          "number": "3",
+          "summary": "Status or product set changed."
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -81,14 +86,14 @@
         }
       ],
       "product_status": {
-        "fixed": [
+        "known_affected": [
           "CSAFPID-REL-ab0e6e9fc73a"
         ]
       },
       "remediations": [
         {
           "category": "vendor_fix",
-          "details": "Fixed in the build shipped in this image.",
+          "details": "Upgrade to solr 10.0.0-r17 or later.",
           "product_ids": [
             "CSAFPID-REL-ab0e6e9fc73a"
           ]

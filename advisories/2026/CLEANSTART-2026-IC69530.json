@@ -1,7 +1,7 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-IC69530",
- "modified": "2026-12-29T15:40:41Z",
+ "modified": "2026-12-31T09:49:59Z",
  "published": "2026-12-17T11:38:28Z",
  "upstream": [
   "CVE-2017-2625"
@@ -38,8 +38,7 @@
       "component_type": "apk",
       "component_purl": "pkg:apk/libxdmcp"
      }
-    ],
-    "origin": "libxdmcp"
+    ]
    },
    "database_specific": {
     "status": "fixed"

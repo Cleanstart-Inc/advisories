@@ -1,7 +1,7 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-MQ07069",
- "modified": "2026-12-29T15:40:41Z",
+ "modified": "2026-12-31T09:49:59Z",
  "published": "2026-12-17T11:38:28Z",
  "upstream": [
   "CVE-2019-12900"
@@ -38,8 +38,7 @@
       "component_type": "apk",
       "component_purl": "pkg:apk/bzip2"
      }
-    ],
-    "origin": "bzip2"
+    ]
    },
    "database_specific": {
     "status": "fixed"
