@@ -2,104 +2,10 @@
  "@context": "https://openvex.dev/ns/v0.2.0",
  "@id": "https://github.com/Cleanstart-Inc/advisories/blob/main/vex/latest.openvex.json",
  "author": "CleanStart",
- "timestamp": "2026-12-31T11:17:48Z",
+ "timestamp": "2027-01-01T14:00:15Z",
  "version": 1,
  "customer_context": "Internet reachability and likely exploitability depend on your deployment and are not asserted here.",
  "statements": [
-  {
-   "vulnerability": {
-    "name": "CVE-2026-85091",
-    "aliases": [
-     "CLEANSTART-2026-LM00136"
-    ]
-   },
-   "products": [
-    {
-     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A63a1492e24283b56ed051ff6a5bd2b5c777af13b16a8e28630ee92a4222ba43e",
-     "subcomponents": [
-      {
-       "@id": "pkg:apk/cleanstart/zlib@1.3.2-r6",
-       "identifiers": {
-        "purl": "pkg:apk/cleanstart/zlib@1.3.2-r6"
-       }
-      }
-     ]
-    }
-   ],
-   "status": "fixed",
-   "status_notes": "Fixed upstream in 1.3.2-r5. Fixed by a CleanStart patch.",
-   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-LM00136",
-   "first_detected": "2026-11-05T18:23:56Z",
-   "detection_source": {
-    "scanner": "grype",
-    "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
-    "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
-   },
-   "evaluated_at": "2026-12-31T11:17:17Z",
-   "disposition": {
-    "status": "fixed",
-    "fixed_version": "1.3.2-r5"
-   },
-   "exploitation": {
-    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
-    "epss": {
-     "score": 0.00469,
-     "percentile": 0.41107,
-     "score_date": "2026-11-16"
-    },
-    "as_of": "2026-11-14T01:47:12Z",
-    "note": "point in time; re-issued when it changes"
-   }
-  },
-  {
-   "vulnerability": {
-    "name": "CVE-2026-27171",
-    "aliases": [
-     "CLEANSTART-2026-FI72020"
-    ]
-   },
-   "products": [
-    {
-     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A63a1492e24283b56ed051ff6a5bd2b5c777af13b16a8e28630ee92a4222ba43e",
-     "subcomponents": [
-      {
-       "@id": "pkg:apk/cleanstart/zlib@1.3.2-r6",
-       "identifiers": {
-        "purl": "pkg:apk/cleanstart/zlib@1.3.2-r6"
-       }
-      }
-     ]
-    }
-   ],
-   "status": "fixed",
-   "status_notes": "Fixed upstream in 1.3.2-r6. Fixed by the upstream version this image ships.",
-   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-FI72020",
-   "first_detected": "2026-11-05T02:48:29Z",
-   "detection_source": {
-    "scanner": "grype",
-    "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
-    "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
-   },
-   "evaluated_at": "2026-12-31T11:17:17Z",
-   "disposition": {
-    "status": "fixed",
-    "fixed_version": "1.3.2-r6"
-   },
-   "exploitation": {
-    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
-    "epss": {
-     "score": 0.00244,
-     "percentile": 0.15738,
-     "score_date": "2026-11-16"
-    },
-    "as_of": "2026-11-14T01:47:12Z",
-    "note": "point in time; re-issued when it changes"
-   }
-  },
   {
    "vulnerability": {
     "name": "CVE-2019-5021",
@@ -133,9 +39,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
    "disposition": {
@@ -180,9 +86,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -227,9 +133,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -274,9 +180,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -317,9 +223,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -360,9 +266,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -403,9 +309,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -446,9 +352,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -489,9 +395,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -532,9 +438,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -575,9 +481,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -618,9 +524,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -661,9 +567,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -708,9 +614,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -755,9 +661,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -802,9 +708,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -849,9 +755,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -896,9 +802,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -943,9 +849,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -990,9 +896,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1037,9 +943,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1084,9 +990,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1131,9 +1037,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1178,9 +1084,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1225,9 +1131,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1272,9 +1178,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1319,9 +1225,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1366,9 +1272,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1413,9 +1319,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1460,9 +1366,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1507,9 +1413,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1554,9 +1460,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-12-26T15:05:30Z",
    "disposition": {
@@ -1601,9 +1507,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
    "disposition": {
@@ -1648,9 +1554,9 @@
    "detection_source": {
     "scanner": "grype",
     "scanner_version": "cleanstart-33db5d8bc2d3",
-    "db_built": "2026-12-31T10:00:02Z",
+    "db_built": "2027-01-01T12:23:13Z",
     "db_schema": "v6.1.9",
-    "scan_time": "2026-12-31T11:17:17Z"
+    "scan_time": "2027-01-01T13:59:45Z"
    },
    "evaluated_at": "2026-11-09T19:26:01Z",
    "disposition": {
@@ -1662,6 +1568,100 @@
     "epss": {
      "score": 0.19243,
      "percentile": 0.97379,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-27171",
+    "aliases": [
+     "CLEANSTART-2026-FI72020"
+    ]
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A63a1492e24283b56ed051ff6a5bd2b5c777af13b16a8e28630ee92a4222ba43e",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/zlib@1.3.2-r6",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/zlib@1.3.2-r6"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "fixed",
+   "status_notes": "Fixed in 1.3.2-r6; this image ships 1.3.2-r6. Fixed by the upstream version this image ships.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-FI72020",
+   "first_detected": "2026-11-05T02:48:29Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-33db5d8bc2d3",
+    "db_built": "2027-01-01T12:23:13Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2027-01-01T13:59:45Z"
+   },
+   "evaluated_at": "2026-12-31T11:17:17Z",
+   "disposition": {
+    "status": "fixed",
+    "fixed_version": "1.3.2-r6"
+   },
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00244,
+     "percentile": 0.15738,
+     "score_date": "2026-11-16"
+    },
+    "as_of": "2026-11-14T01:47:12Z",
+    "note": "point in time; re-issued when it changes"
+   }
+  },
+  {
+   "vulnerability": {
+    "name": "CVE-2026-85091",
+    "aliases": [
+     "CLEANSTART-2026-LM00136"
+    ]
+   },
+   "products": [
+    {
+     "@id": "pkg:oci/ct2-s2-rebuild@sha256%3A63a1492e24283b56ed051ff6a5bd2b5c777af13b16a8e28630ee92a4222ba43e",
+     "subcomponents": [
+      {
+       "@id": "pkg:apk/cleanstart/zlib@1.3.2-r6",
+       "identifiers": {
+        "purl": "pkg:apk/cleanstart/zlib@1.3.2-r6"
+       }
+      }
+     ]
+    }
+   ],
+   "status": "fixed",
+   "status_notes": "Fixed in 1.3.2-r5; this image ships 1.3.2-r6. Fixed by a CleanStart patch.",
+   "@id": "https://cleanstart.com/vex/statement/CLEANSTART-2026-LM00136",
+   "first_detected": "2026-11-05T18:23:56Z",
+   "detection_source": {
+    "scanner": "grype",
+    "scanner_version": "cleanstart-33db5d8bc2d3",
+    "db_built": "2027-01-01T12:23:13Z",
+    "db_schema": "v6.1.9",
+    "scan_time": "2027-01-01T13:59:45Z"
+   },
+   "evaluated_at": "2026-12-31T11:17:17Z",
+   "disposition": {
+    "status": "fixed",
+    "fixed_version": "1.3.2-r5"
+   },
+   "exploitation": {
+    "kev_absence": "not in CISA KEV as of 2026-11-14T01:47:12Z",
+    "epss": {
+     "score": 0.00469,
+     "percentile": 0.41107,
      "score_date": "2026-11-16"
     },
     "as_of": "2026-11-14T01:47:12Z",

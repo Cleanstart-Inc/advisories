@@ -1,23 +1,13 @@
 {
  "schema_version": "1.9.2",
  "id": "CLEANSTART-2026-LM00136",
- "modified": "2026-12-31T11:17:17Z",
+ "modified": "2027-01-01T13:59:45Z",
  "published": "2026-11-05T18:23:56Z",
  "upstream": [
   "CVE-2026-85091"
  ],
  "summary": "CVE-2026-85091 fixed in zlib",
  "details": "CleanStart has released a fix for CVE-2026-85091 in zlib. Upgrade zlib to 1.3.2-r5 or later. See the references for a description of the vulnerability.",
- "severity": [
-  {
-   "type": "CVSS_V3",
-   "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H"
-  },
-  {
-   "type": "CVSS_V4",
-   "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
-  }
- ],
  "affected": [
   {
    "package": {
@@ -46,15 +36,13 @@
       "component_name": "zlib",
       "component_version": "1.3.2-r6",
       "component_type": "apk",
-      "component_location": "/lib/apk/db/installed",
       "component_purl": "pkg:apk/zlib"
      }
     ],
     "origin": "zlib"
    },
    "database_specific": {
-    "status": "fixed",
-    "severity": "HIGH"
+    "status": "fixed"
    }
   }
  ],
@@ -73,18 +61,6 @@
   }
  ],
  "database_specific": {
-  "cleanstart_status": "fixed",
-  "severity_scorers": [
-   {
-    "type": "CVSS_V3",
-    "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
-    "scorer": "disclosure@vulncheck.com"
-   },
-   {
-    "type": "CVSS_V4",
-    "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-    "scorer": "disclosure@vulncheck.com"
-   }
-  ]
+  "cleanstart_status": "fixed"
  }
 }
